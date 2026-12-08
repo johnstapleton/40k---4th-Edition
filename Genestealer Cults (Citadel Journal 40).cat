@@ -1,24 +1,24 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="9888-c483-6970-7bee" name="Genestealer Cults (Citadel Journal 40)" revision="4" battleScribeVersion="2.03" library="false" gameSystemId="96e2-b781-50d7-3d18" gameSystemRevision="16" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="9888-c483-6970-7bee" name="Genestealer Cults (Citadel Journal 40)" revision="4" battleScribeVersion="2.03" library="false" gameSystemId="sys-b41a-8226-286b-0dea" gameSystemRevision="7" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <entryLinks>
     <entryLink id="a383-4ccd-9332-f076" name="Cult Truckers" hidden="false" collective="false" import="true" targetId="8873-179b-d875-eb3a" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="7d65-3fe9-ab34-9bfc" name="Fast Attack" hidden="false" targetId="34e2-d53c-28ab-44cf" primary="true"/>
+        <categoryLink id="7d65-3fe9-ab34-9bfc" name="Fast Attack" hidden="false" targetId="11cf-dc94-5c14-2c2a" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="9836-4bd4-6f92-5672" name="Captured Rhino" hidden="false" collective="false" import="true" targetId="1b7e-5f26-c66a-91aa" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="b877-1e38-5fc5-ea62" name="Heavy Support" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="b877-1e38-5fc5-ea62" name="Heavy Support" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="8c52-f784-6ffe-8870" name="Captured Predator" hidden="false" collective="false" import="true" targetId="c2d1-c693-723f-7f50" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="2b41-d1ce-b18a-b202" name="Heavy Support" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="2b41-d1ce-b18a-b202" name="Heavy Support" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="57c4-1a3c-c1ab-4fc8" name="Leman Russ" hidden="false" collective="false" import="true" targetId="578c-4209-fa8c-2612" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="6373-9318-0d6b-f9d7" name="Heavy Support" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="6373-9318-0d6b-f9d7" name="Heavy Support" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="4f32-9b28-fe5a-f638" name="Brood Brothers Heavy Weapon Teams" hidden="false" collective="false" import="true" targetId="c109-17f2-b9be-d81e" type="selectionEntry">
@@ -26,12 +26,12 @@
         <constraint field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2b47-34a3-4334-1037" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="d21b-0e39-ab07-6586" name="Heavy Support" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="d21b-0e39-ab07-6586" name="Heavy Support" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="9496-43a5-cf5a-5bfa" name="Brood Brothers Bikers" hidden="false" collective="false" import="true" targetId="f83e-76c5-0362-08ff" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="c26c-1dc6-1fa1-7a4c" name="Fast Attack" hidden="false" targetId="34e2-d53c-28ab-44cf" primary="true"/>
+        <categoryLink id="c26c-1dc6-1fa1-7a4c" name="Fast Attack" hidden="false" targetId="11cf-dc94-5c14-2c2a" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="07c0-38cf-76a8-e51c" name="Sentinel Squadron" hidden="false" collective="false" import="true" targetId="cd4a-8b5f-f9e3-bc91" type="selectionEntry">
@@ -39,12 +39,12 @@
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1ca2-87bc-4a03-dc81" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="c12e-8b5f-4bc4-6a63" name="Fast Attack" hidden="false" targetId="34e2-d53c-28ab-44cf" primary="true"/>
+        <categoryLink id="c12e-8b5f-4bc4-6a63" name="Fast Attack" hidden="false" targetId="11cf-dc94-5c14-2c2a" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="f236-9fa9-9022-c310" name="Brood Brothers Initiates" hidden="false" collective="false" import="true" targetId="60a2-3961-8deb-e9aa" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="9916-23d2-5fcd-65c8" name="Troops" hidden="false" targetId="0ef5-5056-d52e-3cfd" primary="true"/>
+        <categoryLink id="9916-23d2-5fcd-65c8" name="Troops" hidden="false" targetId="23e2-2a28-50f4-a3c1" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="4179-65f3-d841-8075" name="Brood Brothers Comrades" hidden="false" collective="false" import="true" targetId="d979-c5f0-6d5b-cba6" type="selectionEntry">
@@ -52,22 +52,22 @@
         <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c91d-8934-9f0b-bee1" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="98c7-0358-23e9-7796" name="Troops" hidden="false" targetId="0ef5-5056-d52e-3cfd" primary="true"/>
+        <categoryLink id="98c7-0358-23e9-7796" name="Troops" hidden="false" targetId="23e2-2a28-50f4-a3c1" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="bfa8-a41d-c1d8-71d6" name="Genestealer Hybrids" hidden="false" collective="false" import="true" targetId="d5c7-c22b-03ee-40ba" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="8962-80d1-2d76-204f" name="Elites" hidden="false" targetId="6d25-b346-c314-6911" primary="true"/>
+        <categoryLink id="8962-80d1-2d76-204f" name="Elites" hidden="false" targetId="39ab-2bcd-49d1-cfef" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="c5a1-fb0c-6483-b748" name="Genestealers" hidden="false" collective="false" import="true" targetId="e51d-d0f7-ea85-6f6b" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="60f4-8e58-4bad-79c9" name="Elites" hidden="false" targetId="6d25-b346-c314-6911" primary="true"/>
+        <categoryLink id="60f4-8e58-4bad-79c9" name="Elites" hidden="false" targetId="39ab-2bcd-49d1-cfef" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="369f-97d4-1396-3bb8" name="Genestealer Hierarch" hidden="false" collective="false" import="true" targetId="1bf3-367b-b566-54b6" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="23e0-9960-c46a-9669" name="HQ" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="23e0-9960-c46a-9669" name="HQ" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="123f-0e3c-5396-c59e" name="Genestealer Patriarch" hidden="false" collective="false" import="true" targetId="f3b7-cf64-942c-755e" type="selectionEntry">
@@ -75,7 +75,7 @@
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c614-ea82-70be-0b53" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="95e3-69cc-1f65-c10c" name="HQ" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="95e3-69cc-1f65-c10c" name="HQ" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="c9c0-97a2-6bb7-78f5" name="Genestealer Magus" hidden="true" collective="false" import="true" targetId="c406-23d3-1c02-6e7f" type="selectionEntry">
@@ -90,12 +90,12 @@
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="474f-82dd-6d5b-42d8" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="4b4d-90a5-b995-d9de" name="HQ" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="4b4d-90a5-b995-d9de" name="HQ" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="51ff-969d-a0d0-ef74" name="Chimera" hidden="false" collective="false" import="true" targetId="7778-7e9b-e1ca-92f8" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="0c7c-1110-4bae-6866" name="Heavy Support" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="0c7c-1110-4bae-6866" name="Heavy Support" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="6bfe-b782-fd59-fe5b" name="Manos the Mad" hidden="false" collective="false" import="true" targetId="f8e9-87f7-bff2-64fc" type="selectionEntry">
@@ -103,7 +103,7 @@
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a5ba-71b6-fbd2-8dfb" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="4dd8-0976-f5dc-a42d" name="HQ" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="4dd8-0976-f5dc-a42d" name="HQ" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="ca99-c0ea-ab3f-0cc4" name="Janos Armistadt" hidden="true" collective="false" import="true" targetId="51ef-a65a-726b-34b1" type="selectionEntry">
@@ -118,7 +118,7 @@
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5414-4da3-c515-2ae0" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="50de-bcfb-9cda-45bc" name="HQ" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="50de-bcfb-9cda-45bc" name="HQ" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
       </categoryLinks>
     </entryLink>
   </entryLinks>
@@ -148,7 +148,7 @@
           <selectionEntries>
             <selectionEntry id="9985-554f-d8c3-e81a" name="Frag Grenades" hidden="false" collective="false" import="true" type="upgrade" sortIndex="3">
               <modifiers>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="1">
                   <repeats>
                     <repeat field="selections" scope="e19f-61e5-eacd-63fd" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
                   </repeats>
@@ -161,12 +161,12 @@
                 <infoLink id="1cc9-56f2-1fff-d398" name="Frag Grenades" hidden="false" targetId="9dd4-e950-2419-5934" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="825c-3447-14c9-a2a1" name="Krak Grenades" hidden="false" collective="false" import="true" type="upgrade" sortIndex="3">
               <modifiers>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="2">
                   <repeats>
                     <repeat field="selections" scope="e19f-61e5-eacd-63fd" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
                   </repeats>
@@ -179,7 +179,7 @@
                 <infoLink id="7d7b-0256-4260-ed9a" name="Krak Grenades" hidden="false" targetId="9c1b-bf93-059b-27f5" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="8703-7168-2713-5e5c" name="Cult Relic" hidden="false" collective="false" import="true" type="upgrade" sortIndex="3">
@@ -190,7 +190,7 @@
                 <infoLink id="8b22-b518-27ba-8718" name="Cult Relic" hidden="false" targetId="c8e6-e2a6-e887-5a21" type="rule"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="16"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="16"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -206,7 +206,7 @@
                     <infoLink id="ed6d-3c9e-2dbc-b552" name="Initiate Bodyguard" hidden="false" targetId="139f-4cb3-8a98-0f56" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
                   </costs>
                 </selectionEntry>
               </selectionEntries>
@@ -236,7 +236,7 @@
                     <infoLink id="74ae-c601-56a7-abf0" name="Lasgun" hidden="false" targetId="ce92-3ccf-ee54-f6b1" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
                   </costs>
                 </selectionEntry>
                 <selectionEntry id="d271-630c-bfb2-b704" name="Shotgun" hidden="false" collective="false" import="true" type="upgrade">
@@ -244,7 +244,7 @@
                     <infoLink id="b375-bdbf-1fa9-2b0d" name="Shotgun" hidden="false" targetId="9882-0cca-b1d2-8e0b" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
                   </costs>
                 </selectionEntry>
                 <selectionEntry id="6dbd-3a90-cf4c-50a6" name="Laspistol &amp; Close Combat Weapon" hidden="false" collective="false" import="true" type="upgrade">
@@ -253,7 +253,7 @@
                     <infoLink id="1b83-5a24-48d5-d815" name="Close Combat Weapon" hidden="false" targetId="46d5-85f2-d932-f0a2" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
                   </costs>
                 </selectionEntry>
                 <selectionEntry id="c3f1-3258-627b-7f04" name="Boltgun" hidden="false" collective="false" import="true" type="upgrade">
@@ -261,7 +261,7 @@
                     <infoLink id="4738-4a85-7037-89a9" name="Boltgun" hidden="false" targetId="60bf-18fd-f6e6-6eb4" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="2"/>
                   </costs>
                 </selectionEntry>
                 <selectionEntry id="b4bf-db1f-9990-8874" name="Bolt Pistol &amp; Close Combat Weapon" hidden="false" collective="false" import="true" type="upgrade">
@@ -270,7 +270,7 @@
                     <infoLink id="ee9f-bff3-1b52-3dbb" name="Close Combat Weapon" hidden="false" targetId="46d5-85f2-d932-f0a2" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="2"/>
                   </costs>
                 </selectionEntry>
               </selectionEntries>
@@ -282,7 +282,7 @@
                     <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1974-50a0-7090-48e8" type="max"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
                   </costs>
                 </selectionEntry>
               </selectionEntries>
@@ -300,7 +300,7 @@
                         <infoLink id="97f2-cd60-72f0-8f9e" name="Flamer" hidden="false" targetId="9177-ce8a-92e3-157e" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="6"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="6"/>
                       </costs>
                     </selectionEntry>
                     <selectionEntry id="53c5-dc1d-94ce-c01e" name="Meltagun" hidden="false" collective="false" import="true" type="upgrade">
@@ -311,7 +311,7 @@
                         <infoLink id="4a23-2778-b0b9-35eb" name="Meltagun" hidden="false" targetId="737d-c7ef-4cb5-e6fa" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="13"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="13"/>
                       </costs>
                     </selectionEntry>
                     <selectionEntry id="8095-4b2d-6f2f-64f4" name="Grenade Launcher" hidden="false" collective="false" import="true" type="upgrade">
@@ -323,7 +323,7 @@
                         <infoLink id="7a74-549a-f9b3-d793" name="Grenade Launcher (krak)" hidden="false" targetId="d236-a268-4f05-49f0" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="13"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="13"/>
                       </costs>
                     </selectionEntry>
                     <selectionEntry id="538c-54cf-c79d-b0fd" name="Plasma Gun" hidden="false" collective="false" import="true" type="upgrade">
@@ -334,7 +334,7 @@
                         <infoLink id="5109-9e38-2444-5db2" name="Plasma Gun" hidden="false" targetId="112a-baea-9eeb-b1b5" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="13"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="13"/>
                       </costs>
                     </selectionEntry>
                   </selectionEntries>
@@ -352,7 +352,7 @@
                         <infoLink id="57dc-8522-7374-225d" name="Lascannon" hidden="false" targetId="a160-d79e-e7a9-2e9c" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="30"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="30"/>
                       </costs>
                     </selectionEntry>
                     <selectionEntry id="1e50-b9ed-136e-70a9" name="Autocannon" hidden="false" collective="false" import="true" type="upgrade">
@@ -363,7 +363,7 @@
                         <infoLink id="53c4-0efd-e8b6-a21c" name="Autocannon" hidden="false" targetId="6128-e2af-037e-4d1a" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="30"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="30"/>
                       </costs>
                     </selectionEntry>
                     <selectionEntry id="03e9-e1a5-76b3-8e59" name="Missile Launcher" hidden="false" collective="false" import="true" type="upgrade">
@@ -375,7 +375,7 @@
                         <infoLink id="c3ce-71fd-7d9f-633b" name="Missile Launcher (krak)" hidden="false" targetId="4e6c-7b62-ba6d-05cf" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
                       </costs>
                     </selectionEntry>
                     <selectionEntry id="6324-f72c-ddd6-e659" name="Heavy Stubber" hidden="false" collective="false" import="true" type="upgrade">
@@ -386,7 +386,7 @@
                         <infoLink id="fd98-1fba-4707-c808" name="Heavy Stubber" hidden="false" targetId="e055-536f-8cdf-7ec4" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
                       </costs>
                     </selectionEntry>
                     <selectionEntry id="cfb5-42d3-474a-a402" name="Heavy Bolter" hidden="false" collective="false" import="true" type="upgrade">
@@ -397,7 +397,7 @@
                         <infoLink id="0099-5342-46f8-2439" name="Heavy Bolter" hidden="false" targetId="b9aa-366b-bd62-4692" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
                       </costs>
                     </selectionEntry>
                   </selectionEntries>
@@ -420,7 +420,7 @@
             </entryLink>
           </entryLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="da75-34f1-5a88-6fe1" name="Minor Psychic Power" hidden="false" collective="false" import="true" type="upgrade" sortIndex="1">
@@ -428,7 +428,7 @@
             <infoLink id="af07-8817-789e-0b56" name="Minor Psychic Power" hidden="false" targetId="69af-f095-551d-130c" type="rule"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -436,7 +436,7 @@
         <entryLink id="d4a3-d58e-cc88-944f" name="Genestealer Cult Armoury" hidden="false" collective="false" import="true" targetId="1009-6cf9-3398-f840" type="selectionEntryGroup" sortIndex="2"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="40"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="40"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="f3b7-cf64-942c-755e" name="Genestealer Patriarch" hidden="false" collective="false" import="true" type="unit">
@@ -464,7 +464,7 @@
                     <infoLink id="39a6-959b-8502-4032" name="Genestealer" hidden="false" targetId="9425-6f45-da40-bc33" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="16"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="16"/>
                   </costs>
                 </selectionEntry>
               </selectionEntries>
@@ -485,7 +485,7 @@
             </entryLink>
           </entryLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="ae9b-3d92-6aad-27bd" name="Minor Psychic Power" hidden="false" collective="false" import="true" type="upgrade" sortIndex="1">
@@ -493,12 +493,12 @@
             <infoLink id="450a-2471-9c63-3772" name="Minor Psychic Power" hidden="false" targetId="69af-f095-551d-130c" type="rule"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="50"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="50"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="1bf3-367b-b566-54b6" name="Genestealer Hierarch" hidden="false" collective="false" import="true" type="upgrade">
@@ -514,7 +514,7 @@
           <selectionEntries>
             <selectionEntry id="0986-2f32-5ebb-4542" name="Frag Grenades" hidden="false" collective="false" import="true" type="upgrade" sortIndex="3">
               <modifiers>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="1">
                   <repeats>
                     <repeat field="selections" scope="ae89-7dd2-5e48-2ef9" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
                   </repeats>
@@ -527,12 +527,12 @@
                 <infoLink id="6991-16ce-7372-4796" name="Frag Grenades" hidden="false" targetId="9dd4-e950-2419-5934" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="1412-331c-6a40-f68d" name="Krak Grenades" hidden="false" collective="false" import="true" type="upgrade" sortIndex="3">
               <modifiers>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="2">
                   <repeats>
                     <repeat field="selections" scope="ae89-7dd2-5e48-2ef9" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
                   </repeats>
@@ -545,7 +545,7 @@
                 <infoLink id="ba48-4187-3168-a86d" name="Krak Grenades" hidden="false" targetId="9c1b-bf93-059b-27f5" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="0636-f721-8516-17f3" name="Cult Relic" hidden="false" collective="false" import="true" type="upgrade" sortIndex="3">
@@ -556,7 +556,7 @@
                 <infoLink id="27ea-2fb0-ff82-5031" name="Cult Relic" hidden="false" targetId="c8e6-e2a6-e887-5a21" type="rule"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="16"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="16"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -572,7 +572,7 @@
                     <infoLink id="a46c-f353-f5de-8ab3" name="Initiate Bodyguard" hidden="false" targetId="139f-4cb3-8a98-0f56" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="4"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="4"/>
                   </costs>
                 </selectionEntry>
               </selectionEntries>
@@ -602,7 +602,7 @@
                     <infoLink id="f8c0-8369-8f6d-3e57" name="Lasgun" hidden="false" targetId="ce92-3ccf-ee54-f6b1" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
                   </costs>
                 </selectionEntry>
                 <selectionEntry id="50c9-c14b-4b75-2412" name="Shotgun" hidden="false" collective="false" import="true" type="upgrade">
@@ -610,7 +610,7 @@
                     <infoLink id="878f-0eb4-df6c-029a" name="Shotgun" hidden="false" targetId="9882-0cca-b1d2-8e0b" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
                   </costs>
                 </selectionEntry>
                 <selectionEntry id="779e-de3e-4d07-c2e1" name="Laspistol &amp; Close Combat Weapon" hidden="false" collective="false" import="true" type="upgrade">
@@ -619,7 +619,7 @@
                     <infoLink id="0a87-22e1-b5a5-b7f5" name="Close Combat Weapon" hidden="false" targetId="46d5-85f2-d932-f0a2" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
                   </costs>
                 </selectionEntry>
                 <selectionEntry id="671b-8a35-0a3e-6a37" name="Boltgun" hidden="false" collective="false" import="true" type="upgrade">
@@ -627,7 +627,7 @@
                     <infoLink id="6e26-c367-382a-9492" name="Boltgun" hidden="false" targetId="60bf-18fd-f6e6-6eb4" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="2"/>
                   </costs>
                 </selectionEntry>
                 <selectionEntry id="cd18-e234-f8ee-44c7" name="Bolt Pistol &amp; Close Combat Weapon" hidden="false" collective="false" import="true" type="upgrade">
@@ -636,7 +636,7 @@
                     <infoLink id="2b51-8c71-1348-28a0" name="Close Combat Weapon" hidden="false" targetId="46d5-85f2-d932-f0a2" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="2"/>
                   </costs>
                 </selectionEntry>
               </selectionEntries>
@@ -648,7 +648,7 @@
                     <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ee67-1567-3098-6b8e" type="max"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
                   </costs>
                 </selectionEntry>
               </selectionEntries>
@@ -666,7 +666,7 @@
                         <infoLink id="6357-2573-9dce-6774" name="Flamer" hidden="false" targetId="9177-ce8a-92e3-157e" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="6"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="6"/>
                       </costs>
                     </selectionEntry>
                     <selectionEntry id="0437-7b55-d65f-d2f2" name="Meltagun" hidden="false" collective="false" import="true" type="upgrade">
@@ -677,7 +677,7 @@
                         <infoLink id="db8b-d1d0-4b61-ab06" name="Meltagun" hidden="false" targetId="737d-c7ef-4cb5-e6fa" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="13"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="13"/>
                       </costs>
                     </selectionEntry>
                     <selectionEntry id="dca1-e05c-5049-2e94" name="Grenade Launcher" hidden="false" collective="false" import="true" type="upgrade">
@@ -689,7 +689,7 @@
                         <infoLink id="39e7-99e5-38da-1b75" name="Grenade Launcher (krak)" hidden="false" targetId="d236-a268-4f05-49f0" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="13"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="13"/>
                       </costs>
                     </selectionEntry>
                     <selectionEntry id="6333-b136-f3ca-0597" name="Plasma Gun" hidden="false" collective="false" import="true" type="upgrade">
@@ -700,7 +700,7 @@
                         <infoLink id="4064-60e2-22e1-4cc0" name="Plasma Gun" hidden="false" targetId="112a-baea-9eeb-b1b5" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="13"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="13"/>
                       </costs>
                     </selectionEntry>
                   </selectionEntries>
@@ -718,7 +718,7 @@
                         <infoLink id="6238-5bec-be27-c4f6" name="Lascannon" hidden="false" targetId="a160-d79e-e7a9-2e9c" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="30"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="30"/>
                       </costs>
                     </selectionEntry>
                     <selectionEntry id="a0fa-dea1-7cee-3d21" name="Autocannon" hidden="false" collective="false" import="true" type="upgrade">
@@ -729,7 +729,7 @@
                         <infoLink id="879c-ac7a-b1b3-1d60" name="Autocannon" hidden="false" targetId="6128-e2af-037e-4d1a" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="30"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="30"/>
                       </costs>
                     </selectionEntry>
                     <selectionEntry id="280c-7b7a-5162-c693" name="Missile Launcher" hidden="false" collective="false" import="true" type="upgrade">
@@ -741,7 +741,7 @@
                         <infoLink id="c4ea-c7ca-3bbe-1c1b" name="Missile Launcher (krak)" hidden="false" targetId="4e6c-7b62-ba6d-05cf" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
                       </costs>
                     </selectionEntry>
                     <selectionEntry id="339e-c9cd-9fdc-5528" name="Heavy Stubber" hidden="false" collective="false" import="true" type="upgrade">
@@ -752,7 +752,7 @@
                         <infoLink id="2642-586c-8b5c-01fa" name="Heavy Stubber" hidden="false" targetId="e055-536f-8cdf-7ec4" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
                       </costs>
                     </selectionEntry>
                     <selectionEntry id="edf6-5ce3-69f3-3312" name="Heavy Bolter" hidden="false" collective="false" import="true" type="upgrade">
@@ -763,7 +763,7 @@
                         <infoLink id="9f7e-130d-2361-1856" name="Heavy Bolter" hidden="false" targetId="b9aa-366b-bd62-4692" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
                       </costs>
                     </selectionEntry>
                   </selectionEntries>
@@ -786,7 +786,7 @@
             </entryLink>
           </entryLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -794,7 +794,7 @@
         <entryLink id="d275-786e-957f-cb2e" name="Genestealer Cult Armoury" hidden="false" collective="false" import="true" targetId="1009-6cf9-3398-f840" type="selectionEntryGroup" sortIndex="1"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="e51d-d0f7-ea85-6f6b" name="Genestealers" hidden="false" collective="false" import="true" type="upgrade">
@@ -821,14 +821,14 @@
                 <infoLink id="7c13-93c2-5736-0f82" name="Genestealer" hidden="false" targetId="9425-6f45-da40-bc33" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="16"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="16"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="d5c7-c22b-03ee-40ba" name="Genestealer Hybrids" hidden="false" collective="false" import="true" type="upgrade">
@@ -838,7 +838,7 @@
       <selectionEntries>
         <selectionEntry id="7402-a355-e63a-afa2" name="Frag Genades" hidden="false" collective="false" import="true" type="upgrade" sortIndex="4">
           <modifiers>
-            <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1">
+            <modifier type="increment" field="4deb-313d-6685-f48b" value="1">
               <repeats>
                 <repeat field="selections" scope="d5c7-c22b-03ee-40ba" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
               </repeats>
@@ -851,12 +851,12 @@
             <infoLink id="9337-34e7-7430-0caa" name="Frag Grenades" hidden="false" targetId="9dd4-e950-2419-5934" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="3e7c-8626-0038-293a" name="Krak Genades" hidden="false" collective="false" import="true" type="upgrade" sortIndex="4">
           <modifiers>
-            <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2">
+            <modifier type="increment" field="4deb-313d-6685-f48b" value="2">
               <repeats>
                 <repeat field="selections" scope="d5c7-c22b-03ee-40ba" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
               </repeats>
@@ -869,7 +869,7 @@
             <infoLink id="b6cb-684b-7502-213c" name="Krak Grenades" hidden="false" targetId="9c1b-bf93-059b-27f5" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -885,7 +885,7 @@
                 <infoLink id="4508-5b5e-61a5-57e7" name="Hybrid Neophyte" hidden="false" targetId="0319-1fd5-60b2-119d" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="12"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="12"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="6655-8655-4c16-6387" name="Hybrid Acolyte" hidden="false" collective="false" import="true" type="model">
@@ -893,7 +893,7 @@
                 <infoLink id="8690-c1b3-c527-c85d" name="Hybrid Acolyte" hidden="false" targetId="3ba5-57ad-2116-ee4f" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -923,7 +923,7 @@
                 <infoLink id="3773-d751-6f48-c23a" name="Lasgun" hidden="false" targetId="ce92-3ccf-ee54-f6b1" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="cb93-d43b-c81d-7fda" name="Shotgun" hidden="false" collective="false" import="true" type="upgrade">
@@ -931,7 +931,7 @@
                 <infoLink id="13e3-ec9e-9e0a-ee55" name="Shotgun" hidden="false" targetId="9882-0cca-b1d2-8e0b" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="2600-fe70-6e15-8cbe" name="Laspistol &amp; Close Combat Weapon" hidden="false" collective="false" import="true" type="upgrade">
@@ -940,7 +940,7 @@
                 <infoLink id="e084-d30a-2368-8f22" name="Close Combat Weapon" hidden="false" targetId="46d5-85f2-d932-f0a2" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="009b-8b05-b145-87d3" name="Bolt Pistol &amp; Close Combat Weapon" hidden="false" collective="false" import="true" type="upgrade">
@@ -949,7 +949,7 @@
                 <infoLink id="090d-6f1e-3669-6b24" name="Close Combat Weapon" hidden="false" targetId="46d5-85f2-d932-f0a2" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="2"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -964,7 +964,7 @@
                 <infoLink id="a06d-6b4f-f5f7-2092" name="Autocannon" hidden="false" targetId="6128-e2af-037e-4d1a" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="f874-85af-ad58-40c1" name="Heavy Bolter" hidden="false" collective="false" import="true" type="upgrade">
@@ -972,7 +972,7 @@
                 <infoLink id="b3ce-1142-84de-5049" name="Heavy Bolter" hidden="false" targetId="b9aa-366b-bd62-4692" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="6c42-9bab-78b8-1caf" name="Heavy Stubber" hidden="false" collective="false" import="true" type="upgrade">
@@ -980,7 +980,7 @@
                 <infoLink id="682a-f908-840e-d4c6" name="Heavy Stubber" hidden="false" targetId="e055-536f-8cdf-7ec4" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="8acc-85c2-28c8-c698" name="Lascannon" hidden="false" collective="false" import="true" type="upgrade">
@@ -988,7 +988,7 @@
                 <infoLink id="0cda-d3cb-a5d4-88ba" name="Lascannon" hidden="false" targetId="a160-d79e-e7a9-2e9c" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="8c32-50fe-a1e8-9b39" name="Missile Launcher" hidden="false" collective="false" import="true" type="upgrade">
@@ -997,7 +997,7 @@
                 <infoLink id="31b6-9d65-7853-371d" name="Missile Launcher (krak)" hidden="false" targetId="4e6c-7b62-ba6d-05cf" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="a95e-e9e0-57fb-523c" name="Flamer" hidden="false" collective="false" import="true" type="upgrade">
@@ -1005,7 +1005,7 @@
                 <infoLink id="9b50-45ba-2039-d6cb" name="Flamer" hidden="false" targetId="9177-ce8a-92e3-157e" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="9"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="9"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="3b5f-ffcc-2055-fae7" name="Grenade Launcher" hidden="false" collective="false" import="true" type="upgrade">
@@ -1014,7 +1014,7 @@
                 <infoLink id="701d-f71a-7bb8-279d" name="Grenade Launcher (krak)" hidden="false" targetId="d236-a268-4f05-49f0" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="12"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="12"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="540a-35de-14cf-79d6" name="Meltagun" hidden="false" collective="false" import="true" type="upgrade">
@@ -1022,7 +1022,7 @@
                 <infoLink id="cbff-f63a-651e-4219" name="Meltagun" hidden="false" targetId="737d-c7ef-4cb5-e6fa" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="14"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="14"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="4d77-7039-c02e-8469" name="Plasma Gun" hidden="false" collective="false" import="true" type="upgrade">
@@ -1030,7 +1030,7 @@
                 <infoLink id="6018-a121-5694-4a36" name="Plasma Gun" hidden="false" targetId="112a-baea-9eeb-b1b5" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="14"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="14"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="de82-5d16-e874-c76c" name="Multi-Melta" hidden="false" collective="false" import="true" type="upgrade">
@@ -1041,7 +1041,7 @@
                 <infoLink id="ce4e-8f8a-6779-e363" name="Multi-melta" hidden="false" targetId="7077-4e34-5c92-5320" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="40"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="40"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="9dd9-356f-ee15-6032" name="Plasma Cannon" hidden="false" collective="false" import="true" type="upgrade">
@@ -1052,7 +1052,7 @@
                 <infoLink id="8a53-f5af-af5b-5eb3" name="Plasma Gun" hidden="false" targetId="112a-baea-9eeb-b1b5" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="40"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="40"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -1078,7 +1078,7 @@
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="d979-c5f0-6d5b-cba6" name="Brood Brothers Comrades" hidden="false" collective="false" import="true" type="upgrade">
@@ -1089,7 +1089,7 @@
       <selectionEntries>
         <selectionEntry id="eeb4-4c3f-fc95-8ab4" name="Frag Genades" hidden="false" collective="false" import="true" type="upgrade" sortIndex="3">
           <modifiers>
-            <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1">
+            <modifier type="increment" field="4deb-313d-6685-f48b" value="1">
               <repeats>
                 <repeat field="selections" scope="d979-c5f0-6d5b-cba6" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
               </repeats>
@@ -1102,12 +1102,12 @@
             <infoLink id="f5d6-f3c8-f21f-1b8c" name="Frag Grenades" hidden="false" targetId="9dd4-e950-2419-5934" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="0fd9-3c40-b00d-f143" name="Krak Genades" hidden="false" collective="false" import="true" type="upgrade" sortIndex="3">
           <modifiers>
-            <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2">
+            <modifier type="increment" field="4deb-313d-6685-f48b" value="2">
               <repeats>
                 <repeat field="selections" scope="d979-c5f0-6d5b-cba6" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
               </repeats>
@@ -1120,7 +1120,7 @@
             <infoLink id="e620-f0ae-1f17-4202" name="Krak Grenades" hidden="false" targetId="9c1b-bf93-059b-27f5" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -1140,7 +1140,7 @@
                 <infoLink id="53ab-7c8b-1566-4b9a" name="Comrade" hidden="false" targetId="eea0-e41d-886f-0cb1" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="8"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="8"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="ddb1-b2ad-c4ef-20c5" name="Hybrid Neophyte" hidden="false" collective="false" import="true" type="model">
@@ -1161,7 +1161,7 @@
                 <entryLink id="0d26-eeff-872a-4364" name="Genestealer Cult Armoury" hidden="false" collective="false" import="true" targetId="1009-6cf9-3398-f840" type="selectionEntryGroup"/>
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="12"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="12"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="765e-f5ea-1ed0-413e" name="Hybrid Acolyte" hidden="false" collective="false" import="true" type="model">
@@ -1182,7 +1182,7 @@
                 <entryLink id="8aad-3b9c-7588-d451" name="Genestealer Cult Armoury" hidden="false" collective="false" import="true" targetId="1009-6cf9-3398-f840" type="selectionEntryGroup"/>
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -1212,7 +1212,7 @@
                 <infoLink id="18d9-46ea-3194-4230" name="Lasgun" hidden="false" targetId="ce92-3ccf-ee54-f6b1" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="2bca-a995-70b8-71c9" name="Shotgun" hidden="false" collective="false" import="true" type="upgrade">
@@ -1220,7 +1220,7 @@
                 <infoLink id="a846-791c-5bd2-01c0" name="Shotgun" hidden="false" targetId="9882-0cca-b1d2-8e0b" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="f238-55cb-1504-cbdd" name="Laspistol &amp; Close Combat Weapon" hidden="false" collective="false" import="true" type="upgrade">
@@ -1229,7 +1229,7 @@
                 <infoLink id="9563-45d1-058b-20f9" name="Close Combat Weapon" hidden="false" targetId="46d5-85f2-d932-f0a2" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="4456-93ae-e4f4-9d20" name="Boltgun" hidden="false" collective="false" import="true" type="upgrade">
@@ -1237,7 +1237,7 @@
                 <infoLink id="3f4d-727f-a1a6-aa24" name="Boltgun" hidden="false" targetId="60bf-18fd-f6e6-6eb4" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="3"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="3"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -1252,7 +1252,7 @@
                 <infoLink id="8780-1876-b94a-e5a8" name="Flamer" hidden="false" targetId="9177-ce8a-92e3-157e" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="3"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="3"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="9078-1cfa-ab9f-d2b0" name="Meltagun" hidden="false" collective="false" import="true" type="upgrade">
@@ -1260,7 +1260,7 @@
                 <infoLink id="314f-f09f-43eb-78f3" name="Meltagun" hidden="false" targetId="737d-c7ef-4cb5-e6fa" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="8"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="8"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="c601-1550-1e66-886d" name="Plasma Gun" hidden="false" collective="false" import="true" type="upgrade">
@@ -1268,7 +1268,7 @@
                 <infoLink id="49a2-d850-8d91-d52b" name="Plasma Gun" hidden="false" targetId="112a-baea-9eeb-b1b5" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="8"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="8"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="ecb7-6604-3c81-035d" name="Grenade Launcher" hidden="false" collective="false" import="true" type="upgrade">
@@ -1277,7 +1277,7 @@
                 <infoLink id="d878-aeec-833c-8c42" name="Grenade Launcher (krak)" hidden="false" targetId="d236-a268-4f05-49f0" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="8"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="8"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -1292,7 +1292,7 @@
                 <infoLink id="5bb8-db75-8108-64d5" name="Lascannon" hidden="false" targetId="a160-d79e-e7a9-2e9c" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="d170-ce9a-d186-01c3" name="Autocannon" hidden="false" collective="false" import="true" type="upgrade">
@@ -1300,7 +1300,7 @@
                 <infoLink id="fa3e-26b0-c918-5c8d" name="Autocannon" hidden="false" targetId="6128-e2af-037e-4d1a" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="ab66-5c19-f1f2-b45b" name="Missile Launcher" hidden="false" collective="false" import="true" type="upgrade">
@@ -1309,7 +1309,7 @@
                 <infoLink id="69a8-aa21-337b-e4da" name="Missile Launcher (krak)" hidden="false" targetId="4e6c-7b62-ba6d-05cf" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="3a5f-f608-3f7a-41f7" name="Heavy Bolter" hidden="false" collective="false" import="true" type="upgrade">
@@ -1317,7 +1317,7 @@
                 <infoLink id="63e3-fccc-0edd-e238" name="Heavy Bolter" hidden="false" targetId="b9aa-366b-bd62-4692" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="65b6-807c-155e-1722" name="Multi-Melta" hidden="false" collective="false" import="true" type="upgrade">
@@ -1325,7 +1325,7 @@
                 <infoLink id="a07d-9355-9495-39d0" name="Multi-melta" hidden="false" targetId="7077-4e34-5c92-5320" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="50"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="50"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="d8de-505c-b3c9-d394" name="Plasma Cannon" hidden="false" collective="false" import="true" type="upgrade">
@@ -1333,7 +1333,7 @@
                 <infoLink id="8961-0725-4586-2574" name="Plasma Cannon" hidden="false" targetId="9a19-ea1c-3d75-94aa" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="45"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="45"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -1354,7 +1354,7 @@
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="cd4a-8b5f-f9e3-bc91" name="Sentinel Squadron" hidden="false" collective="false" import="true" type="upgrade">
@@ -1385,7 +1385,7 @@
                     <infoLink id="32af-9053-d14a-c28e" name="Multi-laser" hidden="false" targetId="63ed-7ae2-0dce-e02e" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
                   </costs>
                 </selectionEntry>
                 <selectionEntry id="4389-a141-14ee-589c" name="Heavy Flamer" hidden="false" collective="false" import="true" type="upgrade">
@@ -1393,7 +1393,7 @@
                     <infoLink id="c6a8-1601-41fa-6ceb" name="Heavy Flamer" hidden="false" targetId="6d36-2c09-dfc3-f257" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
                   </costs>
                 </selectionEntry>
               </selectionEntries>
@@ -1403,12 +1403,12 @@
             <entryLink id="27b0-660c-8236-fd59" name="Vehicle Upgrades" hidden="false" collective="false" import="true" targetId="4e97-0b02-a10d-56e4" type="selectionEntryGroup" sortIndex="2"/>
           </entryLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="f83e-76c5-0362-08ff" name="Brood Brothers Bikers" hidden="false" collective="false" import="true" type="upgrade">
@@ -1420,7 +1420,7 @@
       <selectionEntries>
         <selectionEntry id="d5a1-e689-5e85-fa42" name="Firebombs" hidden="false" collective="false" import="true" type="upgrade" sortIndex="3">
           <modifiers>
-            <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1">
+            <modifier type="increment" field="4deb-313d-6685-f48b" value="1">
               <repeats>
                 <repeat field="selections" scope="f83e-76c5-0362-08ff" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
               </repeats>
@@ -1430,7 +1430,7 @@
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c943-b70c-5cef-de2f" type="max"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -1450,7 +1450,7 @@
                 <infoLink id="c9e6-d9e5-e82e-0bf3" name="Initiate Biker" hidden="false" targetId="45b0-dc02-0284-a288" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="ad5d-9899-0d94-46bd" name="Hybrid Acolyte Bike &amp; Sidecare" hidden="false" collective="false" import="true" type="model">
@@ -1464,7 +1464,7 @@
                 <entryLink id="747d-056c-4a02-e523" name="Genestealer Cult Armoury" hidden="false" collective="false" import="true" targetId="1009-6cf9-3398-f840" type="selectionEntryGroup"/>
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -1494,7 +1494,7 @@
                 <infoLink id="f5fd-d2b1-e9da-064a" name="Lasgun" hidden="false" targetId="ce92-3ccf-ee54-f6b1" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="1"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="1"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="af4e-2521-1ede-3155" name="Shotgun" hidden="false" collective="false" import="true" type="upgrade">
@@ -1502,7 +1502,7 @@
                 <infoLink id="5d94-bf20-60a0-1a1d" name="Shotgun" hidden="false" targetId="9882-0cca-b1d2-8e0b" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="1"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="1"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="e27e-66ac-8555-ec12" name="Laspistol/Autopistol" hidden="false" collective="false" import="true" type="upgrade">
@@ -1511,7 +1511,7 @@
                 <infoLink id="3571-4825-2a28-8902" name="Close Combat Weapon" hidden="false" targetId="46d5-85f2-d932-f0a2" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -1526,7 +1526,7 @@
                 <infoLink id="2bf5-1ac0-8615-4986" name="Flamer" hidden="false" targetId="9177-ce8a-92e3-157e" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="8"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="8"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="acec-5d57-2db2-e55f" name="Bolter" hidden="false" collective="false" import="true" type="upgrade">
@@ -1534,7 +1534,7 @@
                 <infoLink id="3eee-d2e4-8da5-e4d3" name="Boltgun" hidden="false" targetId="60bf-18fd-f6e6-6eb4" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="3"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="3"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="8751-75e4-8b0f-c026" name="Grenade Launcher" hidden="false" collective="false" import="true" type="upgrade">
@@ -1543,14 +1543,14 @@
                 <infoLink id="87a5-d097-982c-e9c2" name="Grenade Launcher (krak)" hidden="false" targetId="d236-a268-4f05-49f0" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="8"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="8"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="8873-179b-d875-eb3a" name="Cult Truckers" hidden="false" collective="false" import="true" type="upgrade">
@@ -1572,7 +1572,7 @@
                 <infoLink id="d667-57f9-58e8-f2a5" name="Initiate" hidden="false" targetId="c429-486d-5506-c681" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="4"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="4"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -1587,7 +1587,7 @@
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="c109-17f2-b9be-d81e" name="Brood Brothers Heavy Weapon Teams" hidden="false" collective="false" import="true" type="upgrade">
@@ -1609,7 +1609,7 @@
                 <infoLink id="029e-f356-f5df-13b9" name="Comrade" hidden="false" targetId="eea0-e41d-886f-0cb1" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="8"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="8"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -1630,7 +1630,7 @@
                 <entryLink id="cd43-7fbc-9381-c47e" name="Genestealer Cult Armoury" hidden="false" collective="false" import="true" targetId="1009-6cf9-3398-f840" type="selectionEntryGroup"/>
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="37cc-eba1-8272-399a" name="Hybrid Neophyte" hidden="false" collective="false" import="true" type="model">
@@ -1644,7 +1644,7 @@
                 <entryLink id="8a5a-8080-1847-5c19" name="Genestealer Cult Armoury" hidden="false" collective="false" import="true" targetId="1009-6cf9-3398-f840" type="selectionEntryGroup"/>
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="12"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="12"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -1659,7 +1659,7 @@
                 <infoLink id="b312-77ba-e4b3-abba" name="Lascannon" hidden="false" targetId="a160-d79e-e7a9-2e9c" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="30"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="30"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="1285-d8c6-54d3-b33b" name="Autocannon" hidden="false" collective="false" import="true" type="upgrade">
@@ -1667,7 +1667,7 @@
                 <infoLink id="1f68-3051-6d20-45aa" name="Autocannon" hidden="false" targetId="6128-e2af-037e-4d1a" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="d58a-3de6-e482-1bac" name="Missile Launcher" hidden="false" collective="false" import="true" type="upgrade">
@@ -1676,7 +1676,7 @@
                 <infoLink id="8e9c-24b8-9987-0d23" name="Missile Launcher (krak)" hidden="false" targetId="4e6c-7b62-ba6d-05cf" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="740a-8c3a-0f72-2d67" name="Heavy Bolter" hidden="false" collective="false" import="true" type="upgrade">
@@ -1684,14 +1684,14 @@
                 <infoLink id="3cec-1177-0527-3964" name="Heavy Bolter" hidden="false" targetId="b9aa-366b-bd62-4692" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="578c-4209-fa8c-2612" name="Leman Russ" hidden="false" collective="false" import="true" type="upgrade">
@@ -1711,7 +1711,7 @@
                 <infoLink id="b0f6-fed0-30ba-9023" name="Battle Cannon" hidden="false" targetId="3a2e-94e4-b9a3-bb11" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="40"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="40"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="9a73-1896-beb5-dfcb" name="Twin-Linked Autocannon" hidden="false" collective="false" import="true" type="upgrade">
@@ -1723,7 +1723,7 @@
                 </infoLink>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -1739,7 +1739,7 @@
                 <infoLink id="d854-b14e-32a3-fbc7" name="Heavy Bolter" hidden="false" targetId="b9aa-366b-bd62-4692" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="2d06-8deb-75bd-a8a3" name="Lascannon" hidden="false" collective="false" import="true" type="upgrade">
@@ -1747,7 +1747,7 @@
                 <infoLink id="a31f-5ad5-ea57-ec4b" name="Lascannon" hidden="false" targetId="a160-d79e-e7a9-2e9c" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -1762,7 +1762,7 @@
                 <infoLink id="5a52-5f99-b2a0-5ed6" name="Heavy Bolter" hidden="false" targetId="b9aa-366b-bd62-4692" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="be78-e5c2-7c41-8ad8" name="Heavy Flamers" hidden="false" collective="false" import="true" type="upgrade">
@@ -1770,7 +1770,7 @@
                 <infoLink id="7b06-2404-f8f7-eeab" name="Heavy Flamer" hidden="false" targetId="6d36-2c09-dfc3-f257" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -1780,7 +1780,7 @@
         <entryLink id="0dc9-eacc-3aab-55b2" name="Vehicle Upgrades" hidden="false" collective="false" import="true" targetId="4e97-0b02-a10d-56e4" type="selectionEntryGroup" sortIndex="4"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="110"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="110"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="c2d1-c693-723f-7f50" name="Captured Predator" hidden="false" collective="false" import="true" type="upgrade">
@@ -1800,7 +1800,7 @@
                 <infoLink id="0b22-f2d5-f9b8-3b8b" name="Autocannon" hidden="false" targetId="6128-e2af-037e-4d1a" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="afbb-e239-50af-47bb" name="Twin-Linked Lascannon" hidden="false" collective="false" import="true" type="upgrade">
@@ -1812,7 +1812,7 @@
                 </infoLink>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -1827,7 +1827,7 @@
                 <infoLink id="f80b-e9ee-59e0-cff7" name="Heavy Bolter" hidden="false" targetId="b9aa-366b-bd62-4692" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="df84-176d-0e3f-d052" name="Lascannons" hidden="false" collective="false" import="true" type="upgrade">
@@ -1835,7 +1835,7 @@
                 <infoLink id="aa41-a725-687f-4bbf" name="Lascannon" hidden="false" targetId="a160-d79e-e7a9-2e9c" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -1845,7 +1845,7 @@
         <entryLink id="75f8-b858-0c65-d0b0" name="Vehicle Upgrades" hidden="false" collective="false" import="true" targetId="4e97-0b02-a10d-56e4" type="selectionEntryGroup" sortIndex="3"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="110"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="110"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="1b7e-5f26-c66a-91aa" name="Captured Rhino" hidden="false" collective="false" import="true" type="upgrade">
@@ -1858,7 +1858,7 @@
         <entryLink id="d845-2108-99ab-5fc5" name="Vehicle Upgrades" hidden="false" collective="false" import="true" targetId="4e97-0b02-a10d-56e4" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="50"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="50"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="0330-4681-ecb1-08a9" name="Cult Limousine" hidden="false" collective="false" import="true" type="upgrade">
@@ -1872,7 +1872,7 @@
         <infoLink id="ce95-943b-bebb-9736" name="Limousine" hidden="false" targetId="4cd0-7656-d3fb-3f2e" type="profile"/>
       </infoLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="7778-7e9b-e1ca-92f8" name="Chimera" hidden="false" collective="false" import="true" type="unit">
@@ -1900,7 +1900,7 @@
                 <infoLink id="610a-2d77-51b5-ee15" name="Heavy Bolter" hidden="false" targetId="b9aa-366b-bd62-4692" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="3430-5296-d92d-5dae" name="Heavy Flamer" hidden="false" collective="false" import="true" type="upgrade">
@@ -1908,7 +1908,7 @@
                 <infoLink id="d5fd-8f80-fd1f-c127" name="Heavy Flamer" hidden="false" targetId="6d36-2c09-dfc3-f257" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -1924,7 +1924,7 @@
                 <infoLink id="009f-57c5-7435-7a8d" name="Heavy Bolter" hidden="false" targetId="b9aa-366b-bd62-4692" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="8df1-f753-cf09-ba24" name="Heavy Flamer" hidden="false" collective="false" import="true" type="upgrade">
@@ -1932,7 +1932,7 @@
                 <infoLink id="cd31-8157-70bf-719e" name="Heavy Flamer" hidden="false" targetId="6d36-2c09-dfc3-f257" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="8303-ae7a-4437-7d4c" name="Multi-laser" hidden="false" collective="false" import="true" type="upgrade">
@@ -1940,7 +1940,7 @@
                 <infoLink id="f3b5-6e5d-ff7c-e16b" name="Multi-laser" hidden="false" targetId="63ed-7ae2-0dce-e02e" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -1950,7 +1950,7 @@
         <entryLink id="0137-d409-9830-75e4" name="Vehicle Upgrades" hidden="false" collective="false" import="true" targetId="4e97-0b02-a10d-56e4" type="selectionEntryGroup" sortIndex="2"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="70"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="70"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="e26a-9243-f94b-ce39" name="Cult Truck" hidden="false" collective="false" import="true" type="upgrade" collapsible="true">
@@ -1964,7 +1964,7 @@
         <entryLink id="14bf-21ea-43ed-1650" name="Vehicle Upgrades" hidden="false" collective="false" import="true" targetId="4e97-0b02-a10d-56e4" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="60a2-3961-8deb-e9aa" name="Brood Brothers Initiates" hidden="false" collective="false" import="true" type="unit">
@@ -1980,7 +1980,7 @@
       <selectionEntries>
         <selectionEntry id="436e-87c0-2217-8198" name="Firebombs" hidden="false" collective="false" import="true" type="upgrade" sortIndex="3">
           <modifiers>
-            <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1">
+            <modifier type="increment" field="4deb-313d-6685-f48b" value="1">
               <repeats>
                 <repeat field="selections" scope="60a2-3961-8deb-e9aa" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
               </repeats>
@@ -1990,7 +1990,7 @@
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d9b4-2fa7-8d52-c2d2" type="max"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="de83-be44-083e-eb48" name="Relic" hidden="false" collective="false" import="true" type="upgrade" sortIndex="3">
@@ -1998,7 +1998,7 @@
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b6e3-c7a5-262c-3d30" type="max"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -2018,7 +2018,7 @@
                 <infoLink id="9fe1-10c9-cce5-db68" name="Initiate" hidden="false" targetId="c429-486d-5506-c681" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="4"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="4"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="0f2f-6b37-eb66-ccb8" name="Hybrid Neophyte" hidden="false" collective="false" import="true" type="model">
@@ -2039,7 +2039,7 @@
                 <entryLink id="93e6-6230-4ab7-3451" name="Genestealer Cult Armoury" hidden="false" collective="false" import="true" targetId="1009-6cf9-3398-f840" type="selectionEntryGroup"/>
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="12"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="12"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="15f7-d73d-a263-48bf" name="Hybrid Acolyte" hidden="false" collective="false" import="true" type="model">
@@ -2060,7 +2060,7 @@
                 <entryLink id="e5c0-987d-4ed2-e1bb" name="Genestealer Cult Armoury" hidden="false" collective="false" import="true" targetId="1009-6cf9-3398-f840" type="selectionEntryGroup"/>
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -2090,7 +2090,7 @@
                 <infoLink id="e83f-e905-f81d-c9f4" name="Shotgun" hidden="false" targetId="9882-0cca-b1d2-8e0b" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="1"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="1"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="fe79-9ba0-d055-4353" name="Close Combat Weapon" hidden="false" collective="false" import="true" type="upgrade">
@@ -2098,7 +2098,7 @@
                 <infoLink id="03e4-d6a0-7e20-6904" name="Close Combat Weapon" hidden="false" targetId="46d5-85f2-d932-f0a2" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="4b3d-6ed1-3d37-6b53" name="Laspistol &amp; Close Combat Weapon" hidden="false" collective="false" import="true" type="upgrade">
@@ -2107,7 +2107,7 @@
                 <infoLink id="4180-dc4b-51b1-8a26" name="Close Combat Weapon" hidden="false" targetId="46d5-85f2-d932-f0a2" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="2"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="0309-f680-6d6c-6c94" name="2x Close Combat Weapon" hidden="false" collective="false" import="true" type="upgrade">
@@ -2115,7 +2115,7 @@
                 <infoLink id="f4e8-c0a3-e90f-3266" name="Close Combat Weapon" hidden="false" targetId="46d5-85f2-d932-f0a2" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="1"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="1"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="26b8-2836-6eff-2622" name="Lasgun/Autogun" hidden="false" collective="false" import="true" type="upgrade">
@@ -2123,7 +2123,7 @@
                 <infoLink id="47b9-f126-de88-80c3" name="Lasgun" hidden="false" targetId="ce92-3ccf-ee54-f6b1" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="1"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="1"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="21d3-668c-c440-a66f" name="Laspistol/Autopistol" hidden="false" collective="false" import="true" type="upgrade">
@@ -2131,7 +2131,7 @@
                 <infoLink id="048f-43a9-00bf-570e" name="Laspistol" hidden="false" targetId="95a9-d270-d218-1772" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -2146,7 +2146,7 @@
                 <infoLink id="4d1b-e09a-b04f-e273" name="Flamer" hidden="false" targetId="9177-ce8a-92e3-157e" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="6"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="6"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="f8a9-b04b-bd9a-e865" name="Bolter" hidden="false" collective="false" import="true" type="upgrade">
@@ -2154,7 +2154,7 @@
                 <infoLink id="f990-ac82-bee6-5c80" name="Boltgun" hidden="false" targetId="60bf-18fd-f6e6-6eb4" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="3"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="3"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="14c8-1bd3-0cd6-cc64" name="Grenade Launcher" hidden="false" collective="false" import="true" type="upgrade">
@@ -2163,7 +2163,7 @@
                 <infoLink id="3087-410f-cf4b-7836" name="Grenade Launcher (krak)" hidden="false" targetId="d236-a268-4f05-49f0" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="8"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="8"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -2190,7 +2190,7 @@
                 <infoLink id="af41-334c-bee1-e566" name="Lascannon" hidden="false" targetId="a160-d79e-e7a9-2e9c" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="17"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="17"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="0127-be39-01f5-339e" name="Autocannon" hidden="false" collective="false" import="true" type="upgrade">
@@ -2210,7 +2210,7 @@
                 <infoLink id="60ce-4531-e344-3601" name="Autocannon" hidden="false" targetId="6128-e2af-037e-4d1a" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="12"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="12"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="2684-ffbd-1958-13e9" name="Missile Launcher" hidden="false" collective="false" import="true" type="upgrade">
@@ -2231,7 +2231,7 @@
                 <infoLink id="aa68-d894-0d37-adee" name="Missile Launcher (krak)" hidden="false" targetId="4e6c-7b62-ba6d-05cf" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="12"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="12"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="3738-62f4-918f-a58d" name="Heavy Bolter" hidden="false" collective="false" import="true" type="upgrade">
@@ -2251,7 +2251,7 @@
                 <infoLink id="140a-eb98-c939-3b5b" name="Heavy Bolter" hidden="false" targetId="b9aa-366b-bd62-4692" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="dc12-7176-a615-1407" name="Heavy Stubber" hidden="false" collective="false" import="true" type="upgrade">
@@ -2259,14 +2259,14 @@
                 <infoLink id="2d88-660c-e577-4dcb" name="Multi-melta" hidden="false" targetId="7077-4e34-5c92-5320" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="6"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="6"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="f8e9-87f7-bff2-64fc" name="Manos the Mad" hidden="false" collective="false" import="true" type="unit">
@@ -2306,7 +2306,7 @@
         <infoLink id="8565-4c3b-84db-6527" name="Close Combat Weapon" hidden="false" targetId="46d5-85f2-d932-f0a2" type="profile"/>
       </infoLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="60"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="60"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="51ef-a65a-726b-34b1" name="Janos Armistadt" hidden="false" collective="false" import="true" type="upgrade">
@@ -2360,7 +2360,7 @@ The power will only work on living creatures, so Vehicles, Daemons, Necrons, Tho
                     <infoLink id="c157-36d1-cde0-6d64" name="Cult Relic" hidden="false" targetId="c8e6-e2a6-e887-5a21" type="rule"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="16"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="16"/>
                   </costs>
                 </selectionEntry>
               </selectionEntries>
@@ -2387,7 +2387,7 @@ This special attack can also be used against vehicles as well, with each model c
                         <infoLink id="6443-c412-e2a8-5746" name="Close Combat Weapon" hidden="false" targetId="46d5-85f2-d932-f0a2" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="9"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="9"/>
                       </costs>
                     </selectionEntry>
                   </selectionEntries>
@@ -2399,12 +2399,12 @@ This special attack can also be used against vehicles as well, with each model c
                         <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2211-dd96-0231-bb74" type="max"/>
                       </constraints>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
                       </costs>
                     </selectionEntry>
                     <selectionEntry id="7109-3e16-4575-8cb0" name="Frag Genades" hidden="false" collective="false" import="true" type="upgrade">
                       <modifiers>
-                        <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1">
+                        <modifier type="increment" field="4deb-313d-6685-f48b" value="1">
                           <repeats>
                             <repeat field="selections" scope="9636-c6ec-d5aa-ed36" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
                           </repeats>
@@ -2417,12 +2417,12 @@ This special attack can also be used against vehicles as well, with each model c
                         <infoLink id="d122-c3cb-bba5-0152" name="Frag Grenades" hidden="false" targetId="9dd4-e950-2419-5934" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
                       </costs>
                     </selectionEntry>
                     <selectionEntry id="5025-62a5-4ac4-756c" name="Krak Genades" hidden="false" collective="false" import="true" type="upgrade">
                       <modifiers>
-                        <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2">
+                        <modifier type="increment" field="4deb-313d-6685-f48b" value="2">
                           <repeats>
                             <repeat field="selections" scope="9636-c6ec-d5aa-ed36" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
                           </repeats>
@@ -2435,7 +2435,7 @@ This special attack can also be used against vehicles as well, with each model c
                         <infoLink id="680c-a656-2114-d17b" name="Krak Grenades" hidden="false" targetId="9c1b-bf93-059b-27f5" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
                       </costs>
                     </selectionEntry>
                   </selectionEntries>
@@ -2453,7 +2453,7 @@ This special attack can also be used against vehicles as well, with each model c
                             <infoLink id="9165-0111-6811-13d6" name="Flamer" hidden="false" targetId="9177-ce8a-92e3-157e" type="profile"/>
                           </infoLinks>
                           <costs>
-                            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="6"/>
+                            <cost name="Points" typeId="4deb-313d-6685-f48b" value="6"/>
                           </costs>
                         </selectionEntry>
                         <selectionEntry id="2b3b-17ac-8557-5258" name="Meltagun" hidden="false" collective="false" import="true" type="upgrade">
@@ -2464,7 +2464,7 @@ This special attack can also be used against vehicles as well, with each model c
                             <infoLink id="1e2a-a437-c744-2788" name="Meltagun" hidden="false" targetId="737d-c7ef-4cb5-e6fa" type="profile"/>
                           </infoLinks>
                           <costs>
-                            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="13"/>
+                            <cost name="Points" typeId="4deb-313d-6685-f48b" value="13"/>
                           </costs>
                         </selectionEntry>
                         <selectionEntry id="4d58-f636-a86b-32e3" name="Grenade Launcher" hidden="false" collective="false" import="true" type="upgrade">
@@ -2476,7 +2476,7 @@ This special attack can also be used against vehicles as well, with each model c
                             <infoLink id="7d0a-2e19-edc4-2280" name="Grenade Launcher (krak)" hidden="false" targetId="d236-a268-4f05-49f0" type="profile"/>
                           </infoLinks>
                           <costs>
-                            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="13"/>
+                            <cost name="Points" typeId="4deb-313d-6685-f48b" value="13"/>
                           </costs>
                         </selectionEntry>
                         <selectionEntry id="ef16-29cf-3792-219c" name="Plasma Gun" hidden="false" collective="false" import="true" type="upgrade">
@@ -2487,7 +2487,7 @@ This special attack can also be used against vehicles as well, with each model c
                             <infoLink id="6e90-d492-5ab3-6ec1" name="Plasma Gun" hidden="false" targetId="112a-baea-9eeb-b1b5" type="profile"/>
                           </infoLinks>
                           <costs>
-                            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="13"/>
+                            <cost name="Points" typeId="4deb-313d-6685-f48b" value="13"/>
                           </costs>
                         </selectionEntry>
                       </selectionEntries>
@@ -2519,7 +2519,7 @@ This special attack can also be used against vehicles as well, with each model c
                         <infoLink id="ad2c-79c0-dc44-923a" name="Lasgun" hidden="false" targetId="ce92-3ccf-ee54-f6b1" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
                       </costs>
                     </selectionEntry>
                     <selectionEntry id="56e4-4e6c-3c4f-f41f" name="Shotgun" hidden="false" collective="false" import="true" type="upgrade">
@@ -2527,7 +2527,7 @@ This special attack can also be used against vehicles as well, with each model c
                         <infoLink id="d5e5-21ac-b85b-53de" name="Shotgun" hidden="false" targetId="9882-0cca-b1d2-8e0b" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
                       </costs>
                     </selectionEntry>
                     <selectionEntry id="9849-a489-40ab-3853" name="Laspistol &amp; Close Combat Weapon" hidden="false" collective="false" import="true" type="upgrade">
@@ -2536,7 +2536,7 @@ This special attack can also be used against vehicles as well, with each model c
                         <infoLink id="0e74-9609-da46-43c3" name="Close Combat Weapon" hidden="false" targetId="46d5-85f2-d932-f0a2" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
                       </costs>
                     </selectionEntry>
                     <selectionEntry id="9f47-8cee-50e1-8aaf" name="Boltgun" hidden="false" collective="false" import="true" type="upgrade">
@@ -2544,7 +2544,7 @@ This special attack can also be used against vehicles as well, with each model c
                         <infoLink id="2ec2-4cbc-ac30-f75e" name="Boltgun" hidden="false" targetId="60bf-18fd-f6e6-6eb4" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="2"/>
                       </costs>
                     </selectionEntry>
                     <selectionEntry id="1ae9-c764-eaea-68a7" name="Bolt Pistol &amp; Close Combat Weapon" hidden="false" collective="false" import="true" type="upgrade">
@@ -2553,7 +2553,7 @@ This special attack can also be used against vehicles as well, with each model c
                         <infoLink id="976d-80d5-2bb7-6e6c" name="Close Combat Weapon" hidden="false" targetId="46d5-85f2-d932-f0a2" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="2"/>
                       </costs>
                     </selectionEntry>
                   </selectionEntries>
@@ -2574,7 +2574,7 @@ This special attack can also be used against vehicles as well, with each model c
                 </entryLink>
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="d48e-3b30-8603-4d0a" name="Genestealer Bodyguard" hidden="false" collective="false" import="true" type="upgrade">
@@ -2590,7 +2590,7 @@ This special attack can also be used against vehicles as well, with each model c
                         <infoLink id="4a55-22c5-8b4a-5c2a" name="Genestealer" hidden="false" targetId="9425-6f45-da40-bc33" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="16"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="16"/>
                       </costs>
                     </selectionEntry>
                   </selectionEntries>
@@ -2611,14 +2611,14 @@ This special attack can also be used against vehicles as well, with each model c
                 </selectionEntryGroup>
               </selectionEntryGroups>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="107"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="107"/>
       </costs>
     </selectionEntry>
   </sharedSelectionEntries>
@@ -2633,7 +2633,7 @@ This special attack can also be used against vehicles as well, with each model c
             <infoLink id="0223-d110-1fcc-25b3" name="Bolt Pistol" hidden="false" targetId="e9ac-c779-51bb-3c9a" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="2"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="8a63-e6a7-358b-8c7b" name="Close Combat Weapon" hidden="false" collective="false" import="true" type="upgrade">
@@ -2644,7 +2644,7 @@ This special attack can also be used against vehicles as well, with each model c
             <infoLink id="370e-67a8-bc4c-baeb" name="Close Combat Weapon" hidden="false" targetId="46d5-85f2-d932-f0a2" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="1"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="1"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="96dc-688a-5b0a-71fc" name="Laspistol" hidden="false" collective="false" import="true" type="upgrade">
@@ -2655,7 +2655,7 @@ This special attack can also be used against vehicles as well, with each model c
             <infoLink id="e175-9aab-f0ba-634e" name="Laspistol" hidden="false" targetId="95a9-d270-d218-1772" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="1"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="1"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="86c1-2fad-6b9d-fd4d" name="Plasma Pistol" hidden="false" collective="false" import="true" type="upgrade">
@@ -2678,7 +2678,7 @@ This special attack can also be used against vehicles as well, with each model c
             <infoLink id="9831-a1ae-5b60-a996" name="Plasma Pistol" hidden="false" targetId="7b91-b670-d042-7c88" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="31f4-1ec3-f2cf-4a31" name="Power Weapon" hidden="false" collective="false" import="true" type="upgrade">
@@ -2689,7 +2689,7 @@ This special attack can also be used against vehicles as well, with each model c
             <infoLink id="abb5-8d5d-feff-5d96" name="Power Weapon" hidden="false" targetId="5774-7187-2616-dd8a" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="4a05-dc0e-5f3a-1e46" name="Power Fist" hidden="false" collective="false" import="true" type="upgrade">
@@ -2700,7 +2700,7 @@ This special attack can also be used against vehicles as well, with each model c
             <infoLink id="0d17-6b65-9df3-be8e" name="Power Fist" hidden="false" targetId="a161-ed4b-bcb7-0a01" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -2719,7 +2719,7 @@ This special attack can also be used against vehicles as well, with each model c
             </infoLink>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="2"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="9b8d-1f3f-2f5d-1a56" name="Boltgun" hidden="false" collective="false" import="true" type="upgrade">
@@ -2730,7 +2730,7 @@ This special attack can also be used against vehicles as well, with each model c
             <infoLink id="0d10-3254-5d6b-5371" name="Boltgun" hidden="false" targetId="60bf-18fd-f6e6-6eb4" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="3"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="3"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="bad7-cc35-28fc-2ef2" name="Combi-Flamer" hidden="false" collective="false" import="true" type="upgrade">
@@ -2754,7 +2754,7 @@ This special attack can also be used against vehicles as well, with each model c
             <infoLink id="e962-600c-2d60-0b54" name="Boltgun" hidden="false" targetId="60bf-18fd-f6e6-6eb4" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="12"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="12"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="adb7-4f5c-7095-5ba2" name="Combi-Grenade Launcher" hidden="false" collective="false" import="true" type="upgrade">
@@ -2779,7 +2779,7 @@ This special attack can also be used against vehicles as well, with each model c
             <infoLink id="828a-2b44-0b47-b113" name="Grenade Launcher (krak)" hidden="false" targetId="d236-a268-4f05-49f0" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="12"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="12"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="ff8c-dee4-e899-a502" name="Combi-Plasma Gun" hidden="false" collective="false" import="true" type="upgrade">
@@ -2803,7 +2803,7 @@ This special attack can also be used against vehicles as well, with each model c
             <infoLink id="4d15-23d0-7af9-9ccc" name="Boltgun" hidden="false" targetId="60bf-18fd-f6e6-6eb4" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="17"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="17"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="8980-beff-0f14-5527" name="Combi-Meltagun" hidden="false" collective="false" import="true" type="upgrade">
@@ -2827,7 +2827,7 @@ This special attack can also be used against vehicles as well, with each model c
             <infoLink id="77ba-b9fe-4140-ae7b" name="Boltgun" hidden="false" targetId="60bf-18fd-f6e6-6eb4" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="17"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="17"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="ac38-6b5c-2710-b365" name="Lasgun" hidden="false" collective="false" import="true" type="upgrade">
@@ -2838,7 +2838,7 @@ This special attack can also be used against vehicles as well, with each model c
             <infoLink id="50ff-36a7-26b6-4bf0" name="Lasgun" hidden="false" targetId="ce92-3ccf-ee54-f6b1" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="2"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="0fa8-73d4-2976-f77a" name="Shotgun" hidden="false" collective="false" import="true" type="upgrade">
@@ -2849,7 +2849,7 @@ This special attack can also be used against vehicles as well, with each model c
             <infoLink id="fd1a-bfe1-f09e-6959" name="Shotgun" hidden="false" targetId="9882-0cca-b1d2-8e0b" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="2"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="125a-5db2-9be2-7856" name="Storm Bolter" hidden="false" collective="false" import="true" type="upgrade">
@@ -2872,7 +2872,7 @@ This special attack can also be used against vehicles as well, with each model c
             <infoLink id="d669-b1fb-ee36-c0b1" name="Storm Bolter" hidden="false" targetId="4c6c-9de1-00a8-8016" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -2889,7 +2889,7 @@ This special attack can also be used against vehicles as well, with each model c
             </rule>
           </rules>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="12"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="12"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="c806-3ca3-6bda-76bc" name="Frag Grenades" hidden="false" collective="false" import="true" type="upgrade">
@@ -2900,7 +2900,7 @@ This special attack can also be used against vehicles as well, with each model c
             <infoLink id="4688-dacd-aec2-b597" name="Frag Grenades" hidden="false" targetId="9dd4-e950-2419-5934" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="2"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="8bb5-24de-d2d3-887a" name="Krak Grenades" hidden="false" collective="false" import="true" type="upgrade">
@@ -2911,7 +2911,7 @@ This special attack can also be used against vehicles as well, with each model c
             <infoLink id="b59e-7603-6810-4384" name="Krak Grenades" hidden="false" targetId="9c1b-bf93-059b-27f5" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="3"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="3"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="fdb2-3279-3792-35e1" name="Master Crafted Weapons" hidden="false" collective="false" import="true" type="upgrade">
@@ -2935,7 +2935,7 @@ This special attack can also be used against vehicles as well, with each model c
             </rule>
           </rules>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="e1ec-88fb-18b4-e8b3" name="Melta Bombs" hidden="false" collective="false" import="true" type="upgrade">
@@ -2946,7 +2946,7 @@ This special attack can also be used against vehicles as well, with each model c
             <infoLink id="404a-d267-e59f-f2c5" name="Melta Bombs" hidden="false" targetId="87d0-8c40-7bcb-8cbb" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="7"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="7"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="20f8-3c49-8ec8-fde7" name="Patriach Ichor Vial" hidden="false" collective="false" import="true" type="upgrade">
@@ -2966,7 +2966,7 @@ This special attack can also be used against vehicles as well, with each model c
             </rule>
           </rules>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="40"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="40"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="83e0-ec89-022c-bb9b" name="Scanner" hidden="false" collective="false" import="true" type="upgrade">
@@ -2991,7 +2991,7 @@ This special attack can also be used against vehicles as well, with each model c
             </rule>
           </rules>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="8690-1a4b-dc93-eeb8" name="Targeter" hidden="false" collective="false" import="true" type="upgrade">
@@ -3016,7 +3016,7 @@ This special attack can also be used against vehicles as well, with each model c
             </rule>
           </rules>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="7"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="7"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="d77a-f2eb-b673-8379" name="Cult Relic" hidden="false" collective="false" import="true" type="upgrade">
@@ -3039,7 +3039,7 @@ This special attack can also be used against vehicles as well, with each model c
             <infoLink id="e7c5-e598-4228-a754" name="Cult Relic" hidden="false" targetId="c8e6-e2a6-e887-5a21" type="rule"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="16"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="16"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -3068,7 +3068,7 @@ This special attack can also be used against vehicles as well, with each model c
             </rule>
           </rules>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="dd29-27f4-b728-4fda" name="Extra Armour" hidden="false" collective="false" import="true" type="upgrade">
@@ -3081,7 +3081,7 @@ This special attack can also be used against vehicles as well, with each model c
             </rule>
           </rules>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="9ec8-9b02-ce4a-9113" name="Pintle Mounted Storm Bolter" hidden="false" collective="false" import="true" type="upgrade">
@@ -3104,7 +3104,7 @@ This special attack can also be used against vehicles as well, with each model c
             <infoLink id="59fa-e691-3f1b-bb90" name="Storm Bolter" hidden="false" targetId="4c6c-9de1-00a8-8016" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="686a-c538-22da-b12b" name="Rough Terrain Modifications" hidden="false" collective="false" import="true" type="upgrade">
@@ -3117,7 +3117,7 @@ This special attack can also be used against vehicles as well, with each model c
             </rule>
           </rules>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="6536-e89e-1dd3-6669" name="Searchlight" hidden="false" collective="false" import="true" type="upgrade">
@@ -3130,7 +3130,7 @@ This special attack can also be used against vehicles as well, with each model c
             </rule>
           </rules>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="1"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="1"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="0fb4-3fc3-d390-807d" name="Smoke Launchers" hidden="false" collective="false" import="true" type="upgrade">
@@ -3143,7 +3143,7 @@ This special attack can also be used against vehicles as well, with each model c
             </rule>
           </rules>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="3"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="3"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="2643-3082-e052-a9ca" name="Mounted Heavy Stubber" hidden="false" collective="false" import="true" type="upgrade">
@@ -3161,7 +3161,7 @@ This special attack can also be used against vehicles as well, with each model c
             <infoLink id="19cd-df03-77aa-9610" name="Heavy Stubber" hidden="false" targetId="e055-536f-8cdf-7ec4" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="8"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="8"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="a088-2195-d49f-f42b" name="Hunter-Killer Missile" hidden="false" collective="false" import="true" type="upgrade">
@@ -3179,7 +3179,7 @@ This special attack can also be used against vehicles as well, with each model c
             <infoLink id="25dd-6e95-3aaa-7831" name="Hunter-killer Missile" hidden="false" targetId="86d5-c5a0-fc04-7f5a" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -3210,7 +3210,7 @@ This special attack can also be used against vehicles as well, with each model c
             </modifier>
           </modifiers>
           <constraints>
-            <constraint field="4ed5-2f92-9abc-2870" scope="parent" value="25" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2ad1-903f-9e42-58b6" type="max"/>
+            <constraint field="4deb-313d-6685-f48b" scope="parent" value="25" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2ad1-903f-9e42-58b6" type="max"/>
           </constraints>
         </entryLink>
       </entryLinks>

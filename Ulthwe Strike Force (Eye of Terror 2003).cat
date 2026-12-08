@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="00db-baa2-10b1-b4c6" name="Ulthwe Strike Force (Eye of Terror 2003)" revision="5" battleScribeVersion="2.03" library="false" gameSystemId="96e2-b781-50d7-3d18" gameSystemRevision="16" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="00db-baa2-10b1-b4c6" name="Ulthwe Strike Force (Eye of Terror 2003)" revision="5" battleScribeVersion="2.03" library="false" gameSystemId="sys-b41a-8226-286b-0dea" gameSystemRevision="7" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <entryLinks>
     <entryLink id="be8b-49e8-cb59-bca4" name="Spear of Khaine" hidden="false" collective="false" import="true" targetId="5ff3-bb96-1e09-ce01" type="selectionEntry">
       <constraints>
@@ -9,7 +9,7 @@
         <infoLink id="4bae-16de-adba-2306" name="Webway Strike" hidden="false" targetId="023d-7d75-7e64-0801" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="285c-bc11-0522-fb47" name="HQ" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="285c-bc11-0522-fb47" name="HQ" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
         <categoryLink id="a800-5105-faa3-6400" name="Ulthwe" hidden="false" targetId="2585-cdc1-80b7-c393" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -21,7 +21,7 @@
         <infoLink id="be42-fadf-ce73-e0c4" name="Webway Strike" hidden="false" targetId="023d-7d75-7e64-0801" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="eb67-1759-14cd-be98" name="HQ" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="eb67-1759-14cd-be98" name="HQ" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
         <categoryLink id="8037-ee04-4728-a976" name="Ulthwe" hidden="false" targetId="2585-cdc1-80b7-c393" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -44,7 +44,7 @@
         <infoLink id="eba9-b4b8-52be-4268" name="Webway Strike" hidden="false" targetId="023d-7d75-7e64-0801" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="c82a-3195-5ac1-89ab" name="Elites" hidden="false" targetId="6d25-b346-c314-6911" primary="true"/>
+        <categoryLink id="c82a-3195-5ac1-89ab" name="Elites" hidden="false" targetId="39ab-2bcd-49d1-cfef" primary="true"/>
         <categoryLink id="1df6-0d74-2827-5f73" name="Ulthwe" hidden="false" targetId="2585-cdc1-80b7-c393" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -67,7 +67,7 @@
         <infoLink id="b50d-11f0-1c93-233f" name="Webway Strike" hidden="false" targetId="023d-7d75-7e64-0801" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="e621-f6f8-a55a-3727" name="Elites" hidden="false" targetId="6d25-b346-c314-6911" primary="true"/>
+        <categoryLink id="e621-f6f8-a55a-3727" name="Elites" hidden="false" targetId="39ab-2bcd-49d1-cfef" primary="true"/>
         <categoryLink id="63b4-a8d8-62e9-efb0" name="Ulthwe" hidden="false" targetId="2585-cdc1-80b7-c393" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -90,7 +90,7 @@
         <infoLink id="3524-c400-d75c-a506" name="Webway Strike" hidden="false" targetId="023d-7d75-7e64-0801" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="40bb-f256-4fd6-96ae" name="Elites" hidden="false" targetId="6d25-b346-c314-6911" primary="true"/>
+        <categoryLink id="40bb-f256-4fd6-96ae" name="Elites" hidden="false" targetId="39ab-2bcd-49d1-cfef" primary="true"/>
         <categoryLink id="c1c9-5070-fdd2-24bf" name="Ulthwe" hidden="false" targetId="2585-cdc1-80b7-c393" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -113,7 +113,7 @@
         <infoLink id="b686-f2ed-8dea-ffbb" name="Webway Strike" hidden="false" targetId="023d-7d75-7e64-0801" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="9f6f-083c-a475-6d99" name="Elites" hidden="false" targetId="6d25-b346-c314-6911" primary="true"/>
+        <categoryLink id="9f6f-083c-a475-6d99" name="Elites" hidden="false" targetId="39ab-2bcd-49d1-cfef" primary="true"/>
         <categoryLink id="ef37-9bdf-49ea-8778" name="Ulthwe" hidden="false" targetId="2585-cdc1-80b7-c393" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -122,7 +122,7 @@
         <infoLink id="5bf0-0a21-53f2-dd01" name="Webway Strike" hidden="false" targetId="023d-7d75-7e64-0801" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="b171-693a-a308-2ad6" name="Elites" hidden="false" targetId="6d25-b346-c314-6911" primary="true"/>
+        <categoryLink id="b171-693a-a308-2ad6" name="Elites" hidden="false" targetId="39ab-2bcd-49d1-cfef" primary="true"/>
         <categoryLink id="4fe4-9d7d-757e-872c" name="Ulthwe" hidden="false" targetId="2585-cdc1-80b7-c393" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -132,7 +132,7 @@
         <infoLink id="3929-6f2f-9646-82bf" name="Webway Strike" hidden="false" targetId="023d-7d75-7e64-0801" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="687f-d23e-255f-2782" name="Troops" hidden="false" targetId="0ef5-5056-d52e-3cfd" primary="true"/>
+        <categoryLink id="687f-d23e-255f-2782" name="Troops" hidden="false" targetId="23e2-2a28-50f4-a3c1" primary="true"/>
         <categoryLink id="c7b7-cbfd-a94b-4b61" name="Ulthwe" hidden="false" targetId="2585-cdc1-80b7-c393" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -142,7 +142,7 @@
         <infoLink id="c763-8811-3c6e-ef1c" name="Webway Strike" hidden="false" targetId="023d-7d75-7e64-0801" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="84da-52ea-d281-182f" name="Troops" hidden="false" targetId="0ef5-5056-d52e-3cfd" primary="true"/>
+        <categoryLink id="84da-52ea-d281-182f" name="Troops" hidden="false" targetId="23e2-2a28-50f4-a3c1" primary="true"/>
         <categoryLink id="2a9b-4b4d-b261-db0d" name="Ulthwe" hidden="false" targetId="2585-cdc1-80b7-c393" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -152,7 +152,7 @@
         <infoLink id="dcc1-b149-2649-de7a" name="Webway Strike" hidden="false" targetId="023d-7d75-7e64-0801" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="5699-39dd-9805-ec22" name="Fast Attack" hidden="false" targetId="34e2-d53c-28ab-44cf" primary="true"/>
+        <categoryLink id="5699-39dd-9805-ec22" name="Fast Attack" hidden="false" targetId="11cf-dc94-5c14-2c2a" primary="true"/>
         <categoryLink id="bd90-2ca8-0af1-d9d3" name="Ulthwe" hidden="false" targetId="2585-cdc1-80b7-c393" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -162,7 +162,7 @@
         <infoLink id="868c-c713-d52b-30db" name="Webway Strike" hidden="false" targetId="023d-7d75-7e64-0801" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="32cc-3132-2b4d-466f" name="Fast Attack" hidden="false" targetId="34e2-d53c-28ab-44cf" primary="true"/>
+        <categoryLink id="32cc-3132-2b4d-466f" name="Fast Attack" hidden="false" targetId="11cf-dc94-5c14-2c2a" primary="true"/>
         <categoryLink id="d4b5-2051-00ff-0fba" name="Ulthwe" hidden="false" targetId="2585-cdc1-80b7-c393" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -188,7 +188,7 @@
         <infoLink id="ae5a-e119-05f3-a850" name="Webway Strike" hidden="false" targetId="023d-7d75-7e64-0801" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="08f4-3441-15c5-80c7" name="Fast Attack" hidden="false" targetId="34e2-d53c-28ab-44cf" primary="true"/>
+        <categoryLink id="08f4-3441-15c5-80c7" name="Fast Attack" hidden="false" targetId="11cf-dc94-5c14-2c2a" primary="true"/>
         <categoryLink id="d231-a3dd-bda9-2109" name="Ulthwe" hidden="false" targetId="2585-cdc1-80b7-c393" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -199,7 +199,7 @@
       </infoLinks>
       <categoryLinks>
         <categoryLink id="80b6-69b6-3de2-3e5d" name="Ulthwe" hidden="false" targetId="2585-cdc1-80b7-c393" primary="false"/>
-        <categoryLink id="9cff-c8d5-6f70-8760" name="Heavy Support" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="9cff-c8d5-6f70-8760" name="Heavy Support" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="1546-8073-d25c-9603" name="Black Guardian Support Weapon Battery" hidden="false" collective="false" import="true" targetId="7e59-360f-3e5d-6c24" type="selectionEntry">
@@ -208,7 +208,7 @@
         <infoLink id="33b4-5e59-2fbb-dd26" name="Webway Strike" hidden="false" targetId="023d-7d75-7e64-0801" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="958c-1ec9-2ee5-ffd5" name="Heavy Support" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="958c-1ec9-2ee5-ffd5" name="Heavy Support" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
         <categoryLink id="d528-cd40-775e-1eca" name="Ulthwe" hidden="false" targetId="2585-cdc1-80b7-c393" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -218,7 +218,7 @@
       </infoLinks>
       <categoryLinks>
         <categoryLink id="94e3-86b5-e735-d5c5" name="Ulthwe" hidden="false" targetId="2585-cdc1-80b7-c393" primary="false"/>
-        <categoryLink id="0b9b-7250-2841-59ed" name="Heavy Support" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="0b9b-7250-2841-59ed" name="Heavy Support" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="00d3-310b-ba8b-617c" name="Maugan Ra" hidden="false" collective="false" import="true" targetId="120a-242e-a90d-4bfe" type="selectionEntry">
@@ -226,12 +226,12 @@
         <infoLink id="a687-76d8-e565-0b7c" name="Webway Strike" hidden="false" targetId="023d-7d75-7e64-0801" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="19c1-0e33-0a3e-6786" name="HQ" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="19c1-0e33-0a3e-6786" name="HQ" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Eldrad Ulthran, Farseer of Ulthwe" hidden="false" id="4ced-ba66-1e53-2816" type="selectionEntry" targetId="e80d-5a31-a1ec-f90d">
       <categoryLinks>
-        <categoryLink targetId="a8a7-7a4b-5f7e-2138" id="ed26-89f3-8e1f-451b" primary="true" name="HQ"/>
+        <categoryLink targetId="0d45-9523-cfd8-4efd" id="ed26-89f3-8e1f-451b" primary="true" name="HQ"/>
       </categoryLinks>
     </entryLink>
   </entryLinks>
@@ -259,10 +259,10 @@
             <infoLink id="e241-a683-e869-165d" name="Invulnerable Saving Throw" hidden="false" targetId="97b3-810d-a09e-872b" type="rule"/>
           </infoLinks>
           <categoryLinks>
-            <categoryLink id="2684-84f8-6e38-af04" name="HQ" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+            <categoryLink id="2684-84f8-6e38-af04" name="HQ" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
           </categoryLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="80"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="80"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -278,7 +278,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="85dc-316a-2bbd-3278" name="Black Guardian Defender Squad" hidden="false" collective="false" import="true" type="unit">
@@ -294,12 +294,12 @@
             <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="81ec-ec67-d74e-7d48" type="min"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="8"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="8"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="4a0e-e1b8-ab1b-18c7" name="Plasma Grenades" hidden="false" collective="false" import="true" type="upgrade" sortIndex="3">
           <modifiers>
-            <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2">
+            <modifier type="increment" field="4deb-313d-6685-f48b" value="2">
               <repeats>
                 <repeat field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="c23c-e296-b1e8-4d72" repeats="1" roundUp="false"/>
               </repeats>
@@ -312,7 +312,7 @@
             <infoLink id="1a0c-7057-9813-3056" name="Plasma Grenades" hidden="false" targetId="a1a0-7026-df47-1b84" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -327,7 +327,7 @@
                 <infoLink id="d5d8-8bef-cc53-81c2" name="Shuriken Cannon" hidden="false" targetId="925b-d150-8e56-0832" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="17b0-11f4-bf9c-9850" name="Scatter Laser" hidden="false" collective="false" import="true" type="upgrade">
@@ -335,7 +335,7 @@
                 <infoLink id="47f2-08fc-840b-1033" name="Scatter Laser" hidden="false" targetId="0ea6-3b92-6129-8731" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="40"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="40"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="2f01-4c9e-a318-8c71" name="Missile Launcher" hidden="false" collective="false" import="true" type="upgrade">
@@ -344,7 +344,7 @@
                 <infoLink id="4b75-79f5-43a0-829e" name="Missile Launcher (krak)" hidden="false" targetId="4e6c-7b62-ba6d-05cf" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="55"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="55"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="b579-34bb-eb8e-98eb" name="Bright Lance" hidden="false" collective="false" import="true" type="upgrade">
@@ -352,7 +352,7 @@
                 <infoLink id="2bdf-24c0-f8c0-78cc" name="Bright Lance" hidden="false" targetId="6f4e-bc15-c01c-501a" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="50"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="50"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="86b0-83de-b1c7-03f6" name="Starcannon" hidden="false" collective="false" import="true" type="upgrade">
@@ -360,7 +360,7 @@
                 <infoLink id="a366-dc30-dee6-43cc" name="Starcannon" hidden="false" targetId="841e-28f9-4e25-68ca" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="50"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="50"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -375,7 +375,7 @@
                 <infoLink id="4fbb-bd6a-bd11-7ccd" name="Fusion Gun" hidden="false" targetId="f79d-d9c2-c8b4-aa03" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="4"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="4"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="632e-d3e7-2dbe-d6dd" name="Flamer" hidden="false" collective="false" import="true" type="upgrade">
@@ -383,14 +383,14 @@
                 <infoLink id="7c84-9e94-e16e-80aa" name="Flamer" hidden="false" targetId="9177-ce8a-92e3-157e" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="3"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="3"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <entryLinks>
         <entryLink import="true" name="Warlock" hidden="false" id="1709-d919-6202-1767" type="selectionEntry" targetId="ec2f-166f-1795-507b" sortIndex="1" defaultAmount="">
@@ -414,12 +414,12 @@
             <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="57fe-e1c4-8b67-f6e8" type="min"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="8"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="8"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="50d4-f4a4-2e6e-d11d" name="Haywire Grenades" hidden="false" collective="false" import="true" type="upgrade" sortIndex="2">
           <modifiers>
-            <modifier type="increment" field="4ed5-2f92-9abc-2870" value="3">
+            <modifier type="increment" field="4deb-313d-6685-f48b" value="3">
               <repeats>
                 <repeat field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="02fc-f946-e89e-2446" repeats="1" roundUp="false"/>
               </repeats>
@@ -432,12 +432,12 @@
             <infoLink id="6959-6bb1-4c27-0010" name="Haywire Grenades" hidden="false" targetId="b01a-6da1-2166-d3e6" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="dcec-305b-0944-fed3" name="Plasma and Krak Grenades" hidden="false" collective="false" import="true" type="upgrade" sortIndex="2">
           <modifiers>
-            <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2">
+            <modifier type="increment" field="4deb-313d-6685-f48b" value="2">
               <repeats>
                 <repeat field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="02fc-f946-e89e-2446" repeats="1" roundUp="false"/>
               </repeats>
@@ -451,12 +451,12 @@
             <infoLink id="333f-0e9a-f96d-8004" name="Plasma Grenades" hidden="false" targetId="a1a0-7026-df47-1b84" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="2334-76d9-ce96-c868" name="Smoke Grenades (Chapter Approved)" hidden="false" collective="false" import="true" type="upgrade" sortIndex="2">
           <modifiers>
-            <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2">
+            <modifier type="increment" field="4deb-313d-6685-f48b" value="2">
               <repeats>
                 <repeat field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
               </repeats>
@@ -481,7 +481,7 @@
                 <infoLink id="92e8-78d1-acdc-3d75" name="Fusion Gun" hidden="false" targetId="f79d-d9c2-c8b4-aa03" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="4"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="4"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="128a-4df6-39f1-2fef" name="Flamer" hidden="false" collective="false" import="true" type="upgrade">
@@ -489,14 +489,14 @@
                 <infoLink id="53e7-efa1-19b3-aacc" name="Flamer" hidden="false" targetId="9177-ce8a-92e3-157e" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="3"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="3"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <entryLinks>
         <entryLink import="true" name="Warlock" hidden="false" id="31f1-b881-dc27-b85d" type="selectionEntry" targetId="ec2f-166f-1795-507b" defaultAmount="" sortIndex="1">
@@ -519,7 +519,7 @@
         <infoLink id="f6cc-5c46-27e9-abdb" name="Shuriken Pistol" hidden="false" targetId="1213-0a13-18ca-92f6" type="profile"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="447a-70d6-aa4b-0fa1" name="Fast Attack" hidden="false" targetId="34e2-d53c-28ab-44cf" primary="true"/>
+        <categoryLink id="447a-70d6-aa4b-0fa1" name="Fast Attack" hidden="false" targetId="11cf-dc94-5c14-2c2a" primary="true"/>
         <categoryLink targetId="51f4-6f47-39de-5197" id="fc4e-55b7-04c8-9dff" primary="false" name="Jetbike Guardians"/>
       </categoryLinks>
       <selectionEntries>
@@ -529,7 +529,7 @@
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b217-51ac-7989-3c27" type="min"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="95da-25b1-5103-7bf4" name="Shuriken Cannon" hidden="false" collective="false" import="true" type="upgrade" sortIndex="2">
@@ -567,12 +567,12 @@
             <infoLink id="9ac9-5c57-0a81-1307" name="Shuriken Cannon" hidden="false" targetId="925b-d150-8e56-0832" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <entryLinks>
         <entryLink import="true" name="Warlock" hidden="false" id="5a59-a84f-4861-bf20" type="selectionEntry" targetId="ec2f-166f-1795-507b" defaultAmount="" sortIndex="1">
@@ -584,7 +584,7 @@
     </selectionEntry>
     <selectionEntry id="c350-2915-9fc5-8c51" name="Black Guardian Vyper Squadron" hidden="false" collective="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink id="e2f3-01f6-dda3-ce45" name="Fast Attack" hidden="false" targetId="34e2-d53c-28ab-44cf" primary="true"/>
+        <categoryLink id="e2f3-01f6-dda3-ce45" name="Fast Attack" hidden="false" targetId="11cf-dc94-5c14-2c2a" primary="true"/>
       </categoryLinks>
       <selectionEntries>
         <selectionEntry id="76fa-85a6-3885-3f55" name="Vyper" hidden="false" collective="false" import="true" type="model">
@@ -620,7 +620,7 @@
                     <infoLink id="7338-81c7-b023-b44e" name="Scatter Laser" hidden="false" targetId="0ea6-3b92-6129-8731" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
                   </costs>
                 </selectionEntry>
                 <selectionEntry id="26d3-a220-0e3f-4a07" name="Missile Launcher" hidden="false" collective="false" import="true" type="upgrade">
@@ -629,7 +629,7 @@
                     <infoLink id="6887-b7df-a45f-0703" name="Missile Launcher (krak)" hidden="false" targetId="4e6c-7b62-ba6d-05cf" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
                   </costs>
                 </selectionEntry>
                 <selectionEntry id="0220-b1e9-0902-4581" name="Bright Lance" hidden="false" collective="false" import="true" type="upgrade">
@@ -637,7 +637,7 @@
                     <infoLink id="5133-ea7d-b605-62c9" name="Bright Lance" hidden="false" targetId="6f4e-bc15-c01c-501a" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
                   </costs>
                 </selectionEntry>
                 <selectionEntry id="2855-6a77-1a03-b0fe" name="Starcannon" hidden="false" collective="false" import="true" type="upgrade">
@@ -645,7 +645,7 @@
                     <infoLink id="4887-e217-f929-c865" name="Starcannon" hidden="false" targetId="841e-28f9-4e25-68ca" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
                   </costs>
                 </selectionEntry>
               </selectionEntries>
@@ -660,7 +660,7 @@
                     <infoLink id="0419-9baf-ec3e-7de3" name="Shuriken Cannon" hidden="false" targetId="925b-d150-8e56-0832" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
                   </costs>
                 </selectionEntry>
               </selectionEntries>
@@ -670,12 +670,12 @@
             <entryLink id="6509-921b-34f0-8b60" name="Eldar Vehicle Upgrades" hidden="false" collective="false" import="true" targetId="ad83-1ee9-ea12-cb0b" type="selectionEntryGroup" sortIndex="3"/>
           </entryLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="50"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="50"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="c75a-cb49-2996-e289" name="Black Guardian War Walker Squadron" hidden="false" collective="false" import="true" type="unit">
@@ -683,7 +683,7 @@
         <infoLink id="3ccd-b109-b0e4-fd9e" name="Eldar Energy Field" hidden="false" targetId="7c2f-b369-5f7f-da26" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="6b28-61e9-19c4-5711" name="Heavy Support" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="6b28-61e9-19c4-5711" name="Heavy Support" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
       </categoryLinks>
       <selectionEntries>
         <selectionEntry id="f010-03d1-0dd0-9e8c" name="War Walker" hidden="false" collective="false" import="true" type="model" collapsible="true">
@@ -707,7 +707,7 @@
                     <infoLink id="416a-be31-a14c-0d03" name="Bright Lance" hidden="false" targetId="6f4e-bc15-c01c-501a" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
                   </costs>
                 </selectionEntry>
                 <selectionEntry id="fc97-58b9-4b19-8c6c" name="Missile Launcher" hidden="false" collective="false" import="true" type="upgrade">
@@ -716,7 +716,7 @@
                     <infoLink id="74c7-9c26-de4a-4b4c" name="Missile Launcher (krak)" hidden="false" targetId="4e6c-7b62-ba6d-05cf" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="45"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="45"/>
                   </costs>
                 </selectionEntry>
                 <selectionEntry id="1d00-8069-b5ae-5f45" name="Scatter Laser" hidden="false" collective="false" import="true" type="upgrade">
@@ -724,7 +724,7 @@
                     <infoLink id="5af7-ebd8-65be-b9bc" name="Scatter Laser" hidden="false" targetId="0ea6-3b92-6129-8731" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
                   </costs>
                 </selectionEntry>
                 <selectionEntry id="2c0a-fa5b-ce44-ee40" name="Shuriken Cannon" hidden="false" collective="false" import="true" type="upgrade">
@@ -732,7 +732,7 @@
                     <infoLink id="5f1a-4839-e3f0-4d59" name="Shuriken Cannon" hidden="false" targetId="925b-d150-8e56-0832" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
                   </costs>
                 </selectionEntry>
                 <selectionEntry id="7b4d-46a4-dcf3-0b63" name="Starcannon" hidden="false" collective="false" import="true" type="upgrade">
@@ -740,7 +740,7 @@
                     <infoLink id="7bd3-c78b-5552-ef1e" name="Starcannon" hidden="false" targetId="841e-28f9-4e25-68ca" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
                   </costs>
                 </selectionEntry>
               </selectionEntries>
@@ -756,7 +756,7 @@
                     <infoLink id="434a-5c1d-0efa-53fa" name="Bright Lance" hidden="false" targetId="6f4e-bc15-c01c-501a" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
                   </costs>
                 </selectionEntry>
                 <selectionEntry id="0d39-8b91-2b37-f0ad" name="Missile Launcher" hidden="false" collective="false" import="true" type="upgrade">
@@ -765,7 +765,7 @@
                     <infoLink id="2846-d22a-0035-9e6e" name="Missile Launcher (krak)" hidden="false" targetId="4e6c-7b62-ba6d-05cf" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="45"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="45"/>
                   </costs>
                 </selectionEntry>
                 <selectionEntry id="bb1f-1f5b-2ab3-52cc" name="Scatter Laser" hidden="false" collective="false" import="true" type="upgrade">
@@ -773,7 +773,7 @@
                     <infoLink id="d9e3-818f-4cd9-4da7" name="Scatter Laser" hidden="false" targetId="0ea6-3b92-6129-8731" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
                   </costs>
                 </selectionEntry>
                 <selectionEntry id="06d6-65ed-4e53-a186" name="Shuriken Cannon" hidden="false" collective="false" import="true" type="upgrade">
@@ -781,7 +781,7 @@
                     <infoLink id="e316-8543-17c4-9f0c" name="Shuriken Cannon" hidden="false" targetId="925b-d150-8e56-0832" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
                   </costs>
                 </selectionEntry>
                 <selectionEntry id="63f0-4a8b-5805-7948" name="Starcannon" hidden="false" collective="false" import="true" type="upgrade">
@@ -789,19 +789,19 @@
                     <infoLink id="6a7f-0ac2-ff5f-15b3" name="Starcannon" hidden="false" targetId="841e-28f9-4e25-68ca" type="profile"/>
                   </infoLinks>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
                   </costs>
                 </selectionEntry>
               </selectionEntries>
             </selectionEntryGroup>
           </selectionEntryGroups>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="30"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="30"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="7e59-360f-3e5d-6c24" name="Black Guardian Support Weapon Battery" hidden="false" collective="false" import="true" type="unit">
@@ -813,7 +813,7 @@
         <infoLink id="60aa-b8d5-6051-2308" name="Close Combat Weapon" hidden="false" targetId="46d5-85f2-d932-f0a2" type="profile"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="cfde-7046-268d-7e89" name="Heavy Support" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="cfde-7046-268d-7e89" name="Heavy Support" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup id="07fe-7c62-8a8d-4983" name="Heavy Weapon Platform" hidden="false" collective="false" import="true">
@@ -827,7 +827,7 @@
                 <infoLink id="944c-cff6-b075-8211" name="Shuriken Cannon" hidden="false" targetId="925b-d150-8e56-0832" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="45"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="45"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="da68-24c8-d339-660e" name="Vibro Cannon" hidden="false" collective="false" import="true" type="upgrade">
@@ -835,7 +835,7 @@
                 <infoLink id="fd44-c0bd-88f7-06b7" name="Vibro Cannon" hidden="false" targetId="84ab-48e7-6c82-08ab" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="60"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="60"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="2aba-29f0-4d9a-2739" name="D-Cannon" hidden="false" collective="false" import="true" type="model">
@@ -843,20 +843,20 @@
                 <infoLink id="96a6-9e14-882d-875b" name="D-cannon" hidden="false" targetId="03d5-3df8-63cd-9769" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="50"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="50"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="041c-b39c-d089-0898" name="Seer Council" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
-        <modifier type="decrement" field="4ed5-2f92-9abc-2870" value="80"/>
-        <modifier type="decrement" field="4ed5-2f92-9abc-2870" value="33"/>
+        <modifier type="decrement" field="4deb-313d-6685-f48b" value="80"/>
+        <modifier type="decrement" field="4deb-313d-6685-f48b" value="33"/>
       </modifiers>
       <selectionEntryGroups>
         <selectionEntryGroup id="53b1-bf98-0958-af48" name="Farseers" hidden="false" collective="false" import="true" sortIndex="1">
@@ -881,7 +881,7 @@
                     </rule>
                   </rules>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="50"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="50"/>
                   </costs>
                 </selectionEntry>
               </selectionEntries>
@@ -900,7 +900,7 @@
                 </entryLink>
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="40"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="40"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -925,7 +925,7 @@
                     </rule>
                   </rules>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="50"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="50"/>
                   </costs>
                 </selectionEntry>
               </selectionEntries>
@@ -948,7 +948,7 @@
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="90"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="90"/>
       </costs>
       <categoryLinks>
         <categoryLink targetId="2169-8d5b-499e-5bc6" id="fb84-bc22-659c-e0ca" primary="false" name="Seer Council"/>
@@ -964,7 +964,7 @@
         </rule>
       </rules>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
       </costs>
     </selectionEntry>
   </sharedSelectionEntries>

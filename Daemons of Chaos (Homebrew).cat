@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="270a-44e5-7495-3d31" name="Daemons of Chaos (Homebrew)" gameSystemId="96e2-b781-50d7-3d18" gameSystemRevision="16" revision="6" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="270a-44e5-7495-3d31" name="Daemons of Chaos (Homebrew)" gameSystemId="sys-b41a-8226-286b-0dea" gameSystemRevision="7" revision="6" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntries>
     <selectionEntry type="unit" import="true" name="Bloodletters of Khorne" hidden="false" id="1596-d970-76b1-696f" collective="false">
       <rules>
@@ -33,14 +33,14 @@
                 </infoLink>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="26"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="26"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <selectionEntries>
         <selectionEntry type="upgrade" import="true" name="Chaos Icon" hidden="false" id="7597-2b03-240f-43b6" sortIndex="2">
@@ -48,7 +48,7 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4889-269a-f83d-f1b0"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
           </costs>
           <infoLinks>
             <infoLink name="Chaos Icon" id="e5a6-92c7-961f-c7a8" hidden="false" type="rule" targetId="fea4-9a43-8403-b3aa"/>
@@ -89,7 +89,7 @@
         <categoryLink targetId="711e-d438-0bbd-8fba" id="478f-e9ce-49ac-dd4d" primary="false" name="Greater Daemon"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="205"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="205"/>
       </costs>
       <entryLinks>
         <entryLink import="true" name="General" hidden="false" id="dfb5-4b81-5f4a-60aa" type="selectionEntry" targetId="0b0b-61a5-c42a-2fd6">
@@ -164,14 +164,14 @@
                 <infoLink name="Daemonette" id="c77f-1805-cfed-b71f" hidden="false" targetId="49d5-14dc-958c-72c2" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <selectionEntries>
         <selectionEntry type="upgrade" import="true" name="Chaos Icon" hidden="false" id="cf8f-d9de-4e40-3348" sortIndex="2">
@@ -179,7 +179,7 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="350d-765d-20bc-4452"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
           </costs>
           <infoLinks>
             <infoLink name="Chaos Icon" id="03d6-3065-0c11-7bc6" hidden="false" type="rule" targetId="fea4-9a43-8403-b3aa"/>
@@ -245,14 +245,14 @@
                 <infoLink name="Flesh Hounds" id="e481-44aa-a7de-a5ea" hidden="false" targetId="091a-65d6-ff22-ddd8" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="21"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="21"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <modifiers>
         <modifier type="add" value="Army cannot have both Slaanesh and Khorne daemons" field="error">
@@ -286,14 +286,14 @@
                 <infoLink name="Furies" id="4d0d-ca26-6a3d-e193" hidden="false" targetId="21f4-2f5e-1eff-2a31" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Great Unclean One" hidden="false" id="80d3-9206-3a28-14f9" collective="false">
@@ -348,7 +348,7 @@
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="150"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="150"/>
       </costs>
       <selectionEntryGroups>
         <selectionEntryGroup name="Psychic Powers" id="2bb6-4d44-cd30-3f0f" hidden="false" collective="false" import="true">
@@ -361,7 +361,7 @@
                 <infoLink name="Doombolt" id="8185-2956-3d8b-cf02" hidden="false" type="profile" targetId="e70e-a0cc-b761-d420"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Gift of Chaos" hidden="false" id="1e1e-22a6-03c2-dff5" collective="false">
@@ -369,7 +369,7 @@
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7477-7035-3017-e9ed" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
               <infoLinks>
                 <infoLink name="Gift of Chaos" id="27f9-79ee-eaa1-bb81" hidden="false" type="rule" targetId="0363-ca21-ee2f-4944"/>
@@ -380,7 +380,7 @@
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="10e9-b586-6cfb-66c9" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <infoLinks>
                 <infoLink name="Mass Mutation" id="61b8-f14c-5448-f4bd" hidden="false" type="rule" targetId="2d74-0cb5-9221-7cf8"/>
@@ -391,7 +391,7 @@
                 <infoLink name="Minor Psychic Power" id="a409-ac5e-f5df-1ea4" hidden="false" targetId="69af-f095-551d-130c" type="rule"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Wind of Chaos" hidden="false" id="2334-b679-bf61-1b63" collective="false">
@@ -402,7 +402,7 @@
                 <infoLink name="Wind of Chaos" id="03d8-2480-10e1-b109" hidden="false" type="profile" targetId="c139-f3ad-2910-bbb4"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Nurgle Minor Psychic Power" hidden="false" id="b1dd-8de7-20fa-2721" collective="false">
@@ -418,7 +418,7 @@
                 <infoLink name="Aura of Decay" id="03c9-a7a0-1672-36f0" hidden="false" targetId="0208-5ee1-c2e1-8ab1" type="rule"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -472,7 +472,7 @@
                 <infoLink name="Daemonic Fire" id="5bd3-a364-76c1-9ec2" hidden="false" targetId="dcf8-50cb-1767-9b07" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="17"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="17"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -484,7 +484,7 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b59c-0ac6-f1f1-96a8"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
           </costs>
           <infoLinks>
             <infoLink name="Chaos Icon" id="b492-5f82-ff32-5b73" hidden="false" type="rule" targetId="fea4-9a43-8403-b3aa"/>
@@ -543,7 +543,7 @@
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="160"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="160"/>
       </costs>
       <selectionEntryGroups>
         <selectionEntryGroup name="Psychic Abilities &amp; Equipment" id="50ef-f7f4-4d78-4869" hidden="false" collective="false" import="true">
@@ -556,7 +556,7 @@
                 <infoLink name="Doombolt" id="b59f-ae9e-2e1d-3cf5" hidden="false" type="profile" targetId="e70e-a0cc-b761-d420"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Gift of Chaos" hidden="false" id="38d0-f2df-ab4b-4f75" collective="false">
@@ -564,7 +564,7 @@
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9597-58b9-d210-5e19" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
               <infoLinks>
                 <infoLink name="Gift of Chaos" id="2d0d-5b1b-eb51-28e4" hidden="false" type="rule" targetId="0363-ca21-ee2f-4944"/>
@@ -575,7 +575,7 @@
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="eb9f-bae7-c221-ecc6" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <infoLinks>
                 <infoLink name="Mass Mutation" id="fc2f-31b0-55a1-b953" hidden="false" type="rule" targetId="2d74-0cb5-9221-7cf8"/>
@@ -586,7 +586,7 @@
                 <infoLink name="Minor Psychic Power" id="d71d-8e74-91e8-7885" hidden="false" targetId="69af-f095-551d-130c" type="rule"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Wind of Chaos" hidden="false" id="9d5b-316c-9a6c-0d62" collective="false">
@@ -597,7 +597,7 @@
                 <infoLink name="Wind of Chaos" id="2218-3d3b-f65e-c4dc" hidden="false" type="profile" targetId="c139-f3ad-2910-bbb4"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Slaanesh Minor Psychic Power" hidden="false" id="dc6f-d26b-2d0e-4184" collective="false">
@@ -613,7 +613,7 @@
                 <infoLink name="She Who Thirsts" id="bcb6-2168-dd5e-142e" hidden="false" targetId="646e-aa42-8a53-cabe" type="rule"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -683,7 +683,7 @@
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="160"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="160"/>
       </costs>
       <selectionEntryGroups>
         <selectionEntryGroup name="Psychic Powers" id="8214-2dd5-04bb-a939" hidden="false" collective="false" import="true">
@@ -696,7 +696,7 @@
                 <infoLink name="Doombolt" id="f556-9919-c216-7eb5" hidden="false" type="profile" targetId="e70e-a0cc-b761-d420"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Gift of Chaos" hidden="false" id="9b74-e5b3-221e-8620" collective="false">
@@ -704,7 +704,7 @@
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d138-e08c-4424-6aac" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
               <infoLinks>
                 <infoLink name="Gift of Chaos" id="618d-d9cc-fa95-42ae" hidden="false" type="rule" targetId="0363-ca21-ee2f-4944"/>
@@ -715,7 +715,7 @@
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c287-7b5d-4362-07da" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <infoLinks>
                 <infoLink name="Mass Mutation" id="67e7-26f7-ce3a-6ab9" hidden="false" type="rule" targetId="2d74-0cb5-9221-7cf8"/>
@@ -726,7 +726,7 @@
                 <infoLink name="Minor Psychic Power" id="a4b9-bca7-1097-afd3" hidden="false" targetId="69af-f095-551d-130c" type="rule"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Wind of Chaos" hidden="false" id="054e-4758-4cb8-6ed1" collective="false">
@@ -737,7 +737,7 @@
                 <infoLink name="Wind of Chaos" id="3a10-00da-ac6c-1337" hidden="false" type="profile" targetId="c139-f3ad-2910-bbb4"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Bolt of Change" hidden="false" id="52ca-06c1-4fea-d736" collective="false">
@@ -745,7 +745,7 @@
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5d94-7765-7bf6-57f1" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="30"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="30"/>
               </costs>
               <infoLinks>
                 <infoLink name="Bolt of Change" id="08e4-2fbd-9be4-8875" hidden="false" type="profile" targetId="13f2-a775-a20d-e8e5"/>
@@ -756,7 +756,7 @@
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ffe4-482a-4a79-b10a" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
               <infoLinks>
                 <infoLink name="The Twisting Path" id="195b-4acc-aab9-b1a0" hidden="false" type="rule" targetId="1b4b-6e58-4224-72ce"/>
@@ -775,7 +775,7 @@
                 <infoLink name="Withering Gaze" id="5503-fd11-a0c5-a048" hidden="false" targetId="57b9-8bb5-8d1b-7b18" type="rule"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -849,14 +849,14 @@
                 </profile>
               </profiles>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="28"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="28"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <selectionEntries>
         <selectionEntry type="upgrade" import="true" name="Chaos Icon" hidden="false" id="4e49-7a90-8d95-f29e" sortIndex="2">
@@ -864,7 +864,7 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="07b4-aae1-0513-954d"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
           </costs>
           <infoLinks>
             <infoLink name="Chaos Icon" id="bbb7-8a41-d92f-6b4a" hidden="false" type="rule" targetId="fea4-9a43-8403-b3aa"/>
@@ -916,14 +916,14 @@
                 <infoLink name="Nurglings" id="bfd8-6229-7ec1-fa59" hidden="false" targetId="9ca0-a38a-3745-ad82" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <modifiers>
         <modifier type="add" value="Army cannot have both Nurgle and Tzeentch daemons" field="error">
@@ -979,14 +979,14 @@
                 <infoLink name="Plaguebearer" id="a02f-feb0-e041-cc32" hidden="false" targetId="1bab-00d1-60b7-760a" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="16"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="16"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <selectionEntries>
         <selectionEntry type="upgrade" import="true" name="Chaos Icon" hidden="false" id="e2fb-6a2a-04b7-adb3" sortIndex="2">
@@ -994,7 +994,7 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5dd4-1fde-dd52-668c"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
           </costs>
           <infoLinks>
             <infoLink name="Chaos Icon" id="a8fc-d6fa-fd96-2353" hidden="false" type="rule" targetId="fea4-9a43-8403-b3aa"/>
@@ -1039,14 +1039,14 @@
                 <infoLink name="Screamers" id="5cb7-b520-bbba-8090" hidden="false" targetId="9d41-5df6-ef00-5213" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <modifiers>
         <modifier type="add" value="Army cannot have both Nurgle and Tzeentch daemons" field="error">
@@ -1100,7 +1100,7 @@ Rage of Khorne 15</comment>
         </profile>
       </profiles>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="230"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="230"/>
       </costs>
       <entryLinks>
         <entryLink import="true" name="General" hidden="false" id="a932-de4f-4e9b-8366" type="selectionEntry" targetId="0b0b-61a5-c42a-2fd6">
@@ -1133,7 +1133,7 @@ Rage of Khorne 15</comment>
           <selectionEntries>
             <selectionEntry type="model" import="true" name="Beast of Nurgle" hidden="false" id="b7c1-b4dd-ccec-5a14">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="43"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="43"/>
               </costs>
               <infoLinks>
                 <infoLink name="Beasts of Nurgle" id="48df-ff37-20d3-cd77" hidden="false" type="profile" targetId="e5b7-0bc9-d060-df8f"/>
@@ -1231,7 +1231,7 @@ Rage of Khorne 15</comment>
         </rule>
       </rules>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="305"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="305"/>
       </costs>
       <modifiers>
         <modifier type="add" value="Army cannot have both Nurgle and Tzeentch daemons" field="error">
@@ -1266,7 +1266,7 @@ Rage of Khorne 15</comment>
                 </infoLink>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="61"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="61"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -1292,7 +1292,7 @@ Rage of Khorne 15</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c1e3-dfdb-f73b-4f71"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
           </costs>
           <infoLinks>
             <infoLink name="Chaos Icon" id="bf5a-cdd2-ca56-be26" hidden="false" type="rule" targetId="fea4-9a43-8403-b3aa"/>
@@ -1328,7 +1328,7 @@ Rage of Khorne 15</comment>
                 <infoLink name="Fiends" id="6b3c-7b9b-4ede-ad59" hidden="false" targetId="d4bd-a818-40a6-07b9" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="60"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="60"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -1371,7 +1371,7 @@ Rage of Khorne 15</comment>
                 <infoLink name="Plague Drone" id="9449-352e-0d72-d091" hidden="false" targetId="915f-4183-1ec9-7095" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="36"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="36"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -1392,7 +1392,7 @@ Rage of Khorne 15</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0309-7cb4-88a5-83cf"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
           </costs>
           <infoLinks>
             <infoLink name="Chaos Icon" id="8f18-6f4a-7ad7-2850" hidden="false" type="rule" targetId="fea4-9a43-8403-b3aa"/>
@@ -1414,7 +1414,7 @@ Rage of Khorne 15</comment>
     </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Soul Grinder" hidden="false" id="6151-3741-2840-162d">
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="145"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="145"/>
       </costs>
       <infoLinks>
         <infoLink name="Soul Grinder" id="3b02-e156-b948-07ec" hidden="false" type="profile" targetId="eec4-d189-a58c-cc88"/>
@@ -1424,14 +1424,14 @@ Rage of Khorne 15</comment>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Daemon Prince" hidden="false" id="9a8a-70b3-4ba9-7b57">
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="75"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="75"/>
       </costs>
       <selectionEntryGroups>
         <selectionEntryGroup name="Weapons" id="6319-b1fc-d328-e724" hidden="false" defaultSelectionEntryId="none" sortIndex="2" collapsible="true">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Axe of Khorne" hidden="false" id="f224-0003-7f09-6652">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
               <modifiers>
                 <modifier type="add" value="Daemon Prince must have the Mark of Khorne to equip {this}" field="error">
@@ -1451,7 +1451,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Berserker Glaive" hidden="false" id="266a-d510-797c-6dfb">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="40"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="40"/>
               </costs>
               <modifiers>
                 <modifier type="add" value="Daemon Prince must have the Mark of Khorne to equip {this}" field="error">
@@ -1472,7 +1472,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Plague Sword" hidden="false" id="1faa-3af2-d2ed-8f50">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <modifiers>
                 <modifier type="add" value="Daemon Prince must have the Mark of Nurgle to equip {this}" field="error">
@@ -1495,7 +1495,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Lash of Torment" hidden="false" id="07b8-e687-f5b1-7af5">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <modifiers>
                 <modifier type="add" value="Daemon Prince must have the Mark of Slaanesh to equip {this}" field="error">
@@ -1516,7 +1516,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Needle of Desire" hidden="false" id="a0aa-33a8-9636-0fd7">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <modifiers>
                 <modifier type="add" value="Daemon Prince must have the Mark of Slaanesh to equip {this}" field="error">
@@ -1537,7 +1537,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Manreaper" hidden="false" id="d229-f1de-95e3-aa74">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <modifiers>
                 <modifier type="add" value="Daemon Prince must have the Mark of Nurgle to equip {this}" field="error">
@@ -1557,7 +1557,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Pandemic Staff" hidden="false" id="df14-e6a4-1f0d-382d">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <modifiers>
                 <modifier type="add" value="Daemon Prince must have the Mark of Nurgle to equip {this}" field="error">
@@ -1577,7 +1577,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Bedlam Staff" hidden="false" id="9e2c-7bc5-456a-1bc4">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <modifiers>
                 <modifier type="add" value="Daemon Prince must have the Mark of Tzeentch to equip {this}" field="error">
@@ -1598,7 +1598,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Warp Blade" hidden="false" id="0665-1d60-5c5a-c7ae">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <modifiers>
                 <modifier type="add" value="Daemon Prince must have the Mark of Tzeentch to equip {this}" field="error">
@@ -1619,7 +1619,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Dark Blade" hidden="false" id="1cbf-d099-270c-242c">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <infoLinks>
                 <infoLink name="Dark Blade" id="5bc5-29ce-a0b1-9a91" hidden="false" type="profile" targetId="1505-1645-e6fd-458b"/>
@@ -1627,7 +1627,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Dreadaxe" hidden="false" id="89fb-6ed3-0e0b-45cd">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <infoLinks>
                 <infoLink name="Dreadaxe" id="7d2a-5b75-c648-c1b9" hidden="false" type="profile" targetId="424a-87c1-af11-13f0"/>
@@ -1635,7 +1635,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Ether Lance" hidden="false" id="45a4-7a30-ad4d-343f">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
               </costs>
               <infoLinks>
                 <infoLink name="Ether Lance" id="8982-877f-b953-c5a9" hidden="false" type="profile" targetId="8da2-95db-5bb2-f37d"/>
@@ -1643,7 +1643,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Kai Gun" hidden="false" id="d3a0-23fa-cb68-c65d">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <infoLinks>
                 <infoLink name="Kai Gun" id="ab23-81fb-2bbd-42c3" hidden="false" type="profile" targetId="a4ee-47d2-7f18-f17c"/>
@@ -1664,7 +1664,7 @@ Rage of Khorne 15</comment>
                 <categoryLink targetId="fc03-d54a-81f5-3ea8" id="4c51-651b-78e6-9fe6" primary="false" name="Mark of Khorne"/>
               </categoryLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <rules>
                 <rule name="Frenzy" id="5cbf-2bc7-6bd8-af63" hidden="false">
@@ -1692,7 +1692,7 @@ Rage of Khorne 15</comment>
                 <categoryLink targetId="3c65-a03d-6aaf-f716" id="c132-e8a5-8786-fe43" primary="false" name="Mark of Nurgle"/>
               </categoryLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <rules>
                 <rule name="Mark of Nurgle" id="dcff-9e89-cb24-5b41" hidden="false">
@@ -1717,7 +1717,7 @@ Rage of Khorne 15</comment>
                 <categoryLink targetId="cb46-4e50-50d8-195d" id="6c23-6549-cc48-f3c2" primary="false" name="Mark of Tzeentch"/>
               </categoryLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <rules>
                 <rule name="Mark of Tzeentch" id="fbfe-df71-2803-e98e" hidden="false">
@@ -1742,7 +1742,7 @@ Rage of Khorne 15</comment>
                 <categoryLink targetId="1746-6f05-8bf2-cbbb" id="d962-7733-12c7-9165" primary="false" name="Mark of Slaanesh"/>
               </categoryLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <infoLinks>
                 <infoLink name="Warp Scream" id="5364-d302-1887-f8ec" hidden="false" type="rule" targetId="dae6-60ce-da79-5a84"/>
@@ -1771,7 +1771,7 @@ Rage of Khorne 15</comment>
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Doombolt" hidden="false" id="27ef-9533-7fa0-00b0">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="eaaf-3cdc-30f8-46b1"/>
@@ -1782,7 +1782,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Gift of Chaos" hidden="false" id="73c4-7706-327a-9546">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="08a1-3e6a-3dbe-4fb0"/>
@@ -1793,7 +1793,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Mass Mutation" hidden="false" id="911f-be88-6600-6144" page="Mass Mutation">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1f3f-a142-79ee-56c3"/>
@@ -1804,7 +1804,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Minor Psychic Power" hidden="false" id="821d-0502-49cf-8dc1">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <infoLinks>
                 <infoLink name="Minor Psychic Power" id="cd95-15b6-4a65-9e4b" hidden="false" type="rule" targetId="69af-f095-551d-130c"/>
@@ -1818,7 +1818,7 @@ Rage of Khorne 15</comment>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="07ed-eac5-0d52-4793"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
               <infoLinks>
                 <infoLink name="Wind of Chaos" id="8d3b-abdf-cc6b-b636" hidden="false" type="profile" targetId="c139-f3ad-2910-bbb4"/>
@@ -1829,7 +1829,7 @@ Rage of Khorne 15</comment>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5c78-b6d8-23c0-098d"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="30"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="30"/>
               </costs>
               <modifiers>
                 <modifier type="add" value="Daemon Prince must have the Mark of Tzeentch to have {this}" field="error">
@@ -1852,7 +1852,7 @@ Rage of Khorne 15</comment>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ddb9-c9b1-3c44-4854"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
               <modifiers>
                 <modifier type="add" value="Daemon Prince must have the Mark of Tzeentch to have {this}" field="error">
@@ -1872,7 +1872,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Nurgle Minor Psychic Power" hidden="false" id="a76f-53ff-927f-8e29">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <modifiers>
                 <modifier type="add" value="Daemon Prince must have the Mark of Nurgle to have {this}" field="error">
@@ -1895,7 +1895,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Slaanesh Minor Psychic Power" hidden="false" id="34ad-4f3c-8b20-8dd9">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <modifiers>
                 <modifier type="add" value="Daemon Prince must have the Mark of Slaanesh to have {this}" field="error">
@@ -1918,7 +1918,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Tzeentch Minor Psychic Power" hidden="false" id="6a1f-f095-c3af-ecac">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <modifiers>
                 <modifier type="add" value="Daemon Prince must have the Mark of Tzeentch to have {this}" field="error">
@@ -1957,7 +1957,7 @@ Rage of Khorne 15</comment>
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Daemonic Armour" hidden="false" id="e1ac-aad5-3440-6be3">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cdf3-e5b2-a69b-716c"/>
@@ -1968,7 +1968,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Daemonic Flight" hidden="false" id="d6b0-a3dc-4584-111e">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="959d-5b3d-9d56-3c75"/>
@@ -1979,7 +1979,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Daemonic Mutation" hidden="false" id="9b77-1e7d-1730-f48d">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4439-f054-af21-a19d"/>
@@ -1990,7 +1990,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Daemonic Essence" hidden="false" id="6687-2b4b-4719-c4da">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c583-142c-2b6b-f6f7"/>
@@ -2001,7 +2001,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Daemonic Resilience" hidden="false" id="310b-f02e-82e2-7b18">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0ac3-f119-03c1-581d"/>
@@ -2012,7 +2012,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Daemonic Rune" hidden="false" id="9d6e-8a0e-c0b9-c280">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8a93-3775-f8b9-9102"/>
@@ -2023,7 +2023,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Daemonic Strength" hidden="false" id="dcff-cf37-e349-2aaf">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4bf8-7c78-7222-0cdb"/>
@@ -2034,7 +2034,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Daemonic Visage" hidden="false" id="203e-054b-0731-7647">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6642-37bd-36c1-766b"/>
@@ -2057,7 +2057,7 @@ Rage of Khorne 15</comment>
                 </modifier>
               </modifiers>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="64a1-ff7c-a147-3974"/>
@@ -2080,7 +2080,7 @@ Rage of Khorne 15</comment>
                 </modifier>
               </modifiers>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6400-5f0d-9474-3531"/>
@@ -2103,7 +2103,7 @@ Rage of Khorne 15</comment>
                 </modifier>
               </modifiers>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9d75-2574-92d4-1364"/>
@@ -2126,7 +2126,7 @@ Rage of Khorne 15</comment>
                 </modifier>
               </modifiers>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="591e-ff07-7482-f139"/>
@@ -2149,7 +2149,7 @@ Rage of Khorne 15</comment>
                 </modifier>
               </modifiers>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9c5e-7308-9217-f09d"/>
@@ -2172,7 +2172,7 @@ Rage of Khorne 15</comment>
                 </modifier>
               </modifiers>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="99d1-646a-d553-6564"/>
@@ -2195,7 +2195,7 @@ Rage of Khorne 15</comment>
                 </modifier>
               </modifiers>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f524-0849-cd73-01dd"/>
@@ -2218,7 +2218,7 @@ Rage of Khorne 15</comment>
                 </modifier>
               </modifiers>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="656b-9cf4-b16f-b77f"/>
@@ -2241,7 +2241,7 @@ Rage of Khorne 15</comment>
                 </modifier>
               </modifiers>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a717-0513-766f-ba43"/>
@@ -2264,7 +2264,7 @@ Rage of Khorne 15</comment>
                 </modifier>
               </modifiers>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="aae2-635b-d76a-5c2a"/>
@@ -2275,7 +2275,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
           </selectionEntries>
           <constraints>
-            <constraint type="max" value="100" field="4ed5-2f92-9abc-2870" scope="parent" shared="true" id="06f8-bbc6-5d93-36ca"/>
+            <constraint type="max" value="100" field="4deb-313d-6685-f48b" scope="parent" shared="true" id="06f8-bbc6-5d93-36ca"/>
           </constraints>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -2303,7 +2303,7 @@ Rage of Khorne 15</comment>
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Juggernaut" hidden="false" id="e17f-400b-6926-7837">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
               </costs>
               <infoLinks>
                 <infoLink name="Juggernaut of Khorne" id="b71c-b19c-a744-4f03" hidden="false" type="rule" targetId="12a7-3e98-c239-c8f6"/>
@@ -2317,7 +2317,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Collar of Khorne" hidden="false" id="9428-1cc0-7023-cd6b">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
               <infoLinks>
                 <infoLink name="Collar of Khorne" id="584a-09a3-8c40-b283" hidden="false" type="rule" targetId="2ff1-9193-31cc-91a5"/>
@@ -2328,7 +2328,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Feel no Pain" hidden="false" id="f070-ab75-6acc-2abd">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <infoLinks>
                 <infoLink name="Feel no Pain" id="e0b1-898c-54e6-a3a5" hidden="false" type="rule" targetId="f47c-e4ac-d32a-7067"/>
@@ -2339,7 +2339,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Rage of Khorne" hidden="false" id="547f-4a51-2bf1-9e45">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
               <infoLinks>
                 <infoLink name="Rage of Khorne" id="aecb-c300-24d7-c635" hidden="false" type="rule" targetId="e52f-cf1a-25c3-ce5c"/>
@@ -2350,7 +2350,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Daemonic Rune" hidden="false" id="ea3c-c1a0-0010-4655">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="61f2-dfe9-390e-856f"/>
@@ -2361,7 +2361,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Daemonic Visage" hidden="false" id="e07e-869b-57e7-2b8f">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b97d-b80e-0a0d-1d6c"/>
@@ -2376,7 +2376,7 @@ Rage of Khorne 15</comment>
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Axe of Khorne" hidden="false" id="e673-421e-3b19-1791">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
               <infoLinks>
                 <infoLink name="Axe of Khorne" id="bc9a-2fce-daa1-141a" hidden="false" type="profile" targetId="2b7c-e59c-ee44-3ea7"/>
@@ -2391,7 +2391,7 @@ Rage of Khorne 15</comment>
                 </infoLink>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Berserker Glaive" hidden="false" id="b672-71a3-ba05-8592">
@@ -2400,7 +2400,7 @@ Rage of Khorne 15</comment>
                 <infoLink name="Berserker Glaive" id="faef-ad1d-0039-8081" hidden="false" targetId="3418-023f-98bd-d364" type="rule"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="40"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="40"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -2416,7 +2416,7 @@ Rage of Khorne 15</comment>
         <infoLink name="Living Icons" id="6c1b-1f1f-5fc0-fc66" hidden="false" targetId="259b-b868-1be6-f879" type="rule"/>
       </infoLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="46"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="46"/>
       </costs>
       <rules>
         <rule name="Frenzy" id="bd74-15e6-0d92-afab" hidden="false">
@@ -2536,14 +2536,14 @@ Rage of Khorne 15</comment>
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="36"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="36"/>
       </costs>
       <selectionEntryGroups>
         <selectionEntryGroup name="Weapon" id="c4f2-ee6b-3ec2-4e7a" hidden="false" defaultSelectionEntryId="none" sortIndex="1">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Bedlam Staff" hidden="false" id="e834-f965-5cf5-c44a">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <infoLinks>
                 <infoLink name="Bedlam Staff" id="506d-f32d-1c39-dace" hidden="false" type="profile" targetId="3e98-2df7-cc10-6259"/>
@@ -2552,7 +2552,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Warp Blade" hidden="false" id="1042-8a0d-48bd-0f99">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <infoLinks>
                 <infoLink name="Warp Blade" id="10da-9a48-3a41-4d53" hidden="false" type="profile" targetId="8739-98c5-5f80-7bc2"/>
@@ -2568,7 +2568,7 @@ Rage of Khorne 15</comment>
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Disc of Tzeentch" hidden="false" id="df3c-ec5a-82a4-ba5b">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0c8f-0dcd-8371-cead"/>
@@ -2579,7 +2579,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Eye of Tzeentch" hidden="false" id="b31d-bf70-dd8c-7590">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e330-f2ac-87b3-a059"/>
@@ -2590,7 +2590,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Daemonic Rune" hidden="false" id="3ced-fc23-16ac-4f2f">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="793d-06dc-e98c-96ce"/>
@@ -2601,7 +2601,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Daemonic Visage" hidden="false" id="0522-be45-d02b-89d4">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f4a6-2b2a-e2ba-06f3"/>
@@ -2619,7 +2619,7 @@ Rage of Khorne 15</comment>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a19d-d075-07e8-522b" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
               <infoLinks>
                 <infoLink name="Gift of Chaos" id="dea4-b038-1a3c-13eb" hidden="false" type="rule" targetId="0363-ca21-ee2f-4944"/>
@@ -2630,7 +2630,7 @@ Rage of Khorne 15</comment>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="91fc-3d98-a007-e6be" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <infoLinks>
                 <infoLink name="Mass Mutation" id="c31a-00d6-5b6a-72d1" hidden="false" type="rule" targetId="2d74-0cb5-9221-7cf8"/>
@@ -2641,7 +2641,7 @@ Rage of Khorne 15</comment>
                 <infoLink name="Minor Psychic Power" id="2d8d-6910-79e3-a050" hidden="false" targetId="69af-f095-551d-130c" type="rule"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Wind of Chaos" hidden="false" id="79f2-40a3-ab7b-f99d" collective="false">
@@ -2652,7 +2652,7 @@ Rage of Khorne 15</comment>
                 <infoLink name="Wind of Chaos" id="f732-567f-ff5f-9231" hidden="false" type="profile" targetId="c139-f3ad-2910-bbb4"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Bolt of Change" hidden="false" id="be9f-73aa-019b-a7d8" collective="false">
@@ -2660,7 +2660,7 @@ Rage of Khorne 15</comment>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5968-7fd3-32dc-fbb5" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="30"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="30"/>
               </costs>
               <infoLinks>
                 <infoLink name="Bolt of Change" id="c141-d184-2552-c6cc" hidden="false" type="profile" targetId="13f2-a775-a20d-e8e5"/>
@@ -2671,7 +2671,7 @@ Rage of Khorne 15</comment>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9d4b-b9df-18b1-5aa4" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
               <infoLinks>
                 <infoLink name="The Twisting Path" id="4330-e20d-57f0-97e1" hidden="false" type="rule" targetId="1b4b-6e58-4224-72ce"/>
@@ -2690,7 +2690,7 @@ Rage of Khorne 15</comment>
                 <infoLink name="Withering Gaze" id="4f46-c05a-01ab-c5d9" hidden="false" targetId="57b9-8bb5-8d1b-7b18" type="rule"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -2765,14 +2765,14 @@ Rage of Khorne 15</comment>
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="31"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="31"/>
       </costs>
       <selectionEntryGroups>
         <selectionEntryGroup name="Weapon" id="8cb6-aa45-d8af-5ada" hidden="false" defaultSelectionEntryId="40f3-7ed4-361a-bd1f" sortIndex="1" collapsible="true">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Manreaper" hidden="false" id="135b-4100-bdb8-3369">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <infoLinks>
                 <infoLink name="Manreaper" id="2055-b008-dc41-16d7" hidden="false" type="profile" targetId="a59b-e9b0-eea6-c052"/>
@@ -2780,7 +2780,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Pandemic Staff" hidden="false" id="0604-7050-01cf-f3ac">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <infoLinks>
                 <infoLink name="Pandemic Staff" id="f62e-9590-1f11-a625" hidden="false" type="profile" targetId="1c7f-e77b-bb9d-57c7"/>
@@ -2788,7 +2788,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Plague Sword" hidden="false" id="40f3-7ed4-361a-bd1f">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <infoLinks>
                 <infoLink name="Plague Sword" id="2b5a-f82e-a817-232c" hidden="false" type="profile" targetId="eb1b-a0c2-7750-192f"/>
@@ -2805,7 +2805,7 @@ Rage of Khorne 15</comment>
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Nurgling Infestation" hidden="false" id="093a-634f-2b81-773a">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="784e-fa1a-1904-1ce0"/>
@@ -2816,7 +2816,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Daemonic Rune" hidden="false" id="a747-175b-e869-753f">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c2d0-ab54-f833-5a2f"/>
@@ -2827,7 +2827,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Daemonic Visage" hidden="false" id="5118-8bcd-bfb7-7a46">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="757b-faf0-1acd-05ba"/>
@@ -2848,7 +2848,7 @@ Rage of Khorne 15</comment>
                 <infoLink name="Doombolt" id="279a-26ef-2bcc-6f58" hidden="false" type="profile" targetId="e70e-a0cc-b761-d420"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Gift of Chaos" hidden="false" id="4065-e49f-1e66-cbd8" collective="false">
@@ -2856,7 +2856,7 @@ Rage of Khorne 15</comment>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0939-06b4-0e66-56b7" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
               <infoLinks>
                 <infoLink name="Gift of Chaos" id="ecf3-0fc1-d8f2-9b1a" hidden="false" type="rule" targetId="0363-ca21-ee2f-4944"/>
@@ -2867,7 +2867,7 @@ Rage of Khorne 15</comment>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="acc0-0ed8-1aa6-b917" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <infoLinks>
                 <infoLink name="Mass Mutation" id="682a-d718-1766-1177" hidden="false" type="rule" targetId="2d74-0cb5-9221-7cf8"/>
@@ -2878,7 +2878,7 @@ Rage of Khorne 15</comment>
                 <infoLink name="Minor Psychic Power" id="799d-77d5-06f3-7b11" hidden="false" targetId="69af-f095-551d-130c" type="rule"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Wind of Chaos" hidden="false" id="304d-5455-d2b0-9afe" collective="false">
@@ -2889,7 +2889,7 @@ Rage of Khorne 15</comment>
                 <infoLink name="Wind of Chaos" id="b291-58e9-62b4-ed41" hidden="false" type="profile" targetId="c139-f3ad-2910-bbb4"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Nurgle Minor Psychic Power" hidden="false" id="5eb7-3c8e-92fb-768a" collective="false">
@@ -2905,7 +2905,7 @@ Rage of Khorne 15</comment>
                 <infoLink name="Aura of Decay" id="ed7a-cec1-043c-2737" hidden="false" targetId="0208-5ee1-c2e1-8ab1" type="rule"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -2981,14 +2981,14 @@ Rage of Khorne 15</comment>
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="47"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="47"/>
       </costs>
       <selectionEntryGroups>
         <selectionEntryGroup name="Unit Options" id="4bc4-6143-5835-7bf8" hidden="false" defaultSelectionEntryId="none" collapsible="true">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Allure of Slaanesh" hidden="false" id="8870-1358-e0c9-9780">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b3a4-795d-3be2-2bb9"/>
@@ -2999,7 +2999,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Aura of Acquiescence" hidden="false" id="da41-9927-f29a-3914">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6fb4-4949-3092-d3af"/>
@@ -3010,7 +3010,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Steed of Slaanesh" hidden="false" id="9a45-1080-ab47-c549">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fa30-ad1c-1a85-6d95"/>
@@ -3021,7 +3021,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Daemonic Rune" hidden="false" id="6d65-add9-60cc-fff6">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b879-6010-d184-ea06"/>
@@ -3032,7 +3032,7 @@ Rage of Khorne 15</comment>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Daemonic Visage" hidden="false" id="f42f-c546-9efb-f56e">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5f07-35a9-ce16-4452"/>
@@ -3085,14 +3085,14 @@ Rage of Khorne 15</comment>
                 <infoLink name="Doombolt" id="cbcd-b89c-31e4-3bcf" hidden="false" targetId="e70e-a0cc-b761-d420" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="23"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="23"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <selectionEntries>
         <selectionEntry type="upgrade" import="true" name="Chaos Icon" hidden="false" id="d31e-9f4d-e7d8-1510" sortIndex="2">
@@ -3100,7 +3100,7 @@ Rage of Khorne 15</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4e81-003b-a366-1c7e"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
           </costs>
           <infoLinks>
             <infoLink name="Chaos Icon" id="3471-244a-ee4d-7c7a" hidden="false" type="rule" targetId="fea4-9a43-8403-b3aa"/>
@@ -3122,7 +3122,7 @@ Rage of Khorne 15</comment>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Hellcannon" hidden="false" id="2f04-457f-0522-3790">
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="110"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="110"/>
       </costs>
       <infoLinks>
         <infoLink name="Earthshaker" id="b5ac-b80c-6199-d52d" hidden="false" type="profile" targetId="0d02-965c-b2d8-eab5"/>
@@ -3889,7 +3889,7 @@ Daemonic Aura (15)</comment>
             <infoLink name="Doombolt" id="cb54-5960-adfa-f1dd" hidden="false" type="profile" targetId="e70e-a0cc-b761-d420"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
           </costs>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Gift of Chaos" hidden="false" id="847b-fef9-f4b8-937f" collective="false">
@@ -3897,7 +3897,7 @@ Daemonic Aura (15)</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="86b1-4a3d-3117-dbae" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
           </costs>
           <infoLinks>
             <infoLink name="Gift of Chaos" id="9ece-9299-1fa2-f9fb" hidden="false" type="rule" targetId="0363-ca21-ee2f-4944"/>
@@ -3908,7 +3908,7 @@ Daemonic Aura (15)</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e94a-a6c6-cf06-2d41" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
           </costs>
           <infoLinks>
             <infoLink name="Mass Mutation" id="c4e5-43fe-1f66-1d45" hidden="false" type="rule" targetId="2d74-0cb5-9221-7cf8"/>
@@ -3919,7 +3919,7 @@ Daemonic Aura (15)</comment>
             <infoLink name="Minor Psychic Power" id="4a2c-8bc4-b58c-3960" hidden="false" targetId="69af-f095-551d-130c" type="rule"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
           </costs>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Wind of Chaos" hidden="false" id="a602-db6a-4b76-f553" collective="false">
@@ -3930,7 +3930,7 @@ Daemonic Aura (15)</comment>
             <infoLink name="Wind of Chaos" id="0b30-60cb-cd94-8b44" hidden="false" type="profile" targetId="c139-f3ad-2910-bbb4"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
           </costs>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Bolt of Change" hidden="false" id="0b56-6c5a-760e-9a5d" collective="false">
@@ -3938,7 +3938,7 @@ Daemonic Aura (15)</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e6b7-1fc6-2f49-e848" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="30"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="30"/>
           </costs>
           <infoLinks>
             <infoLink name="Bolt of Change" id="f6cc-18e4-8c11-3e50" hidden="false" type="profile" targetId="13f2-a775-a20d-e8e5"/>
@@ -3949,7 +3949,7 @@ Daemonic Aura (15)</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2bb4-1aa5-d3a5-e8c3" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
           </costs>
           <infoLinks>
             <infoLink name="The Twisting Path" id="94e5-47a6-eff4-84dc" hidden="false" type="rule" targetId="1b4b-6e58-4224-72ce"/>
@@ -3968,7 +3968,7 @@ Daemonic Aura (15)</comment>
             <infoLink name="Withering Gaze" id="ed56-a277-d8e3-aa11" hidden="false" targetId="57b9-8bb5-8d1b-7b18" type="rule"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
           </costs>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Slaanesh Minor Psychic Power" hidden="false" id="cf09-50c7-04dc-5a15" collective="false">
@@ -3984,7 +3984,7 @@ Daemonic Aura (15)</comment>
             <infoLink name="She Who Thirsts" id="f417-6956-a0ff-4906" hidden="false" targetId="646e-aa42-8a53-cabe" type="rule"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
           </costs>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Nurgle Minor Psychic Power" hidden="false" id="6320-0e4b-3902-3ed2" collective="false">
@@ -4000,7 +4000,7 @@ Daemonic Aura (15)</comment>
             <infoLink name="Aura of Decay" id="955d-05ce-53f9-b044" hidden="false" targetId="0208-5ee1-c2e1-8ab1" type="rule"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -4018,131 +4018,131 @@ Daemonic Aura (15)</comment>
   <entryLinks>
     <entryLink import="true" name="Great Unclean One" hidden="false" id="cc5b-9b24-6e33-cd70" type="selectionEntry" targetId="80d3-9206-3a28-14f9">
       <categoryLinks>
-        <categoryLink targetId="a8a7-7a4b-5f7e-2138" id="6488-3180-b4d4-f1fa" primary="true" name="HQ"/>
+        <categoryLink targetId="0d45-9523-cfd8-4efd" id="6488-3180-b4d4-f1fa" primary="true" name="HQ"/>
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Daemonettes of Slaanesh" hidden="false" id="89d7-373d-84a5-9c43" type="selectionEntry" targetId="99a6-b930-9195-b694">
       <categoryLinks>
-        <categoryLink targetId="0ef5-5056-d52e-3cfd" id="a35e-660d-f446-7439" primary="true" name="Troops"/>
+        <categoryLink targetId="23e2-2a28-50f4-a3c1" id="a35e-660d-f446-7439" primary="true" name="Troops"/>
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Nurgling Swarms" hidden="false" id="661c-935e-9117-442b" type="selectionEntry" targetId="297b-35b7-fa5b-3017">
       <categoryLinks>
-        <categoryLink targetId="0ef5-5056-d52e-3cfd" id="fa62-ba3c-0faa-d1e7" primary="true" name="Troops"/>
+        <categoryLink targetId="23e2-2a28-50f4-a3c1" id="fa62-ba3c-0faa-d1e7" primary="true" name="Troops"/>
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Bloodletters of Khorne" hidden="false" id="cbc3-a73b-d07b-fdde" type="selectionEntry" targetId="1596-d970-76b1-696f">
       <categoryLinks>
-        <categoryLink targetId="0ef5-5056-d52e-3cfd" id="7d0d-eca1-c5fd-8e9d" primary="true" name="Troops"/>
+        <categoryLink targetId="23e2-2a28-50f4-a3c1" id="7d0d-eca1-c5fd-8e9d" primary="true" name="Troops"/>
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Screamers of Tzeentch" hidden="false" id="98e5-2038-c032-d7f4" type="selectionEntry" targetId="3b5c-24b6-abf6-398e">
       <categoryLinks>
-        <categoryLink targetId="34e2-d53c-28ab-44cf" id="2e50-dfb6-50bf-b31a" primary="true" name="Fast Attack"/>
+        <categoryLink targetId="11cf-dc94-5c14-2c2a" id="2e50-dfb6-50bf-b31a" primary="true" name="Fast Attack"/>
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Be&apos;lakor the Dark Master" hidden="false" id="e05d-47e1-8900-93a4" type="selectionEntry" targetId="809b-d2b0-3687-745d">
       <categoryLinks>
-        <categoryLink targetId="a8a7-7a4b-5f7e-2138" id="7847-4153-d10f-a681" primary="true" name="HQ"/>
+        <categoryLink targetId="0d45-9523-cfd8-4efd" id="7847-4153-d10f-a681" primary="true" name="HQ"/>
       </categoryLinks>
       <modifiers>
         <modifier type="add" value="Be&apos;lakor can only be included in a army of 2000+ points." field="error">
           <conditions>
-            <condition type="lessThan" value="2000" field="limit::4ed5-2f92-9abc-2870" scope="roster" childId="any" shared="true" includeChildSelections="true" includeChildForces="true"/>
+            <condition type="lessThan" value="2000" field="limit::4deb-313d-6685-f48b" scope="roster" childId="any" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
       </modifiers>
     </entryLink>
     <entryLink import="true" name="Beasts of Nurgle" hidden="false" id="1770-ee09-c559-50ed" type="selectionEntry" targetId="4900-093b-f834-b642">
       <categoryLinks>
-        <categoryLink targetId="6d25-b346-c314-6911" id="bd48-1c0c-4d14-9446" primary="true" name="Elites"/>
+        <categoryLink targetId="39ab-2bcd-49d1-cfef" id="bd48-1c0c-4d14-9446" primary="true" name="Elites"/>
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Bloodcrushers of Khorne" hidden="false" id="c045-66a9-e6c6-5a89" targetId="d0ba-3a8d-fbc5-65b3" type="selectionEntry">
       <categoryLinks>
-        <categoryLink targetId="6d25-b346-c314-6911" id="0255-24a2-55c6-5281" primary="true" name="Elites"/>
+        <categoryLink targetId="39ab-2bcd-49d1-cfef" id="0255-24a2-55c6-5281" primary="true" name="Elites"/>
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Bloodthirster" hidden="false" id="7b5c-4ef8-aa05-b27d" targetId="a95b-d13b-a01b-f387" type="selectionEntry">
       <categoryLinks>
-        <categoryLink targetId="a8a7-7a4b-5f7e-2138" id="9213-ddb2-7316-badd" primary="true" name="HQ"/>
+        <categoryLink targetId="0d45-9523-cfd8-4efd" id="9213-ddb2-7316-badd" primary="true" name="HQ"/>
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Daemon Prince" hidden="false" id="46a7-8034-3d80-5654" targetId="9a8a-70b3-4ba9-7b57" type="selectionEntry">
       <categoryLinks>
-        <categoryLink targetId="aacb-8a81-62c0-3db8" id="ef9b-c258-955a-2c71" primary="true" name="Heavy Support"/>
+        <categoryLink targetId="6a52-1951-5b0c-024e" id="ef9b-c258-955a-2c71" primary="true" name="Heavy Support"/>
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Fiends of Slaanesh" hidden="false" id="19ad-6c3d-8361-47a8" targetId="816f-f6c3-ef1c-92a0" type="selectionEntry">
       <categoryLinks>
-        <categoryLink targetId="6d25-b346-c314-6911" id="8135-cbb4-40f2-a99a" primary="true" name="Elites"/>
+        <categoryLink targetId="39ab-2bcd-49d1-cfef" id="8135-cbb4-40f2-a99a" primary="true" name="Elites"/>
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Flamers of Tzeentch" hidden="false" id="0a51-488b-95a9-e23d" targetId="4697-7f5b-f379-b1fb" type="selectionEntry">
       <categoryLinks>
-        <categoryLink targetId="6d25-b346-c314-6911" id="8f42-8057-8f32-5d90" primary="true" name="Elites"/>
+        <categoryLink targetId="39ab-2bcd-49d1-cfef" id="8f42-8057-8f32-5d90" primary="true" name="Elites"/>
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Flesh Hounds of Khorne" hidden="false" id="3006-e5e1-a727-7d7a" targetId="3117-ee4c-cf81-f807" type="selectionEntry">
       <categoryLinks>
-        <categoryLink targetId="34e2-d53c-28ab-44cf" id="6ed9-2ffe-aa56-dc71" primary="true" name="Fast Attack"/>
+        <categoryLink targetId="11cf-dc94-5c14-2c2a" id="6ed9-2ffe-aa56-dc71" primary="true" name="Fast Attack"/>
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Furies of Chaos" hidden="false" id="b233-e42d-74ac-d4c2" targetId="97a5-8540-5b48-4928" type="selectionEntry">
       <categoryLinks>
-        <categoryLink targetId="34e2-d53c-28ab-44cf" id="5616-f4f0-5b03-347b" primary="true" name="Fast Attack"/>
+        <categoryLink targetId="11cf-dc94-5c14-2c2a" id="5616-f4f0-5b03-347b" primary="true" name="Fast Attack"/>
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Hellcannon" hidden="false" id="31de-9c26-64e3-a96f" targetId="2f04-457f-0522-3790" type="selectionEntry">
       <categoryLinks>
-        <categoryLink targetId="aacb-8a81-62c0-3db8" id="5787-264b-ba26-72a2" primary="true" name="Heavy Support"/>
+        <categoryLink targetId="6a52-1951-5b0c-024e" id="5787-264b-ba26-72a2" primary="true" name="Heavy Support"/>
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Horrors of Tzeentch" hidden="false" id="3d1c-6581-0168-adab" targetId="2495-e3c2-fb41-d35d" type="selectionEntry">
       <categoryLinks>
-        <categoryLink targetId="0ef5-5056-d52e-3cfd" id="bafd-bbb9-402c-071d" primary="true" name="Troops"/>
+        <categoryLink targetId="23e2-2a28-50f4-a3c1" id="bafd-bbb9-402c-071d" primary="true" name="Troops"/>
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Kairos Fateweaver" hidden="false" id="7cda-ec47-aeb8-1ebe" targetId="32b1-5116-72b7-3400" type="selectionEntry">
       <categoryLinks>
-        <categoryLink targetId="a8a7-7a4b-5f7e-2138" id="25f0-e201-bebd-824d" primary="true" name="HQ"/>
+        <categoryLink targetId="0d45-9523-cfd8-4efd" id="25f0-e201-bebd-824d" primary="true" name="HQ"/>
       </categoryLinks>
       <modifiers>
         <modifier type="add" value="Fateweaver can only be included in a army of 2000+ points." field="error">
           <conditions>
-            <condition type="lessThan" value="2000" field="limit::4ed5-2f92-9abc-2870" scope="roster" childId="any" shared="true" includeChildSelections="true" includeChildForces="true"/>
+            <condition type="lessThan" value="2000" field="limit::4deb-313d-6685-f48b" scope="roster" childId="any" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
         </modifier>
       </modifiers>
     </entryLink>
     <entryLink import="true" name="Keeper of Secrets" hidden="false" id="ad46-6300-9ff9-1c58" targetId="2b95-cc64-9b50-f6ad" type="selectionEntry">
       <categoryLinks>
-        <categoryLink targetId="a8a7-7a4b-5f7e-2138" id="f4c6-9c39-515a-a0f2" primary="true" name="HQ"/>
+        <categoryLink targetId="0d45-9523-cfd8-4efd" id="f4c6-9c39-515a-a0f2" primary="true" name="HQ"/>
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Lord of Change" hidden="false" id="d55f-206f-987c-be9d" targetId="6a8c-4cc4-5047-0eed" type="selectionEntry">
       <categoryLinks>
-        <categoryLink targetId="a8a7-7a4b-5f7e-2138" id="9012-adab-90b5-e01d" primary="true" name="HQ"/>
+        <categoryLink targetId="0d45-9523-cfd8-4efd" id="9012-adab-90b5-e01d" primary="true" name="HQ"/>
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Mounted Daemonettes of Slaanesh" hidden="false" id="8927-36c3-f7f1-8393" targetId="2a00-2cb3-f4b6-adee" type="selectionEntry">
       <categoryLinks>
-        <categoryLink targetId="34e2-d53c-28ab-44cf" id="88b2-dc62-7fde-4ab9" primary="true" name="Fast Attack"/>
+        <categoryLink targetId="11cf-dc94-5c14-2c2a" id="88b2-dc62-7fde-4ab9" primary="true" name="Fast Attack"/>
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Plague Drones of Nurgle" hidden="false" id="5ca2-80cb-6742-51fd" targetId="0708-5b91-3a36-5209" type="selectionEntry">
       <categoryLinks>
-        <categoryLink targetId="34e2-d53c-28ab-44cf" id="c7a7-9383-ee60-5e4f" primary="true" name="Fast Attack"/>
+        <categoryLink targetId="11cf-dc94-5c14-2c2a" id="c7a7-9383-ee60-5e4f" primary="true" name="Fast Attack"/>
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Plaguebearers of Nurgle" hidden="false" id="a860-b5f1-1ecd-1287" targetId="6b08-2120-38d4-1ecb" type="selectionEntry">
       <categoryLinks>
-        <categoryLink targetId="0ef5-5056-d52e-3cfd" id="88b1-4d80-3ac5-761d" primary="true" name="Troops"/>
+        <categoryLink targetId="23e2-2a28-50f4-a3c1" id="88b1-4d80-3ac5-761d" primary="true" name="Troops"/>
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Soul Grinder" hidden="false" id="155a-be41-5d41-0968" targetId="6151-3741-2840-162d" type="selectionEntry">
       <categoryLinks>
-        <categoryLink targetId="aacb-8a81-62c0-3db8" id="616c-915a-2624-75f1" primary="true" name="Heavy Support"/>
+        <categoryLink targetId="6a52-1951-5b0c-024e" id="616c-915a-2624-75f1" primary="true" name="Heavy Support"/>
       </categoryLinks>
     </entryLink>
   </entryLinks>
@@ -4163,7 +4163,7 @@ Daemonic Aura (15)</comment>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <categoryLinks>
-        <categoryLink targetId="a8a7-7a4b-5f7e-2138" id="0111-f139-64ba-63a2" primary="true" name="HQ"/>
+        <categoryLink targetId="0d45-9523-cfd8-4efd" id="0111-f139-64ba-63a2" primary="true" name="HQ"/>
       </categoryLinks>
     </selectionEntry>
   </selectionEntries>

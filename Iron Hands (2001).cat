@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="a95f-2118-b521-df7d" name="Iron Hands (2001)" gameSystemId="96e2-b781-50d7-3d18" gameSystemRevision="16" revision="2" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="a95f-2118-b521-df7d" name="Iron Hands (2001)" gameSystemId="sys-b41a-8226-286b-0dea" gameSystemRevision="7" revision="2" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink type="catalogue" name="Space Marines (1999)" id="59ce-ccd2-01f9-ab47" targetId="9d6b-d195-877e-09cb"/>
   </catalogueLinks>
@@ -27,7 +27,7 @@
     <entryLink import="true" name="Dreadnought" hidden="false" id="6dbf-5a48-6027-dd97" type="selectionEntry" targetId="3f7e-ad94-b024-1a57">
       <categoryLinks>
         <categoryLink targetId="3bf5-6158-26f8-ea64" id="de06-652f-c543-23d2" primary="false" name="Iron Hands"/>
-        <categoryLink targetId="6d25-b346-c314-6911" id="d1cc-14fd-6407-3a56" primary="true" name="Elites"/>
+        <categoryLink targetId="39ab-2bcd-49d1-cfef" id="d1cc-14fd-6407-3a56" primary="true" name="Elites"/>
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Space Marine Veteran Squad" hidden="false" id="56b2-277f-adb9-ff4e" type="selectionEntry" targetId="9003-88bd-bc93-1355">
@@ -53,7 +53,7 @@
     <entryLink import="true" name="Bike Squadron" hidden="false" id="1410-472b-f45d-0093" type="selectionEntry" targetId="b866-0628-5964-334c">
       <categoryLinks>
         <categoryLink targetId="3bf5-6158-26f8-ea64" id="c7c9-340a-a72f-f7ef" primary="false" name="Iron Hands"/>
-        <categoryLink targetId="34e2-d53c-28ab-44cf" id="9915-66de-7c12-3594" primary="true" name="Fast Attack"/>
+        <categoryLink targetId="11cf-dc94-5c14-2c2a" id="9915-66de-7c12-3594" primary="true" name="Fast Attack"/>
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Attack Bike Squadron" hidden="false" id="1b97-270e-538a-c0fd" type="selectionEntry" targetId="26b2-8587-e170-87ee">
@@ -208,7 +208,7 @@
       <categoryLinks>
         <categoryLink targetId="3bf5-6158-26f8-ea64" id="c872-ff30-723a-9284" primary="false" name="Iron Hands"/>
         <categoryLink targetId="2e99-a0cf-9812-b860" id="16de-380c-34b5-642c" primary="false" name="Techmarine"/>
-        <categoryLink targetId="a8a7-7a4b-5f7e-2138" id="449d-cace-1293-c56f" primary="true" name="HQ"/>
+        <categoryLink targetId="0d45-9523-cfd8-4efd" id="449d-cace-1293-c56f" primary="true" name="HQ"/>
       </categoryLinks>
       <profiles>
         <profile name="Iron-Father" typeId="1e16-2bd8-7cad-379b" typeName="Unit" hidden="false" id="3843-edea-29d7-fc97">
@@ -253,7 +253,7 @@
           <selectionEntries>
             <selectionEntry type="model" import="true" name="Servitor" hidden="false" id="4c65-0069-49ea-c4f2">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <profiles>
                 <profile name="Servitor" typeId="1e16-2bd8-7cad-379b" typeName="Unit" hidden="false" id="3962-a34b-e664-4c71">
@@ -276,7 +276,7 @@
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="add8-edc0-b01a-b349"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
                   </costs>
                   <infoLinks>
                     <infoLink name="Power Weapon" id="caec-6dac-68e1-a893" hidden="false" type="profile" targetId="5774-7187-2616-dd8a"/>
@@ -291,7 +291,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="75"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="75"/>
       </costs>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Venerable Dreadnought" hidden="false" id="8aab-dac5-103b-3ade">
@@ -323,7 +323,7 @@
                 <infoLink name="Storm Bolter" id="c97f-c3eb-d1db-5e7e" hidden="false" targetId="4c6c-9de1-00a8-8016" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
               </costs>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Missile Launcher" hidden="false" id="9742-a1c2-3e2d-d52b" collective="false">
@@ -332,7 +332,7 @@
                 <infoLink name="Missile Launcher (frag)" id="10e2-fb2b-5b40-3258" hidden="false" targetId="aa04-2d5e-da7e-2d25" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Dreadnought Close Combat Weapon w/ Heavy Flamer" hidden="false" id="55f9-80da-ed46-9a89" collective="false">
@@ -341,7 +341,7 @@
                 <infoLink name="Heavy Flamer" id="0a22-c948-6421-b06f" hidden="false" targetId="6d36-2c09-dfc3-f257" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -357,7 +357,7 @@
                 <infoLink name="Assault Cannon" id="3caf-c3bb-6eab-13e8" hidden="false" targetId="3f9c-e7c1-c442-3b7c" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="30"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="30"/>
               </costs>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Twin-linked Lascannon" hidden="false" id="4292-83a0-4f2a-617d" collective="false">
@@ -370,7 +370,7 @@
                 </infoLink>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="50"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="50"/>
               </costs>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Multi-melta" hidden="false" id="76c4-6382-1b78-6932" collective="false">
@@ -378,7 +378,7 @@
                 <infoLink name="Multi-melta" id="ee1b-d7a0-710d-9d47" hidden="false" targetId="7077-4e34-5c92-5320" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="40"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="40"/>
               </costs>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Plasma Cannon" hidden="false" id="7ae2-5bea-fdac-a4ac" collective="false">
@@ -386,7 +386,7 @@
                 <infoLink name="Plasma Cannon" id="69a5-2880-c0ef-734e" hidden="false" targetId="9a19-ea1c-3d75-94aa" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="40"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="40"/>
               </costs>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Twin-linked Heavy Bolter" hidden="false" id="429c-8dec-c9bf-cffb" collective="false">
@@ -399,7 +399,7 @@
                 </infoLink>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="30"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="30"/>
               </costs>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Twin-linked Autocannon" hidden="false" id="4f56-1358-c4df-a15b" collective="false">
@@ -412,7 +412,7 @@
                 </infoLink>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -430,12 +430,12 @@
         </rule>
       </rules>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="125"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="125"/>
       </costs>
       <categoryLinks>
         <categoryLink targetId="8dd2-2313-fb9d-0368" id="c8ec-2469-15fe-13a2" primary="false" name="Dreadnought"/>
         <categoryLink targetId="3bf5-6158-26f8-ea64" id="a3d5-0e10-8403-5460" primary="false" name="Iron Hands"/>
-        <categoryLink targetId="a8a7-7a4b-5f7e-2138" id="9f7d-d825-fb97-ae64" primary="true" name="HQ"/>
+        <categoryLink targetId="0d45-9523-cfd8-4efd" id="9f7d-d825-fb97-ae64" primary="true" name="HQ"/>
       </categoryLinks>
       <selectionEntries>
         <selectionEntry type="upgrade" import="true" name="Sacred Standard" hidden="false" id="c5ce-0882-2580-7899" collective="false">
@@ -446,7 +446,7 @@
             <infoLink name="Sacred Standard" id="4000-7e6e-4c1a-a649" hidden="false" targetId="66ac-c870-a383-6b83" type="rule"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
           </costs>
         </selectionEntry>
       </selectionEntries>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Adeptus Custodes (Homebrew)" id="7d13-8c3b-e563-4a4e" battleScribeVersion="2.03" gameSystemId="96e2-b781-50d7-3d18" gameSystemRevision="16" library="false" revision="7" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Adeptus Custodes (Homebrew)" id="7d13-8c3b-e563-4a4e" battleScribeVersion="2.03" gameSystemId="sys-b41a-8226-286b-0dea" gameSystemRevision="7" library="false" revision="7" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <categoryEntries>
     <categoryEntry name="Custodian" id="33a1-ef6a-2eee-4f0d" hidden="false"/>
     <categoryEntry name="Sister of Silence" id="602e-26bc-ee3c-0200" hidden="false"/>
@@ -20,7 +20,7 @@
     <entryLink name="Shield-Captain" id="9393-8e4a-9008-a9da" collective="false" hidden="false" import="true" targetId="92c1-92d5-c2eb-bb4d" type="selectionEntry"/>
     <entryLink name="Land Raider Prometheus (IA)" id="d513-1e74-a456-79de" collective="false" hidden="false" import="true" targetId="c679-323e-c3a8-76ec" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Heavy Support" id="b64f-31aa-e065-1fe3" primary="true" targetId="aacb-8a81-62c0-3db8"/>
+        <categoryLink name="Heavy Support" id="b64f-31aa-e065-1fe3" primary="true" targetId="6a52-1951-5b0c-024e"/>
       </categoryLinks>
     </entryLink>
   </entryLinks>
@@ -283,11 +283,11 @@ However, if the model bearing the standard is slain in close combat, then the en
   <sharedSelectionEntries>
     <selectionEntry name="Custodian Wardens" id="a5cf-19cc-91df-6949" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Elites" id="ae96-a8fa-5c13-5cd0" hidden="false" primary="true" targetId="6d25-b346-c314-6911"/>
+        <categoryLink name="Elites" id="ae96-a8fa-5c13-5cd0" hidden="false" primary="true" targetId="39ab-2bcd-49d1-cfef"/>
         <categoryLink name="Custodian" id="972b-95d4-8a09-4dea" hidden="false" primary="false" targetId="33a1-ef6a-2eee-4f0d"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <infoLinks>
         <infoLink name="Fearless" id="91d3-581a-f8a5-1a38" hidden="false" targetId="b137-13a1-eb97-c5e5" type="rule"/>
@@ -304,7 +304,7 @@ However, if the model bearing the standard is slain in close combat, then the en
             <constraint id="9c90-ee3c-bead-4ed8" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="60"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="60"/>
           </costs>
           <entryLinks>
             <entryLink name="Armoury" id="4a67-53cb-3f41-6cd1" collective="false" hidden="false" import="true" targetId="b1d6-5d3a-4aaf-bde0" type="selectionEntryGroup"/>
@@ -320,7 +320,7 @@ However, if the model bearing the standard is slain in close combat, then the en
             <constraint id="89da-e92c-142e-212c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="70"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="70"/>
           </costs>
           <entryLinks>
             <entryLink name="Armoury" id="8aee-066e-777c-55cd" collective="false" hidden="false" import="true" targetId="b1d6-5d3a-4aaf-bde0" type="selectionEntryGroup"/>
@@ -362,7 +362,7 @@ However, if the model bearing the standard is slain in close combat, then the en
                 <constraint id="f4d0-2ea9-76fa-bce1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="4"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="45"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="45"/>
               </costs>
               <infoLinks>
                 <infoLink name="Custodian" id="1812-3977-e8ef-bcef" hidden="false" targetId="5e56-a7e5-96a1-6a5f" type="profile"/>
@@ -404,11 +404,11 @@ However, if the model bearing the standard is slain in close combat, then the en
     </selectionEntry>
     <selectionEntry name="Vertus Preators" id="c65c-9a29-df30-58e7" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Fast Attack" id="a8a4-3303-6a7a-799f" hidden="false" primary="true" targetId="34e2-d53c-28ab-44cf"/>
+        <categoryLink name="Fast Attack" id="a8a4-3303-6a7a-799f" hidden="false" primary="true" targetId="11cf-dc94-5c14-2c2a"/>
         <categoryLink name="Custodian" id="c6bd-d88f-a8dc-fe5a" hidden="false" primary="false" targetId="33a1-ef6a-2eee-4f0d"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <infoLinks>
         <infoLink name="Jetbikes" id="ca0f-1aee-3137-1711" hidden="false" targetId="4556-3c66-6ed4-87a0" type="rule"/>
@@ -435,7 +435,7 @@ However, if the model bearing the standard is slain in close combat, then the en
             <constraint id="088a-0422-e941-23b3" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="85"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="85"/>
           </costs>
           <entryLinks>
             <entryLink name="Armoury" id="8a90-7e48-88f4-5de1" collective="false" hidden="false" import="true" targetId="b1d6-5d3a-4aaf-bde0" type="selectionEntryGroup"/>
@@ -457,7 +457,7 @@ However, if the model bearing the standard is slain in close combat, then the en
                 <constraint id="d946-8445-7e28-ba46" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="2"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="60"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="60"/>
               </costs>
               <infoLinks>
                 <infoLink name="Vertus Preator" id="9568-ac9b-b014-ade6" hidden="false" targetId="65af-d58a-ba2c-da61" type="profile"/>
@@ -469,11 +469,11 @@ However, if the model bearing the standard is slain in close combat, then the en
     </selectionEntry>
     <selectionEntry name="Custodian Guard Squad" id="2ab1-11d2-809c-4c35" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Troops" id="7c8e-c7d1-c1ed-a6f0" hidden="false" primary="true" targetId="0ef5-5056-d52e-3cfd"/>
+        <categoryLink name="Troops" id="7c8e-c7d1-c1ed-a6f0" hidden="false" primary="true" targetId="23e2-2a28-50f4-a3c1"/>
         <categoryLink name="Custodian" id="c5db-2ad8-b140-1fc8" hidden="false" primary="false" targetId="33a1-ef6a-2eee-4f0d"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <infoLinks>
         <infoLink name="Fearless" id="7b2b-a529-05d5-0a2b" hidden="false" targetId="b137-13a1-eb97-c5e5" type="rule"/>
@@ -485,7 +485,7 @@ However, if the model bearing the standard is slain in close combat, then the en
             <constraint id="c054-ad70-8409-83f6" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="55"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="55"/>
           </costs>
           <entryLinks>
             <entryLink name="Armoury" id="ac7c-1107-ff73-151b" collective="false" hidden="false" import="true" targetId="b1d6-5d3a-4aaf-bde0" type="selectionEntryGroup"/>
@@ -501,7 +501,7 @@ However, if the model bearing the standard is slain in close combat, then the en
             <constraint id="675e-782e-e6b2-26d0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="65"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="65"/>
           </costs>
           <entryLinks>
             <entryLink name="Armoury" id="1883-d5bf-eb1f-8bb5" collective="false" hidden="false" import="true" targetId="b1d6-5d3a-4aaf-bde0" type="selectionEntryGroup"/>
@@ -545,7 +545,7 @@ However, if the model bearing the standard is slain in close combat, then the en
                 <constraint id="423e-455a-6050-e004" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="4"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="40"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="40"/>
               </costs>
               <infoLinks>
                 <infoLink name="Custodian" id="bead-ee05-93eb-5203" hidden="false" targetId="5e56-a7e5-96a1-6a5f" type="profile"/>
@@ -588,11 +588,11 @@ However, if the model bearing the standard is slain in close combat, then the en
     </selectionEntry>
     <selectionEntry name="Allarus Custodians" id="67b7-f37e-9d14-387d" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Elites" id="1841-d9c6-69ec-4e05" hidden="false" primary="true" targetId="6d25-b346-c314-6911"/>
+        <categoryLink name="Elites" id="1841-d9c6-69ec-4e05" hidden="false" primary="true" targetId="39ab-2bcd-49d1-cfef"/>
         <categoryLink name="Custodian" id="14d2-e71a-19f0-3802" hidden="false" primary="false" targetId="33a1-ef6a-2eee-4f0d"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <infoLinks>
         <infoLink name="Deep Strike" id="9914-0927-395e-a71f" hidden="false" targetId="5715-6219-5059-9bcf" type="rule"/>
@@ -604,7 +604,7 @@ However, if the model bearing the standard is slain in close combat, then the en
             <constraint id="5f78-48c8-a84a-a131" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="76"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="76"/>
           </costs>
           <entryLinks>
             <entryLink name="Armoury" id="1b33-ce8c-903b-91f5" collective="false" hidden="false" import="true" targetId="b1d6-5d3a-4aaf-bde0" type="selectionEntryGroup"/>
@@ -620,7 +620,7 @@ However, if the model bearing the standard is slain in close combat, then the en
             <constraint id="2485-13fc-62fb-d40d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="75"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="75"/>
           </costs>
           <entryLinks>
             <entryLink name="Armoury" id="fa62-541b-d3ee-a28c" collective="false" hidden="false" import="true" targetId="b1d6-5d3a-4aaf-bde0" type="selectionEntryGroup"/>
@@ -665,7 +665,7 @@ However, if the model bearing the standard is slain in close combat, then the en
                 <constraint id="2e60-e70f-e4ca-28cd" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="2"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="60"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="60"/>
               </costs>
               <infoLinks>
                 <infoLink name="Allarus Armour" id="b47e-7ec2-eddf-af26" hidden="false" targetId="c548-3d87-9ad0-5ab2" type="rule"/>
@@ -710,10 +710,10 @@ However, if the model bearing the standard is slain in close combat, then the en
     </selectionEntry>
     <selectionEntry name="Land Raider" id="e029-5e3a-a561-9179" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Heavy Support" id="d9fd-b209-9579-7db2" hidden="false" primary="true" targetId="aacb-8a81-62c0-3db8"/>
+        <categoryLink name="Heavy Support" id="d9fd-b209-9579-7db2" hidden="false" primary="true" targetId="6a52-1951-5b0c-024e"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="250"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="250"/>
       </costs>
       <entryLinks>
         <entryLink name="Custodes Vehicle Upgrades" id="8500-93ff-0b18-6c5a" collective="false" hidden="false" import="true" targetId="6352-fc40-8bcb-f63e" type="selectionEntryGroup"/>
@@ -746,7 +746,7 @@ However, if the model bearing the standard is slain in close combat, then the en
             <constraint id="6cf9-5f57-4750-1cab" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
           </costs>
           <rules>
             <rule name="AA" id="0191-96dc-901d-cf11" hidden="false">
@@ -758,7 +758,7 @@ However, if the model bearing the standard is slain in close combat, then the en
     </selectionEntry>
     <selectionEntry name="Captain-General" id="a34c-1965-dd0d-3106" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="HQ" id="e88f-92a3-bd94-5077" hidden="false" primary="true" targetId="a8a7-7a4b-5f7e-2138"/>
+        <categoryLink name="HQ" id="e88f-92a3-bd94-5077" hidden="false" primary="true" targetId="0d45-9523-cfd8-4efd"/>
         <categoryLink name="Custodian" id="3aad-ee4c-d421-7b99" hidden="false" primary="false" targetId="33a1-ef6a-2eee-4f0d"/>
         <categoryLink name="Independent Character" id="2834-c71f-1dca-4610" hidden="false" primary="false" targetId="3c96-248b-affd-e504"/>
       </categoryLinks>
@@ -766,7 +766,7 @@ However, if the model bearing the standard is slain in close combat, then the en
         <constraint id="719f-c3a6-9b7f-80b0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="150"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="150"/>
       </costs>
       <entryLinks>
         <entryLink name="Armoury" id="6cb3-0e02-08e9-2900" collective="false" hidden="false" import="true" targetId="b1d6-5d3a-4aaf-bde0" type="selectionEntryGroup"/>
@@ -784,11 +784,11 @@ However, if the model bearing the standard is slain in close combat, then the en
     </selectionEntry>
     <selectionEntry name="Witchseeker Squad" id="66d7-13f3-4f88-8723" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Fast Attack" id="a002-0242-2b3d-8441" hidden="false" primary="true" targetId="34e2-d53c-28ab-44cf"/>
+        <categoryLink name="Fast Attack" id="a002-0242-2b3d-8441" hidden="false" primary="true" targetId="11cf-dc94-5c14-2c2a"/>
         <categoryLink name="Sister of Silence" id="e149-397b-76bb-a5ef" hidden="false" primary="false" targetId="602e-26bc-ee3c-0200"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <entryLinks>
         <entryLink name="Rhino" id="11a0-8300-4d64-f69e" collective="false" hidden="false" import="true" targetId="4e03-deab-69db-a8c0" type="selectionEntry">
@@ -808,7 +808,7 @@ However, if the model bearing the standard is slain in close combat, then the en
             <constraint id="432f-aadf-68bc-2015" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="36"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="36"/>
           </costs>
           <entryLinks>
             <entryLink name="Armoury" id="7fbd-b8ae-d540-3cd9" collective="false" hidden="false" import="true" targetId="b1d6-5d3a-4aaf-bde0" type="selectionEntryGroup"/>
@@ -830,7 +830,7 @@ However, if the model bearing the standard is slain in close combat, then the en
                 <constraint id="9e29-9e45-0c4d-fd1f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="9"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="22"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="22"/>
               </costs>
               <infoLinks>
                 <infoLink name="Sister of Silence" id="f8e1-895a-954b-76c5" hidden="false" targetId="c44c-7382-6a9e-443b" type="profile"/>
@@ -843,11 +843,11 @@ However, if the model bearing the standard is slain in close combat, then the en
     </selectionEntry>
     <selectionEntry name="Prosecutor Squad" id="ce2d-755a-7298-5f72" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Troops" id="cc60-4930-c8d3-9898" hidden="false" primary="true" targetId="0ef5-5056-d52e-3cfd"/>
+        <categoryLink name="Troops" id="cc60-4930-c8d3-9898" hidden="false" primary="true" targetId="23e2-2a28-50f4-a3c1"/>
         <categoryLink name="Sister of Silence" id="dbdd-b5bd-b7ae-a92e" hidden="false" primary="false" targetId="602e-26bc-ee3c-0200"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <infoLinks>
         <infoLink name="Null Maidens" id="7a1d-92cc-b41d-564b" hidden="false" targetId="f71f-3c39-37de-231b" type="rule"/>
@@ -859,7 +859,7 @@ However, if the model bearing the standard is slain in close combat, then the en
             <constraint id="b6d5-1634-9d62-0e7d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="30"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="30"/>
           </costs>
           <entryLinks>
             <entryLink name="Armoury" id="6fc9-8c94-4e41-bf04" collective="false" hidden="false" import="true" targetId="b1d6-5d3a-4aaf-bde0" type="selectionEntryGroup"/>
@@ -881,7 +881,7 @@ However, if the model bearing the standard is slain in close combat, then the en
                 <constraint id="7d63-3fe2-0f0f-b23b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="9"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="16"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="16"/>
               </costs>
               <infoLinks>
                 <infoLink name="Sister of Silence" id="1e91-236e-5514-46b4" hidden="false" targetId="c44c-7382-6a9e-443b" type="profile"/>
@@ -894,11 +894,11 @@ However, if the model bearing the standard is slain in close combat, then the en
     </selectionEntry>
     <selectionEntry name="Vigilator Squad" id="e1cc-b084-f6ca-ce94" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Elites" id="52a8-fb0e-257c-4d28" hidden="false" primary="true" targetId="6d25-b346-c314-6911"/>
+        <categoryLink name="Elites" id="52a8-fb0e-257c-4d28" hidden="false" primary="true" targetId="39ab-2bcd-49d1-cfef"/>
         <categoryLink name="Sister of Silence" id="943e-add1-8574-adcd" hidden="false" primary="false" targetId="602e-26bc-ee3c-0200"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <infoLinks>
         <infoLink name="Null Maidens" id="c5e1-f79d-17df-d4be" hidden="false" targetId="f71f-3c39-37de-231b" type="rule"/>
@@ -910,7 +910,7 @@ However, if the model bearing the standard is slain in close combat, then the en
             <constraint id="7da7-8953-7f92-37ff" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="40"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="40"/>
           </costs>
           <entryLinks>
             <entryLink name="Armoury" id="7a06-9f41-0306-3f08" collective="false" hidden="false" import="true" targetId="b1d6-5d3a-4aaf-bde0" type="selectionEntryGroup"/>
@@ -932,7 +932,7 @@ However, if the model bearing the standard is slain in close combat, then the en
                 <constraint id="c9af-4f7c-241e-4161" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="9"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="26"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="26"/>
               </costs>
               <infoLinks>
                 <infoLink name="Sister of Silence" id="a406-ea27-2e07-7363" hidden="false" targetId="c44c-7382-6a9e-443b" type="profile"/>
@@ -959,10 +959,10 @@ Combi-bolter = 6
 
 Special Force Field = 35</comment>
       <categoryLinks>
-        <categoryLink name="Heavy Support" id="9740-2a88-33c4-9976" hidden="false" primary="true" targetId="aacb-8a81-62c0-3db8"/>
+        <categoryLink name="Heavy Support" id="9740-2a88-33c4-9976" hidden="false" primary="true" targetId="6a52-1951-5b0c-024e"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="221"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="221"/>
       </costs>
       <entryLinks>
         <entryLink name="Custodes Vehicle Upgrades" id="8a73-4522-0e0d-b48d" collective="false" hidden="false" import="true" targetId="6352-fc40-8bcb-f63e" type="selectionEntryGroup"/>
@@ -985,7 +985,7 @@ Special Force Field = 35</comment>
           <selectionEntries>
             <selectionEntry name="Dreadnought Close Combat Weapon w/ Combi-bolter" id="cf58-7590-bf64-a784" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
               </costs>
               <infoLinks>
                 <infoLink name="Dreadnought Close Combat Weapons" id="64e6-a3e0-d88e-0d3a" hidden="false" targetId="c7f7-e5ab-17a7-1cf9" type="profile"/>
@@ -1006,7 +1006,7 @@ Special Force Field = 35</comment>
           <selectionEntries>
             <selectionEntry name="Assault Cannon" id="7eec-21fe-1917-3b2a" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
               </costs>
               <infoLinks>
                 <infoLink name="Assault Cannon" id="5973-b41e-3123-d64a" hidden="false" targetId="3f9c-e7c1-c442-3b7c" type="profile"/>
@@ -1014,7 +1014,7 @@ Special Force Field = 35</comment>
             </selectionEntry>
             <selectionEntry name="Multi-melta" id="d2b8-073c-4c03-91a1" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="40"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="40"/>
               </costs>
               <infoLinks>
                 <infoLink name="Multi-melta" id="57db-e144-b8c7-9c3d" hidden="false" targetId="7077-4e34-5c92-5320" type="profile"/>
@@ -1026,7 +1026,7 @@ Special Force Field = 35</comment>
     </selectionEntry>
     <selectionEntry name="Rhino" id="4e03-deab-69db-a8c0" collective="false" hidden="false" import="true" type="upgrade">
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="50"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="50"/>
       </costs>
       <entryLinks>
         <entryLink name="Custodes Vehicle Upgrades" id="1ef2-d04a-dc94-8b9c" collective="false" hidden="false" import="true" targetId="6352-fc40-8bcb-f63e" type="selectionEntryGroup"/>
@@ -1043,12 +1043,12 @@ Special Force Field = 35</comment>
     </selectionEntry>
     <selectionEntry name="Knight-Centura" id="bba1-77ef-f423-1703" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="HQ" id="6c6f-d119-8092-f506" hidden="false" primary="true" targetId="a8a7-7a4b-5f7e-2138"/>
+        <categoryLink name="HQ" id="6c6f-d119-8092-f506" hidden="false" primary="true" targetId="0d45-9523-cfd8-4efd"/>
         <categoryLink name="Sister of Silence" id="bee9-bc44-923e-a94f" hidden="false" primary="false" targetId="602e-26bc-ee3c-0200"/>
         <categoryLink name="Independent Character" id="6691-5e9a-1b19-6c7f" hidden="false" primary="false" targetId="3c96-248b-affd-e504"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="45"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="45"/>
       </costs>
       <entryLinks>
         <entryLink name="Armoury" id="5179-ea01-3683-1e42" collective="false" hidden="false" import="true" targetId="b1d6-5d3a-4aaf-bde0" type="selectionEntryGroup"/>
@@ -1065,7 +1065,7 @@ Special Force Field = 35</comment>
     </selectionEntry>
     <selectionEntry name="Blade Champion" id="f0b6-6fc0-19d4-a424" collective="false" hidden="false" import="true" type="upgrade">
       <categoryLinks>
-        <categoryLink name="HQ" id="5bdb-909a-bf29-ffa7" hidden="false" primary="true" targetId="a8a7-7a4b-5f7e-2138"/>
+        <categoryLink name="HQ" id="5bdb-909a-bf29-ffa7" hidden="false" primary="true" targetId="0d45-9523-cfd8-4efd"/>
         <categoryLink name="Custodian" id="c3e3-efe0-0e29-9dc5" hidden="false" primary="false" targetId="33a1-ef6a-2eee-4f0d"/>
         <categoryLink name="Independent Character" id="63b3-3a07-aed8-9203" hidden="false" primary="false" targetId="3c96-248b-affd-e504"/>
       </categoryLinks>
@@ -1073,7 +1073,7 @@ Special Force Field = 35</comment>
         <constraint id="9911-b22d-5803-34e0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="59"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="59"/>
       </costs>
       <entryLinks>
         <entryLink name="Armoury" id="857d-955b-644f-4d0d" collective="false" hidden="false" import="true" targetId="b1d6-5d3a-4aaf-bde0" type="selectionEntryGroup"/>
@@ -1101,7 +1101,7 @@ Special Force Field = 35</comment>
     </selectionEntry>
     <selectionEntry name="Shield-Captain" id="92c1-92d5-c2eb-bb4d" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
-        <categoryLink name="HQ" id="9da7-64f9-3b6a-b5af" hidden="false" primary="true" targetId="a8a7-7a4b-5f7e-2138"/>
+        <categoryLink name="HQ" id="9da7-64f9-3b6a-b5af" hidden="false" primary="true" targetId="0d45-9523-cfd8-4efd"/>
         <categoryLink name="Custodian" id="bbbb-fdbd-cff2-e92b" hidden="false" primary="false" targetId="33a1-ef6a-2eee-4f0d"/>
         <categoryLink name="Independent Character" id="2de5-f5c4-25bb-7b3e" hidden="false" primary="false" targetId="3c96-248b-affd-e504"/>
       </categoryLinks>
@@ -1109,7 +1109,7 @@ Special Force Field = 35</comment>
         <constraint id="dbb7-43e7-4aab-0db7" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
       </costs>
       <entryLinks>
         <entryLink name="Armoury" id="8ebb-c515-066d-87c3" collective="false" hidden="false" import="true" targetId="b1d6-5d3a-4aaf-bde0" type="selectionEntryGroup"/>
@@ -1122,10 +1122,10 @@ Special Force Field = 35</comment>
     </selectionEntry>
     <selectionEntry name="Land Raider Prometheus (IA)" id="c679-323e-c3a8-76ec" collective="false" hidden="false" import="true" type="upgrade">
       <categoryLinks>
-        <categoryLink name="Heavy Support" id="cb22-2d35-e36d-f217" primary="true" targetId="aacb-8a81-62c0-3db8"/>
+        <categoryLink name="Heavy Support" id="cb22-2d35-e36d-f217" primary="true" targetId="6a52-1951-5b0c-024e"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="270"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="270"/>
       </costs>
       <entryLinks>
         <entryLink name="Custodes Vehicle Upgrades" id="ebf1-110f-e3be-531e" collective="false" hidden="false" import="true" targetId="6352-fc40-8bcb-f63e" type="selectionEntryGroup"/>
@@ -1165,7 +1165,7 @@ Special Force Field = 35</comment>
             <constraint id="b474-bc18-f2b2-2f14" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
           </costs>
           <modifiers>
             <modifier field="hidden" type="set" value="true">
@@ -1191,7 +1191,7 @@ Special Force Field = 35</comment>
             <constraint id="ec86-1883-d19b-f08c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
           </costs>
           <rules>
             <rule name="Extra Armour" id="6d8b-4332-d7c3-84b6" hidden="false">
@@ -1204,7 +1204,7 @@ Special Force Field = 35</comment>
             <constraint id="3006-8feb-f172-3bdb" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
           </costs>
           <infoLinks>
             <infoLink name="Hunter-killer Missile" id="3696-9e35-0c36-957b" hidden="false" targetId="86d5-c5a0-fc04-7f5a" type="profile"/>
@@ -1215,7 +1215,7 @@ Special Force Field = 35</comment>
             <constraint id="2fc1-bea0-83fd-8387" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
           </costs>
           <infoLinks>
             <infoLink name="Storm Bolter" id="813a-0cf4-0031-5f96" hidden="false" targetId="4c6c-9de1-00a8-8016" type="profile"/>
@@ -1239,7 +1239,7 @@ Special Force Field = 35</comment>
             <constraint id="5e6f-fcf2-bab6-cb8e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="1"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="1"/>
           </costs>
           <rules>
             <rule name="Searchlight" id="4c49-776d-f3e8-a13c" hidden="false">
@@ -1252,7 +1252,7 @@ Special Force Field = 35</comment>
             <constraint id="d216-c25b-2e7f-7e71" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="3"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="3"/>
           </costs>
           <rules>
             <rule name="Smoke Launchers" id="5d15-8dfe-bbb7-db03" hidden="false">
@@ -1279,7 +1279,7 @@ Special Force Field = 35</comment>
                     <constraint id="eb2f-031d-df34-b409" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="30"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="30"/>
                   </costs>
                   <infoLinks>
                     <infoLink name="Guardian Spear" id="be3a-780b-c924-4453" hidden="false" targetId="6928-f689-4837-229e" type="infoGroup"/>
@@ -1301,7 +1301,7 @@ Special Force Field = 35</comment>
                     <constraint id="ca94-9c01-ad53-806a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="30"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="30"/>
                   </costs>
                   <infoLinks>
                     <infoLink name="Castellan Axe" id="ba2b-3a87-66fa-dafd" hidden="false" targetId="b3b8-fa60-680c-71e4" type="infoGroup"/>
@@ -1323,7 +1323,7 @@ Special Force Field = 35</comment>
                     <constraint id="7737-cbed-550f-2e6c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
                   </costs>
                   <modifiers>
                     <modifier field="hidden" type="set" value="true">
@@ -1342,7 +1342,7 @@ Special Force Field = 35</comment>
                     <constraint id="49db-bb89-ae44-5a8b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="2"/>
                   </costs>
                   <infoLinks>
                     <infoLink name="Boltgun" id="73fb-df08-6a92-4f14" hidden="false" targetId="60bf-18fd-f6e6-6eb4" type="profile"/>
@@ -1364,7 +1364,7 @@ Special Force Field = 35</comment>
                     <constraint id="e46d-a22b-0eb4-f545" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
                   </costs>
                   <infoLinks>
                     <infoLink name="Boltgun" id="2fee-c5f2-e251-307d" hidden="false" targetId="60bf-18fd-f6e6-6eb4" type="profile"/>
@@ -1387,7 +1387,7 @@ Special Force Field = 35</comment>
                     <constraint id="4f69-60e4-64fa-862a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
                   </costs>
                   <infoLinks>
                     <infoLink name="Boltgun" id="6c49-0193-7cdb-0542" hidden="false" targetId="60bf-18fd-f6e6-6eb4" type="profile"/>
@@ -1410,7 +1410,7 @@ Special Force Field = 35</comment>
                     <constraint id="adcd-2593-8d9e-d8ad" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
                   </costs>
                   <infoLinks>
                     <infoLink name="Plasma Gun" id="b98d-3af6-92a5-3447" hidden="false" targetId="112a-baea-9eeb-b1b5" type="profile"/>
@@ -1433,7 +1433,7 @@ Special Force Field = 35</comment>
                     <constraint id="20cb-aa59-f8f1-d09f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
                   </costs>
                   <infoLinks>
                     <infoLink name="Storm Bolter" id="a877-fe75-13bc-d89b" hidden="false" targetId="4c6c-9de1-00a8-8016" type="profile"/>
@@ -1455,7 +1455,7 @@ Special Force Field = 35</comment>
                     <constraint id="9377-e4cd-e172-b8fe" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="30"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="30"/>
                   </costs>
                   <infoLinks>
                     <infoLink name="Lightning Claw" id="02d9-716f-cb56-9466" hidden="false" targetId="c7a3-7006-5226-8181" type="profile"/>
@@ -1481,7 +1481,7 @@ Special Force Field = 35</comment>
                     <constraint id="b641-81e6-77ac-384e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
                   </costs>
                   <infoLinks>
                     <infoLink name="Storm Shield" id="12ee-881e-3e89-412a" hidden="false" targetId="d2c6-0bb0-d830-4c62" type="rule"/>
@@ -1503,7 +1503,7 @@ Special Force Field = 35</comment>
                     <constraint id="500d-f39f-7f98-f497" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="1"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="1"/>
                   </costs>
                   <infoLinks>
                     <infoLink name="Close Combat Weapon" id="9d8f-38d5-7425-0967" hidden="false" targetId="46d5-85f2-d932-f0a2" type="profile"/>
@@ -1514,7 +1514,7 @@ Special Force Field = 35</comment>
                     <constraint id="5e56-62d3-dfef-73af" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
                   </costs>
                   <infoLinks>
                     <infoLink name="Power Weapon" id="46d1-69b4-e19b-a2e2" hidden="false" targetId="5774-7187-2616-dd8a" type="profile"/>
@@ -1525,7 +1525,7 @@ Special Force Field = 35</comment>
                     <constraint id="ac09-e9d2-f7a5-b3c2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="30"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="30"/>
                   </costs>
                   <infoLinks>
                     <infoLink name="Thunder Hammer" id="24d6-56c3-5d00-7c34" hidden="false" targetId="9edb-0754-ffa8-9dd3" type="profile"/>
@@ -1548,7 +1548,7 @@ Special Force Field = 35</comment>
                     <constraint id="7d00-55b5-c9c2-f5a9" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
                   </costs>
                   <infoLinks>
                     <infoLink name="Lightning Claw" id="180b-3aa1-92d4-d626" hidden="false" targetId="c7a3-7006-5226-8181" type="profile"/>
@@ -1570,7 +1570,7 @@ Special Force Field = 35</comment>
                     <constraint id="7e71-620f-e49d-1032" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
                   </costs>
                   <infoLinks>
                     <infoLink name="Inferno Pistol" id="3d6c-85c3-3dc3-b26f" hidden="false" targetId="170e-d17e-c9bc-0e38" type="profile"/>
@@ -1592,7 +1592,7 @@ Special Force Field = 35</comment>
                     <constraint id="dacc-1fa0-9be0-f672" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
                   </costs>
                   <infoLinks>
                     <infoLink name="Plasma Pistol" id="4f59-5f02-8231-9a70" hidden="false" targetId="7b91-b670-d042-7c88" type="profile"/>
@@ -1614,7 +1614,7 @@ Special Force Field = 35</comment>
                     <constraint id="7c89-ccc4-46d1-76dd" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
                   </costs>
                   <infoLinks>
                     <infoLink name="Power Weapon" id="00e2-24f9-4c8b-60ad" hidden="false" targetId="5774-7187-2616-dd8a" type="profile"/>
@@ -1638,7 +1638,7 @@ Special Force Field = 35</comment>
         </selectionEntryGroup>
         <selectionEntryGroup name="Wargear" id="0baf-4bb0-73b9-0b0a" collapsible="true" collective="false" hidden="false" import="true">
           <constraints>
-            <constraint id="b871-06e3-3b8e-807c" field="4ed5-2f92-9abc-2870" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="50"/>
+            <constraint id="b871-06e3-3b8e-807c" field="4deb-313d-6685-f48b" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="50"/>
           </constraints>
           <modifiers>
             <modifier field="b871-06e3-3b8e-807c" type="set" value="100">
@@ -1653,7 +1653,7 @@ Special Force Field = 35</comment>
                 <constraint id="506a-8c3a-2f7d-f9fc" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="2"/>
               </costs>
               <rules>
                 <rule name="Auspex" id="2b3e-53d2-2576-e2e2" hidden="false">
@@ -1666,7 +1666,7 @@ Special Force Field = 35</comment>
                 <constraint id="50d0-c319-a920-aeac" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <rules>
                 <rule name="Bionics" id="b5a7-4bcf-6e0f-d14f" hidden="false">
@@ -1679,7 +1679,7 @@ Special Force Field = 35</comment>
                 <constraint id="e7cd-0271-69dc-5d0b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="1"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="1"/>
               </costs>
               <infoLinks>
                 <infoLink name="Frag Grenades" id="04af-e7b2-fcb1-1688" hidden="false" targetId="9dd4-e950-2419-5934" type="profile"/>
@@ -1690,7 +1690,7 @@ Special Force Field = 35</comment>
                 <constraint id="0398-73dd-53ce-3dd9" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="1"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="1"/>
               </costs>
               <infoLinks>
                 <infoLink name="Psyk-Out Grenades" id="a8be-cb77-ab11-8b6b" hidden="false" targetId="1f75-220b-c495-1eeb" type="rule"/>
@@ -1701,7 +1701,7 @@ Special Force Field = 35</comment>
                 <constraint id="3a2b-90e4-1674-3ebb" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="2"/>
               </costs>
               <infoLinks>
                 <infoLink name="Krak Grenades" id="9504-5644-2fca-b002" hidden="false" targetId="9c1b-bf93-059b-27f5" type="profile"/>
@@ -1712,7 +1712,7 @@ Special Force Field = 35</comment>
                 <constraint id="8f70-c4dc-7be0-fabb" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
             </selectionEntry>
             <selectionEntry name="Purity Seals" id="4943-05b8-3fd7-e6fe" collective="false" hidden="false" import="true" type="upgrade">
@@ -1720,7 +1720,7 @@ Special Force Field = 35</comment>
                 <constraint id="effd-51fc-af68-ef33" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
               <rules>
                 <rule name="Purity Seals" id="7848-7fd7-304a-0007" hidden="false">
@@ -1733,7 +1733,7 @@ Special Force Field = 35</comment>
                 <constraint id="7645-da63-27d3-f14a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
               <modifiers>
                 <modifier field="hidden" type="set" value="true">
@@ -1753,7 +1753,7 @@ Special Force Field = 35</comment>
                 <constraint id="cd5a-e31b-e7ed-47e5" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
               <rules>
                 <rule name="Refractor Field" id="a51c-7fc1-6acc-0f5d" hidden="false">
@@ -1766,7 +1766,7 @@ Special Force Field = 35</comment>
                 <constraint id="6d1c-db24-a40e-a802" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
               <infoLinks>
                 <infoLink name="Melta Bombs" id="bb80-4bd2-8377-5c0d" hidden="false" targetId="87d0-8c40-7bcb-8cbb" type="profile"/>
@@ -1777,7 +1777,7 @@ Special Force Field = 35</comment>
                 <constraint id="8102-1928-c458-05c9" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="1"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="1"/>
               </costs>
               <rules>
                 <rule name="Targeter" id="fe14-8538-5fd6-21c8" hidden="false">
@@ -1790,7 +1790,7 @@ Special Force Field = 35</comment>
                 <constraint id="cbd7-4d8c-3593-6da7" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <rules>
                 <rule name="Teleport Homer" id="0a75-ee72-7877-79f9" hidden="false">
@@ -1804,7 +1804,7 @@ Special Force Field = 35</comment>
                 <constraint id="6491-f836-6c65-3652" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="30"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="30"/>
               </costs>
               <modifiers>
                 <modifier field="hidden" type="set" value="true">
@@ -1828,7 +1828,7 @@ Special Force Field = 35</comment>
                 <constraint id="1f31-a52f-bc64-a89f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="40"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="40"/>
               </costs>
               <infoLinks>
                 <infoLink name="Allarus Armour" id="5754-62e7-2c59-7818" hidden="false" targetId="c548-3d87-9ad0-5ab2" type="rule"/>
@@ -1854,7 +1854,7 @@ Special Force Field = 35</comment>
                 <constraint id="bb89-731c-36fd-88d0" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="30"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="30"/>
               </costs>
               <modifiers>
                 <modifier field="hidden" type="set" value="true">

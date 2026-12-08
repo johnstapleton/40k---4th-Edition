@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="f575-0ba9-2154-a1a5" name="Armoured Battle Group (IA 2003)" revision="4" battleScribeVersion="2.03" library="false" gameSystemId="96e2-b781-50d7-3d18" gameSystemRevision="16" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="f575-0ba9-2154-a1a5" name="Armoured Battle Group (IA 2003)" revision="4" battleScribeVersion="2.03" library="false" gameSystemId="sys-b41a-8226-286b-0dea" gameSystemRevision="7" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <entryLinks>
     <entryLink id="f77d-bdad-03ab-8fb8" name="Armoured Fist Company HQ" hidden="false" collective="false" import="true" targetId="f5b1-1f08-e131-4a9c" type="selectionEntry"/>
     <entryLink id="60a5-6176-89f6-40e3" name="Artillery Company Forward Observer" hidden="false" collective="false" import="true" targetId="1da0-fc2e-aa0b-c0b6" type="selectionEntry"/>
     <entryLink id="25e1-28c0-0c66-2a14" name="Company Command Tank" hidden="false" collective="false" import="true" targetId="f298-79ae-84f3-7cf5" type="selectionEntry"/>
     <entryLink id="9a5a-79b3-d808-61c3" name="Atlas Recovery Vehicle (IA)" hidden="false" collective="false" import="true" targetId="a368-8d72-199b-23aa" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="31ce-ba68-e412-4cff" name="HQ" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="31ce-ba68-e412-4cff" name="HQ" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
       </categoryLinks>
       <entryLinks>
         <entryLink id="a167-2037-2395-4b0a" name="Tank Ace Skills" hidden="false" collective="false" import="true" targetId="c09c-e9ae-1fbb-10f5" type="selectionEntryGroup"/>
@@ -15,7 +15,7 @@
     <entryLink id="8efe-c402-59d8-8aac" name="Armoured Fist Platoon Command Section" hidden="false" collective="false" import="true" targetId="e5c9-40f3-f32d-ccfa" type="selectionEntry"/>
     <entryLink id="540a-ed7d-bdbc-b7ee" name="Squadron Command Tank" hidden="false" collective="false" import="true" targetId="7a35-4674-95d8-118c" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="7fff-ecdc-ddf4-41a6" name="Elites" hidden="false" targetId="6d25-b346-c314-6911" primary="true"/>
+        <categoryLink id="7fff-ecdc-ddf4-41a6" name="Elites" hidden="false" targetId="39ab-2bcd-49d1-cfef" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="8c4d-a9c7-2795-568f" name="Armoured Fist Squad" hidden="false" collective="false" import="true" targetId="ec9a-e3d2-21e5-b14d" type="selectionEntry">
@@ -30,7 +30,7 @@
         <constraint field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3904-9ff4-afee-0d34" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="8eda-241e-03ea-db78" name="Troops" hidden="false" targetId="0ef5-5056-d52e-3cfd" primary="true"/>
+        <categoryLink id="8eda-241e-03ea-db78" name="Troops" hidden="false" targetId="23e2-2a28-50f4-a3c1" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="a5dd-324d-87b5-b685" name="Squadron Tank" hidden="false" collective="false" import="true" targetId="915f-2799-0fdf-4cad" type="selectionEntry">
@@ -45,24 +45,24 @@
         <constraint field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="75e0-3128-6b1d-cb26" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="ec3b-c685-dd07-aead" name="Troops" hidden="false" targetId="0ef5-5056-d52e-3cfd" primary="true"/>
+        <categoryLink id="ec3b-c685-dd07-aead" name="Troops" hidden="false" targetId="23e2-2a28-50f4-a3c1" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="c44b-2db6-10ef-1cdf" name="Sentinel Squadron" hidden="false" collective="false" import="true" targetId="9cf6-483f-4c58-b590" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="0146-96ac-c59f-617d" name="Fast Attack" hidden="false" targetId="34e2-d53c-28ab-44cf" primary="true"/>
+        <categoryLink id="0146-96ac-c59f-617d" name="Fast Attack" hidden="false" targetId="11cf-dc94-5c14-2c2a" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="0eea-c341-6181-1034" name="Salamander Reconnaissance Squadron" hidden="false" collective="false" import="true" targetId="e567-a835-e649-6325" type="selectionEntry"/>
     <entryLink id="3313-ff87-26e8-a63b" name="Storm Troopers" hidden="false" collective="false" import="true" targetId="7892-68b5-3847-91fd" type="selectionEntry"/>
     <entryLink id="98c9-e3bd-ccc4-31cf" name="Cyclops" hidden="false" collective="false" import="true" targetId="c296-a03a-693a-5578" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="6a2f-5a2e-a6bc-c7fd" name="Fast Attack" hidden="false" targetId="34e2-d53c-28ab-44cf" primary="true"/>
+        <categoryLink id="6a2f-5a2e-a6bc-c7fd" name="Fast Attack" hidden="false" targetId="11cf-dc94-5c14-2c2a" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="63d4-4d4c-2e36-9bab" name="Destroyer Tank Hunter (IA)" hidden="false" collective="false" import="true" targetId="9861-283f-0380-3030" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3878-628b-ee9d-3bb6" name="Heavy Support" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="3878-628b-ee9d-3bb6" name="Heavy Support" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
       </categoryLinks>
       <entryLinks>
         <entryLink id="51d1-a97b-ae6c-d922" name="Tank Ace Skills" hidden="false" collective="false" import="true" targetId="c09c-e9ae-1fbb-10f5" type="selectionEntryGroup"/>
@@ -85,7 +85,7 @@
         <constraint field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7c71-7adc-8cdf-406a" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="b88f-501f-946d-6cce" name="Heavy Support" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="b88f-501f-946d-6cce" name="Heavy Support" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="358a-645b-ce16-afdb" name="Armoured Fist Heavy Weapons Squad" hidden="false" collective="false" import="true" targetId="f579-7dc4-b90c-94e8" type="selectionEntry">
@@ -102,7 +102,7 @@
     </entryLink>
     <entryLink id="87dc-aac3-6ed1-5568" name="Hydra (IA)" hidden="false" collective="false" import="true" targetId="580e-5f01-017e-c7fa" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="81db-4e1e-d84b-5307" name="Heavy Support" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="81db-4e1e-d84b-5307" name="Heavy Support" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="0ea0-d81b-b1d3-e208" name="Close Support Artillery" hidden="false" collective="false" import="true" targetId="4a82-92c8-767d-87cd" type="selectionEntry">
@@ -146,12 +146,12 @@
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4a5a-fe2d-5c8c-b09e" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="e5e5-c030-e648-3e1c" name="Heavy Support" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="e5e5-c030-e648-3e1c" name="Heavy Support" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="f3b3-088c-6a62-c81c" name="Commissar Tank" hidden="false" collective="false" import="true" targetId="63a1-ac1b-6851-5899" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="82e8-acbb-fcc5-9709" name="Elites" hidden="false" targetId="6d25-b346-c314-6911" primary="true"/>
+        <categoryLink id="82e8-acbb-fcc5-9709" name="Elites" hidden="false" targetId="39ab-2bcd-49d1-cfef" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="fa54-4580-69a8-5029" name="Siege Tank" hidden="false" collective="false" import="true" targetId="ffb1-a9f6-a221-678d" type="selectionEntry">
@@ -171,7 +171,7 @@
         <constraint field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="28a7-b863-cd4b-ae9e" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="60c6-9852-1250-c3fe" name="Heavy Support" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="60c6-9852-1250-c3fe" name="Heavy Support" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="6ea5-a7e1-2466-ef74" name="Deathwatch Kill Team (Chapter Approved)" hidden="false" collective="false" import="true" targetId="1004-74e9-5ee6-c51f" type="selectionEntry">
@@ -179,7 +179,7 @@
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c068-f702-5b60-1d40" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="1bb2-3326-7fb2-b7a8" name="HQ" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="1bb2-3326-7fb2-b7a8" name="HQ" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Cypher (White Dwarf 281)" hidden="false" id="a85c-5668-555d-bb64" type="selectionEntry" targetId="8fef-9ae0-66c3-1628"/>
@@ -192,7 +192,7 @@
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="26cc-2252-918d-5d4f" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="1323-bfcc-e159-4483" name="HQ" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="1323-bfcc-e159-4483" name="HQ" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup id="a888-f85f-7504-a57d" name="Tank" hidden="false" collective="false" import="true">
@@ -238,7 +238,7 @@
         <entryLink id="33f5-5ac1-0770-3940" name="Tank Ace Skills" hidden="false" collective="false" import="true" targetId="c09c-e9ae-1fbb-10f5" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="45"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="45"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="f5b1-1f08-e131-4a9c" name="Armoured Fist Company HQ" hidden="false" collective="false" import="true" type="unit">
@@ -258,14 +258,14 @@
         <infoLink id="8fdf-9255-34fd-d6a7" name="Open-Topped" hidden="false" targetId="4795-fd7c-2846-78ba" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="2569-46b0-b89d-ddda" name="HQ" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="2569-46b0-b89d-ddda" name="HQ" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
       </categoryLinks>
       <entryLinks>
         <entryLink id="4b17-15b0-260a-76f0" name="Vehicle Upgrades" hidden="false" collective="false" import="true" targetId="0ad0-e8db-2347-229f" type="selectionEntryGroup"/>
         <entryLink id="bf3b-f530-f29a-6f92" name="Tank Ace Skills" hidden="false" collective="false" import="true" targetId="c09c-e9ae-1fbb-10f5" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="100"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="100"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="1da0-fc2e-aa0b-c0b6" name="Artillery Company Forward Observer" hidden="false" collective="false" import="true" type="unit">
@@ -285,14 +285,14 @@
         <infoLink id="5779-2217-4559-9b06" name="Open-Topped" hidden="false" targetId="4795-fd7c-2846-78ba" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="e33b-bbac-4a2a-2467" name="HQ" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="e33b-bbac-4a2a-2467" name="HQ" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
       </categoryLinks>
       <entryLinks>
         <entryLink id="5c6a-6f36-507b-1ecd" name="Vehicle Upgrades" hidden="false" collective="false" import="true" targetId="0ad0-e8db-2347-229f" type="selectionEntryGroup"/>
         <entryLink id="c772-15e3-3cd9-3127" name="Tank Ace Skills" hidden="false" collective="false" import="true" targetId="c09c-e9ae-1fbb-10f5" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="100"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="100"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="7a35-4674-95d8-118c" name="Squadron Command Tank" hidden="false" collective="false" import="true" type="unit">
@@ -316,12 +316,12 @@
         <entryLink id="e126-d6d3-3d6d-dfb7" name="Tank Ace Skills" hidden="false" collective="false" import="true" targetId="c09c-e9ae-1fbb-10f5" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="e5c9-40f3-f32d-ccfa" name="Armoured Fist Platoon Command Section" hidden="false" collective="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink id="d9e9-d035-b478-ca01" name="Elites" hidden="false" targetId="6d25-b346-c314-6911" primary="true"/>
+        <categoryLink id="d9e9-d035-b478-ca01" name="Elites" hidden="false" targetId="39ab-2bcd-49d1-cfef" primary="true"/>
       </categoryLinks>
       <selectionEntries>
         <selectionEntry id="645d-da2d-3991-ad86" name="Frag Grenades" hidden="false" collective="false" import="true" type="upgrade">
@@ -332,7 +332,7 @@
             <infoLink id="c007-96d6-4339-126d" name="Frag Grenades" hidden="false" targetId="9dd4-e950-2419-5934" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="b228-17e2-da2f-a8c3" name="Krak Grenades" hidden="false" collective="false" import="true" type="upgrade">
@@ -343,7 +343,7 @@
             <infoLink id="0ce0-927f-bba8-c840" name="Krak Grenades" hidden="false" targetId="9c1b-bf93-059b-27f5" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="ac1e-d167-dff3-294a" name="Guardsmen" hidden="false" collective="false" import="true" type="upgrade">
@@ -368,7 +368,7 @@
             <infoLink id="f700-eb09-b33a-083c" name="Lasgun" hidden="false" targetId="ce92-3ccf-ee54-f6b1" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="5692-699a-bd30-997a" name="Vox-Caster" hidden="false" collective="false" import="true" type="upgrade">
@@ -379,7 +379,7 @@
             <infoLink id="48a1-5627-9efe-7559" name="Vox-Caster" hidden="false" targetId="1c1f-a642-487e-047c" type="rule"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="74d0-9085-00ea-b698" name="Veteran Sergeant" hidden="false" collective="false" import="true" type="model">
@@ -393,7 +393,7 @@
             <entryLink id="3f59-186b-58c8-fa0a" name="Imperial Guard Armory" hidden="false" collective="false" import="true" targetId="901c-b78b-9079-8fc1" type="selectionEntryGroup"/>
           </entryLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="d06c-a465-d6d8-12a3" name="Medic" hidden="false" collective="false" import="true" type="model">
@@ -422,7 +422,7 @@
             <infoLink id="8246-556a-4379-8142" name="Guardsman" hidden="false" targetId="6bf1-0ba3-6f1d-d612" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -437,7 +437,7 @@
                 <infoLink id="f0b5-5e07-4ecf-fcc4" name="Lascannon" hidden="false" targetId="a160-d79e-e7a9-2e9c" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="f803-8eaa-f647-8f6e" name="Heavy Bolter" hidden="false" collective="false" import="true" type="upgrade">
@@ -445,7 +445,7 @@
                 <infoLink id="a8fa-bda8-5278-b37c" name="Heavy Bolter" hidden="false" targetId="b9aa-366b-bd62-4692" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="eadd-404e-0eae-1cdc" name="Autocannon" hidden="false" collective="false" import="true" type="upgrade">
@@ -453,7 +453,7 @@
                 <infoLink id="7e70-a74c-a8fd-76cb" name="Autocannon" hidden="false" targetId="6128-e2af-037e-4d1a" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="23ff-1c37-c2af-1b58" name="Missile Launcher" hidden="false" collective="false" import="true" type="upgrade">
@@ -462,7 +462,7 @@
                 <infoLink id="f746-e6fa-9809-eb84" name="Missile Launcher (frag)" hidden="false" targetId="aa04-2d5e-da7e-2d25" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -489,7 +489,7 @@
                 <infoLink id="8f80-1b02-be3e-c8e3" name="Flamer" hidden="false" targetId="9177-ce8a-92e3-157e" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="6"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="6"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="0b9a-94c6-c0c8-7a37" name="Grenade Launcher" hidden="false" collective="false" import="true" type="upgrade">
@@ -498,7 +498,7 @@
                 <infoLink id="2c68-75a4-1779-b668" name="Grenade Launcher (frag)" hidden="false" targetId="edff-5743-8a17-916e" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="8"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="8"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="5428-728d-15c2-3c18" name="Meltagun" hidden="false" collective="false" import="true" type="upgrade">
@@ -506,7 +506,7 @@
                 <infoLink id="e6a3-e801-2d07-80df" name="Meltagun" hidden="false" targetId="737d-c7ef-4cb5-e6fa" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="157a-030c-fe1f-57d1" name="Plasma Gun" hidden="false" collective="false" import="true" type="upgrade">
@@ -514,7 +514,7 @@
                 <infoLink id="a018-eded-81b2-c899" name="Plasma Gun" hidden="false" targetId="112a-baea-9eeb-b1b5" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -527,12 +527,12 @@
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ca92-ccc8-b2f7-0f65" type="min"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="70"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="70"/>
           </costs>
         </entryLink>
         <entryLink id="9b41-91bc-4102-fe18" name="Junior Officer" hidden="false" collective="false" import="true" targetId="6b73-4fe5-e12a-25ec" type="selectionEntry">
           <modifiers>
-            <modifier type="set" field="4ed5-2f92-9abc-2870" value="0"/>
+            <modifier type="set" field="4deb-313d-6685-f48b" value="0"/>
           </modifiers>
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a072-8aed-3859-8f9c" type="max"/>
@@ -546,7 +546,7 @@
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="63a1-ac1b-6851-5899" name="Commissar Tank" hidden="false" collective="false" import="true" type="unit">
@@ -554,7 +554,7 @@
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4cea-c5fc-29d3-cd8b" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="3855-a72f-a7ae-e4af" name="HQ" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="3855-a72f-a7ae-e4af" name="HQ" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup id="8932-4f4c-692c-c35f" name="Tank" hidden="false" collective="false" import="true">
@@ -600,7 +600,7 @@
         <entryLink id="e6a6-15e2-4c37-402e" name="Tank Ace Skills" hidden="false" collective="false" import="true" targetId="c09c-e9ae-1fbb-10f5" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="45"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="45"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="915f-2799-0fdf-4cad" name="Squadron Tank" hidden="false" collective="false" import="true" type="upgrade">
@@ -624,12 +624,12 @@
         <entryLink id="2f9a-05c2-af97-2f64" name="Tank Ace Skills" hidden="false" collective="false" import="true" targetId="c09c-e9ae-1fbb-10f5" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="e567-a835-e649-6325" name="Salamander Reconnaissance Squadron" hidden="false" collective="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink id="8b67-f717-f3df-4a7b" name="Fast Attack" hidden="false" targetId="34e2-d53c-28ab-44cf" primary="true"/>
+        <categoryLink id="8b67-f717-f3df-4a7b" name="Fast Attack" hidden="false" targetId="11cf-dc94-5c14-2c2a" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup id="d310-2e66-1c85-1e13" name="Salamander Scout Vehicles" hidden="false" collective="false" import="true" defaultSelectionEntryId="b6a8-d65a-c9c0-c8b4">
@@ -647,7 +647,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="7892-68b5-3847-91fd" name="Storm Troopers" hidden="false" collective="false" import="true" type="unit">
@@ -657,7 +657,7 @@
         <infoLink id="f516-2cd2-ae5d-a3bc" name="Krak Grenades" hidden="false" targetId="9c1b-bf93-059b-27f5" type="profile"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="2634-9a90-f550-1a02" name="Fast Attack" hidden="false" targetId="34e2-d53c-28ab-44cf" primary="true"/>
+        <categoryLink id="2634-9a90-f550-1a02" name="Fast Attack" hidden="false" targetId="11cf-dc94-5c14-2c2a" primary="true"/>
       </categoryLinks>
       <selectionEntries>
         <selectionEntry id="b782-e71d-53f0-9ad2" name="Vox-Caster" hidden="false" collective="false" import="true" type="upgrade">
@@ -668,7 +668,7 @@
             <infoLink id="0413-9de7-6243-a3b1" name="Vox-Caster" hidden="false" targetId="1c1f-a642-487e-047c" type="rule"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="a9f6-7219-3ae4-f816" name="Meltabombs" hidden="false" collective="false" import="true" type="upgrade">
@@ -679,7 +679,7 @@
             <infoLink id="cfaa-a0a3-d360-fe0f" name="Melta Bombs" hidden="false" targetId="87d0-8c40-7bcb-8cbb" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="40"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="40"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -693,7 +693,7 @@
             <entryLink id="7996-1c40-0693-e3cb" name="Storm Trooper Sergeant" hidden="false" collective="false" import="true" targetId="eb0e-ef1f-8b46-ff1b" type="selectionEntry"/>
             <entryLink id="8646-e5b1-bd0f-a69a" name="Storm Trooper Veteran Sergeant" hidden="false" collective="false" import="true" targetId="365f-f874-7253-1ee2" type="selectionEntry">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="6"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="6"/>
               </costs>
             </entryLink>
           </entryLinks>
@@ -709,7 +709,7 @@
                 <infoLink id="21d0-c00e-efa1-3024" name="Storm Trooper" hidden="false" targetId="f55c-6a33-1088-65ab" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -724,7 +724,7 @@
                 <infoLink id="b86c-cc19-e0be-4edb" name="Flamer" hidden="false" targetId="9177-ce8a-92e3-157e" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="6"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="6"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="a59e-4bab-9851-fc14" name="Grenade Launcher" hidden="false" collective="false" import="true" type="upgrade">
@@ -733,7 +733,7 @@
                 <infoLink id="9b92-e440-aa7f-cdbf" name="Grenade Launcher (frag)" hidden="false" targetId="edff-5743-8a17-916e" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="8"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="8"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="e6ee-0849-450b-9ea6" name="Meltagun" hidden="false" collective="false" import="true" type="upgrade">
@@ -741,7 +741,7 @@
                 <infoLink id="1482-42a3-187a-f7e4" name="Meltagun" hidden="false" targetId="737d-c7ef-4cb5-e6fa" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="1407-0bb4-b331-9451" name="Plasma Gun" hidden="false" collective="false" import="true" type="upgrade">
@@ -749,7 +749,7 @@
                 <infoLink id="fafa-408a-db1a-a322" name="Plasma Gun" hidden="false" targetId="112a-baea-9eeb-b1b5" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -774,7 +774,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="100"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="100"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="c296-a03a-693a-5578" name="Cyclops" hidden="false" collective="false" import="true" type="unit">
@@ -803,7 +803,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <infoLink id="1bfb-9205-c188-ae5b" name="Independent Character" hidden="false" targetId="4a60-7f7e-c37f-a4d6" type="rule"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -827,12 +827,12 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="c38e-2654-11e6-9cd7" name="Weapons Platform" hidden="false" collective="false" import="true" type="upgrade">
       <categoryLinks>
-        <categoryLink id="6797-aeb5-867a-6e49" name="Heavy Support" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="6797-aeb5-867a-6e49" name="Heavy Support" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup id="8be9-cc98-38cf-e632" name="Platform" hidden="false" collective="false" import="true">
@@ -848,12 +848,12 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="f579-7dc4-b90c-94e8" name="Armoured Fist Heavy Weapons Squad" hidden="false" collective="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink id="4604-16b3-8451-e5db" name="Heavy Support" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="4604-16b3-8451-e5db" name="Heavy Support" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
       </categoryLinks>
       <selectionEntries>
         <selectionEntry id="5cd1-8735-1e28-2637" name="Guardsmen" hidden="false" collective="false" import="true" type="upgrade">
@@ -866,7 +866,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <infoLink id="334b-64c0-fb22-ca0e" name="Lasgun" hidden="false" targetId="ce92-3ccf-ee54-f6b1" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="0bc6-8cea-54b6-e321" name="Frag Genades" hidden="false" collective="false" import="true" type="upgrade">
@@ -877,7 +877,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <infoLink id="59ae-683e-c3d2-d3ee" name="Frag Grenades" hidden="false" targetId="9dd4-e950-2419-5934" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="6"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="6"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="e50a-9ea9-6925-0c05" name="Krak Grenades" hidden="false" collective="false" import="true" type="upgrade">
@@ -888,7 +888,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <infoLink id="0983-a474-1aff-1c2d" name="Krak Grenades" hidden="false" targetId="9c1b-bf93-059b-27f5" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="12"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="12"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="71fb-3d2e-3bc2-6a44" name="Vox-Caster" hidden="false" collective="false" import="true" type="upgrade">
@@ -899,7 +899,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <infoLink id="73b7-6095-d6a8-76e3" name="Vox-Caster" hidden="false" targetId="1c1f-a642-487e-047c" type="rule"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -915,7 +915,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
                 <infoLink id="a16b-574f-a071-e52a" name="Heavy Bolter" hidden="false" targetId="b9aa-366b-bd62-4692" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="e534-b6cb-8805-26dd" name="Missile Launcher" hidden="false" collective="false" import="true" type="upgrade">
@@ -924,7 +924,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
                 <infoLink id="4bf5-31f5-f32a-a564" name="Missile Launcher (krak)" hidden="false" targetId="4e6c-7b62-ba6d-05cf" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="c2ec-a585-0525-362f" name="Autocannon" hidden="false" collective="false" import="true" type="upgrade">
@@ -932,7 +932,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
                 <infoLink id="73bd-696f-f7c2-2f49" name="Autocannon" hidden="false" targetId="6128-e2af-037e-4d1a" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="802d-40af-bb37-27fe" name="Mortar" hidden="false" collective="false" import="true" type="upgrade">
@@ -940,7 +940,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
                 <infoLink id="7d4e-ad45-364a-dcca" name="Mortar" hidden="false" targetId="57eb-e5dd-c986-ffaa" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="222b-2034-fc65-ea4c" name="Lascannon" hidden="false" collective="false" import="true" type="upgrade">
@@ -948,7 +948,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
                 <infoLink id="3e15-a76d-9aea-acc9" name="Lascannon" hidden="false" targetId="a160-d79e-e7a9-2e9c" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -963,12 +963,12 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="4a82-92c8-767d-87cd" name="Close Support Artillery" hidden="false" collective="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink id="43e6-211d-ecde-7a3f" name="Heavy Support" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="43e6-211d-ecde-7a3f" name="Heavy Support" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup id="7d4a-ef67-7634-dc52" name="Tank" hidden="false" collective="false" import="true">
@@ -988,12 +988,12 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         <entryLink id="4309-80ae-acdf-b4fe" name="Tank Ace Skills" hidden="false" collective="false" import="true" targetId="c09c-e9ae-1fbb-10f5" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="ffb1-a9f6-a221-678d" name="Siege Tank" hidden="false" collective="false" import="true" type="upgrade">
       <categoryLinks>
-        <categoryLink id="e874-4173-fb06-3771" name="Heavy Support" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="e874-4173-fb06-3771" name="Heavy Support" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup id="74e4-7490-64cc-f0cc" name="Tank" hidden="false" collective="false" import="true">
@@ -1012,7 +1012,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         <entryLink id="6759-5f72-04b5-3531" name="Tank Ace Skills" hidden="false" collective="false" import="true" targetId="c09c-e9ae-1fbb-10f5" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="d33f-f31c-064d-1c81" name="Artillery Strike" hidden="false" collective="false" import="true" type="upgrade">
@@ -1031,7 +1031,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </rule>
       </rules>
       <categoryLinks>
-        <categoryLink id="e527-b597-d52c-ab7e" name="Heavy Support" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="e527-b597-d52c-ab7e" name="Heavy Support" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup id="87c9-1454-8048-a932" name="Strike Type" hidden="false" collective="false" import="true">
@@ -1045,7 +1045,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
                 <infoLink id="08fa-646c-85b6-f931" name="Manticore Strike" hidden="false" targetId="5d87-29f4-1f31-ddf2" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="90"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="90"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="4420-370e-1ef5-bfde" name="Basilisk Strike" hidden="false" collective="false" import="true" type="upgrade">
@@ -1053,7 +1053,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
                 <infoLink id="0571-33d8-e678-6149" name="Basilisk Strike" hidden="false" targetId="283b-5ea5-8d67-8948" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="70"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="70"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="57fe-9fe4-3c1f-784f" name="Griffon Strike" hidden="false" collective="false" import="true" type="upgrade">
@@ -1061,7 +1061,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
                 <infoLink id="c2c6-fc46-9154-080b" name="Griffon Strike" hidden="false" targetId="a30f-092e-e855-17c3" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="50"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="50"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="2393-1200-dac5-edec" name="Mortar Battery Strike" hidden="false" collective="false" import="true" type="upgrade">
@@ -1069,19 +1069,19 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
                 <infoLink id="ad12-53d9-aa74-68cd" name="Mortar Battery Strike" hidden="false" targetId="5025-3b11-a2b4-eebc" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="50"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="50"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="7cc3-71b9-9cb4-834e" name="Imperial Navy Air Support" hidden="false" collective="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink id="2f65-bdcb-9d1a-2e2c" name="Heavy Support" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="2f65-bdcb-9d1a-2e2c" name="Heavy Support" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup id="8f4b-bc3a-e055-c286" name="Aircraft" hidden="false" collective="false" import="true">
@@ -1097,7 +1097,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="5d81-14bb-40f4-9a89" name="Sentry Gun Battery" hidden="false" collective="false" import="true" type="unit">
@@ -1110,7 +1110,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
     </selectionEntry>
   </sharedSelectionEntries>

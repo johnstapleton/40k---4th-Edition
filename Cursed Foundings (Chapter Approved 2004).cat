@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="225a-c9ce-a8c8-46c3" name="Cursed Foundings (Chapter Approved 2004)" revision="1" battleScribeVersion="2.03" library="false" gameSystemId="96e2-b781-50d7-3d18" gameSystemRevision="16" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue id="225a-c9ce-a8c8-46c3" name="Cursed Foundings (Chapter Approved 2004)" revision="1" battleScribeVersion="2.03" library="false" gameSystemId="sys-b41a-8226-286b-0dea" gameSystemRevision="7" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <entryLinks>
     <entryLink id="6f65-323b-0b0f-f823" name="Commander" hidden="false" collective="false" import="true" targetId="043b-1cc7-9a38-8133" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="d3d9-fb26-ec05-7d59" name="New CategoryLink" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="d3d9-fb26-ec05-7d59" name="New CategoryLink" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
         <categoryLink id="3f49-86c1-cba7-6155" name="Cursed Founding" hidden="false" targetId="2de3-5ccc-967b-e580" primary="false"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="f698-d647-b400-65ec" name="Force Commander" hidden="false" collective="false" import="true" targetId="27b5-cd84-8100-e413" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="9c42-38a5-d6b1-8a5d" name="HQ" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="9c42-38a5-d6b1-8a5d" name="HQ" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
         <categoryLink id="c995-23cb-6a74-d5d0" name="Cursed Founding" hidden="false" targetId="2de3-5ccc-967b-e580" primary="false"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="87e2-56ea-fc7e-ae82" name="Chaplain" hidden="false" collective="false" import="true" targetId="45a7-a086-7339-c739" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="683a-26ad-2805-e8fc" name="New CategoryLink" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="683a-26ad-2805-e8fc" name="New CategoryLink" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
         <categoryLink id="e30f-f037-ffac-3fa8" name="Cursed Founding" hidden="false" targetId="2de3-5ccc-967b-e580" primary="false"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="1a8d-c156-8652-0828" name="Assault Squad" hidden="false" collective="false" import="true" targetId="6f82-235d-a765-6ab6" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="bce7-dd0b-d975-0545" name="New CategoryLink" hidden="false" targetId="34e2-d53c-28ab-44cf" primary="true"/>
+        <categoryLink id="bce7-dd0b-d975-0545" name="New CategoryLink" hidden="false" targetId="11cf-dc94-5c14-2c2a" primary="true"/>
         <categoryLink id="a8e1-5794-1add-2be2" name="Cursed Founding" hidden="false" targetId="2de3-5ccc-967b-e580" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -30,13 +30,13 @@
         <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="172f-023d-7c42-c6e1" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="0253-bbb4-07d6-755a" name="New CategoryLink" hidden="false" targetId="34e2-d53c-28ab-44cf" primary="true"/>
+        <categoryLink id="0253-bbb4-07d6-755a" name="New CategoryLink" hidden="false" targetId="11cf-dc94-5c14-2c2a" primary="true"/>
         <categoryLink id="cc52-3704-538a-8c94" name="Cursed Founding" hidden="false" targetId="2de3-5ccc-967b-e580" primary="false"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="977e-2053-db97-4119" name="Leader" hidden="false" collective="false" import="true" targetId="1bae-6fdc-fadc-4aa1" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="e44c-448a-bcb9-9c9b" name="New CategoryLink" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="e44c-448a-bcb9-9c9b" name="New CategoryLink" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
         <categoryLink id="a9ff-27b5-a8a8-88ef" name="Cursed Founding" hidden="false" targetId="2de3-5ccc-967b-e580" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -47,13 +47,13 @@
         </rule>
       </rules>
       <categoryLinks>
-        <categoryLink id="d726-094e-45d1-5097" name="New CategoryLink" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="d726-094e-45d1-5097" name="New CategoryLink" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
         <categoryLink id="9b1a-da5b-cc73-61ee" name="Cursed Founding" hidden="false" targetId="2de3-5ccc-967b-e580" primary="false"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="b611-c31d-6a76-ac8e" name="Dreadnought" hidden="false" collective="false" import="true" targetId="3f7e-ad94-b024-1a57" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="1d13-0523-397e-29de" name="New CategoryLink" hidden="false" targetId="6d25-b346-c314-6911" primary="true"/>
+        <categoryLink id="1d13-0523-397e-29de" name="New CategoryLink" hidden="false" targetId="39ab-2bcd-49d1-cfef" primary="true"/>
         <categoryLink id="c04f-e6ef-3c3d-bd20" name="Cursed Founding" hidden="false" targetId="2de3-5ccc-967b-e580" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -62,7 +62,7 @@
         <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3b61-2e6f-854b-3273" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="9e2a-0143-3ccd-9540" name="New CategoryLink" hidden="false" targetId="6d25-b346-c314-6911" primary="true"/>
+        <categoryLink id="9e2a-0143-3ccd-9540" name="New CategoryLink" hidden="false" targetId="39ab-2bcd-49d1-cfef" primary="true"/>
         <categoryLink id="b286-8a29-ad2a-35c7" name="Cursed Founding" hidden="false" targetId="2de3-5ccc-967b-e580" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -71,19 +71,19 @@
         <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="928e-75e9-a8dd-ff47" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="9faa-c508-258d-d656" name="New CategoryLink" hidden="false" targetId="6d25-b346-c314-6911" primary="true"/>
+        <categoryLink id="9faa-c508-258d-d656" name="New CategoryLink" hidden="false" targetId="39ab-2bcd-49d1-cfef" primary="true"/>
         <categoryLink id="38a2-a7d6-5a76-2b27" name="Cursed Founding" hidden="false" targetId="2de3-5ccc-967b-e580" primary="false"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="313a-9137-527b-53d8" name="Space Marine Tactical Squad" hidden="false" collective="false" import="true" targetId="2a63-ef79-7e7a-03aa" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="9b61-9aa1-5353-821c" name="New CategoryLink" hidden="false" targetId="0ef5-5056-d52e-3cfd" primary="true"/>
+        <categoryLink id="9b61-9aa1-5353-821c" name="New CategoryLink" hidden="false" targetId="23e2-2a28-50f4-a3c1" primary="true"/>
         <categoryLink id="6d7b-b425-7b53-8c3f" name="Cursed Founding" hidden="false" targetId="2de3-5ccc-967b-e580" primary="false"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="81d9-943e-a15f-224d" name="Devastator Squad" hidden="false" collective="false" import="true" targetId="cd84-93d1-4f4c-77b7" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="f560-0721-8c24-5610" name="New CategoryLink" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="f560-0721-8c24-5610" name="New CategoryLink" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
         <categoryLink id="ec3a-ff94-23ac-c0a2" name="Cursed Founding" hidden="false" targetId="2de3-5ccc-967b-e580" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -92,7 +92,7 @@
         <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d146-7337-ae76-d6b8" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="424b-d0de-8f02-b1fb" name="New CategoryLink" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="424b-d0de-8f02-b1fb" name="New CategoryLink" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
         <categoryLink id="559a-4ba4-1d99-9e51" name="Cursed Founding" hidden="false" targetId="2de3-5ccc-967b-e580" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -101,7 +101,7 @@
         <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="568f-7353-18e4-6b05" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="6def-5ba3-15bd-cce9" name="New CategoryLink" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="6def-5ba3-15bd-cce9" name="New CategoryLink" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
         <categoryLink id="0a9e-1411-06f4-9eb4" name="Cursed Founding" hidden="false" targetId="2de3-5ccc-967b-e580" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -110,7 +110,7 @@
         <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d7bc-8a9c-daa1-9a3f" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="7bb1-9499-1cbf-cb35" name="New CategoryLink" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="7bb1-9499-1cbf-cb35" name="New CategoryLink" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
         <categoryLink id="ba50-d12f-dc71-3d71" name="Cursed Founding" hidden="false" targetId="2de3-5ccc-967b-e580" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -119,7 +119,7 @@
         <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="cb4a-94ff-928f-f636" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="a9c3-761c-f0e6-e944" name="New CategoryLink" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="a9c3-761c-f0e6-e944" name="New CategoryLink" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
         <categoryLink id="5ad6-4772-4dec-7922" name="Cursed Founding" hidden="false" targetId="2de3-5ccc-967b-e580" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -128,13 +128,13 @@
         <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4235-6e5c-fef6-2c5d" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="aada-a489-e631-7751" name="New CategoryLink" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="aada-a489-e631-7751" name="New CategoryLink" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
         <categoryLink id="b6d6-d6b7-f357-14d3" name="Cursed Founding" hidden="false" targetId="2de3-5ccc-967b-e580" primary="false"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="4286-17bc-4321-da56" name="Abominations" hidden="false" collective="false" import="true" targetId="2ae9-f8f5-b4ae-2002" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="2b79-117e-2b1e-9512" name="New CategoryLink" hidden="false" targetId="6d25-b346-c314-6911" primary="true"/>
+        <categoryLink id="2b79-117e-2b1e-9512" name="New CategoryLink" hidden="false" targetId="39ab-2bcd-49d1-cfef" primary="true"/>
         <categoryLink id="d0ad-db63-5788-7763" name="Cursed Founding" hidden="false" targetId="2de3-5ccc-967b-e580" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -143,7 +143,7 @@
         <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4299-290d-afa1-3fe0" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="1fdc-0f48-4d95-731f" name="New CategoryLink" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="1fdc-0f48-4d95-731f" name="New CategoryLink" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
         <categoryLink id="bc4c-dca6-8e0b-6a9e" name="Cursed Founding" hidden="false" targetId="2de3-5ccc-967b-e580" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -153,7 +153,7 @@
         <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6a13-0535-4425-f9d2" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="dba2-44ce-18bb-eaaa" name="New CategoryLink" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="dba2-44ce-18bb-eaaa" name="New CategoryLink" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
       </categoryLinks>
     </entryLink>
   </entryLinks>
@@ -183,12 +183,12 @@
             <entryLink id="a244-2eb6-8a0d-50d9" name="Space Marine Armory" hidden="false" collective="false" import="true" targetId="bfc9-22b8-1379-3112" type="selectionEntryGroup"/>
           </entryLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="12.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="12.0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="917c-3c18-20c1-5323" name="Frag Grenades" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
-            <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1.0">
+            <modifier type="increment" field="4deb-313d-6685-f48b" value="1.0">
               <repeats>
                 <repeat field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
               </repeats>
@@ -201,12 +201,12 @@
             <infoLink id="6999-db3e-dafe-e776" name="Frag Grenades" hidden="false" targetId="9dd4-e950-2419-5934" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0.0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="8594-4823-a420-1ed9" name="Krak Grenades" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
-            <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2.0">
+            <modifier type="increment" field="4deb-313d-6685-f48b" value="2.0">
               <repeats>
                 <repeat field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
               </repeats>
@@ -219,7 +219,7 @@
             <infoLink id="7803-0dfa-1ee2-8b27" name="Krak Grenades" hidden="false" targetId="9c1b-bf93-059b-27f5" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0.0"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -242,7 +242,7 @@
                 <infoLink id="9b15-5754-a336-2054" name="Close Combat Weapon" hidden="false" targetId="46d5-85f2-d932-f0a2" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="28.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="28.0"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -260,7 +260,7 @@
                 <infoLink id="d732-887b-7bc0-af11" name="Heavy Bolter" hidden="false" targetId="b9aa-366b-bd62-4692" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5.0"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="5d1f-145d-fd80-93d4" name="Missile Launcher" hidden="false" collective="false" import="true" type="upgrade">
@@ -272,7 +272,7 @@
                 <infoLink id="96b9-8592-613b-0456" name="Missile Launcher (krak)" hidden="false" targetId="4e6c-7b62-ba6d-05cf" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10.0"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="9ac1-b06c-0577-bb9d" name="Lascannon" hidden="false" collective="false" import="true" type="upgrade">
@@ -283,7 +283,7 @@
                 <infoLink id="d84f-4aeb-08e5-36b4" name="Lascannon" hidden="false" targetId="a160-d79e-e7a9-2e9c" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15.0"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -301,7 +301,7 @@
                 <infoLink id="bd2b-5e4a-f03f-2685" name="Flamer" hidden="false" targetId="9177-ce8a-92e3-157e" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="6.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="6.0"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="62a4-be92-a234-b496" name="Plasma Gun" hidden="false" collective="false" import="true" type="upgrade">
@@ -312,7 +312,7 @@
                 <infoLink id="bb76-c75d-f278-db9b" name="Plasma Gun" hidden="false" targetId="112a-baea-9eeb-b1b5" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="6.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="6.0"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="f22f-ee22-00ba-4d26" name="Meltagun" hidden="false" collective="false" import="true" type="upgrade">
@@ -323,7 +323,7 @@
                 <infoLink id="7cd0-224e-cfdd-0168" name="Meltagun" hidden="false" targetId="737d-c7ef-4cb5-e6fa" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10.0"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -335,12 +335,12 @@
             <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="50b7-ab92-e503-1f3a" type="max"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="50.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="50.0"/>
           </costs>
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0.0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0.0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="2ae9-f8f5-b4ae-2002" name="Abominations" hidden="false" collective="false" import="true" type="upgrade">
@@ -361,32 +361,32 @@
           <selectionEntries>
             <selectionEntry id="6765-5172-1c47-36d1" name="Abomination" hidden="false" collective="false" import="true" type="model">
               <modifiers>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="3.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="3.0">
                   <conditions>
                     <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="919e-2da6-2f65-7175" type="atLeast"/>
                   </conditions>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="5.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="5.0">
                   <conditions>
                     <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="de30-a151-25ec-ed7a" type="atLeast"/>
                   </conditions>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="3.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="3.0">
                   <conditions>
                     <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ede0-0b37-8811-4023" type="atLeast"/>
                   </conditions>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="5.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="5.0">
                   <conditions>
                     <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4ddc-8876-f834-c73d" type="atLeast"/>
                   </conditions>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="10.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="10.0">
                   <conditions>
                     <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="15c3-ec03-9025-925c" type="atLeast"/>
                   </conditions>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="5.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="5.0">
                   <conditions>
                     <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="911a-793b-d817-c409" type="atLeast"/>
                   </conditions>
@@ -403,7 +403,7 @@
                 <infoLink id="754e-f481-583a-cab3" name="Close Combat Weapon" hidden="false" targetId="46d5-85f2-d932-f0a2" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="17.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="17.0"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -415,12 +415,12 @@
             <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="34be-ff5e-31ec-dab9" type="max"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="50.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="50.0"/>
           </costs>
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0.0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0.0"/>
       </costs>
     </selectionEntry>
   </sharedSelectionEntries>

@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="1df4-6d90-8c0b-0b99" name="Kroot Mercenaries (Chapter Approved 2004)" revision="1" battleScribeVersion="2.03" library="false" gameSystemId="96e2-b781-50d7-3d18" gameSystemRevision="16" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue id="1df4-6d90-8c0b-0b99" name="Kroot Mercenaries (Chapter Approved 2004)" revision="1" battleScribeVersion="2.03" library="false" gameSystemId="sys-b41a-8226-286b-0dea" gameSystemRevision="7" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <forceEntries>
     <forceEntry id="701a-3a44-8f90-6439" name="Kroot Auxiliaries" hidden="false">
       <categoryLinks>
-        <categoryLink id="a81a-bdba-f621-0be2" name="HQ" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="false">
+        <categoryLink id="a81a-bdba-f621-0be2" name="HQ" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="false">
           <constraints>
             <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="cfe7-3957-0166-39cf" type="max"/>
           </constraints>
         </categoryLink>
-        <categoryLink id="de2c-3244-cdab-89ed" name="Elites" hidden="false" targetId="6d25-b346-c314-6911" primary="false">
+        <categoryLink id="de2c-3244-cdab-89ed" name="Elites" hidden="false" targetId="39ab-2bcd-49d1-cfef" primary="false">
           <constraints>
             <constraint field="selections" scope="parent" value="2.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2488-49c1-28fa-e126" type="max"/>
           </constraints>
         </categoryLink>
-        <categoryLink id="f8ea-ba55-db70-e61e" name="Troops" hidden="false" targetId="0ef5-5056-d52e-3cfd" primary="false">
+        <categoryLink id="f8ea-ba55-db70-e61e" name="Troops" hidden="false" targetId="23e2-2a28-50f4-a3c1" primary="false">
           <constraints>
             <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="dfc3-2c17-d8d3-fa64" type="max"/>
           </constraints>
         </categoryLink>
-        <categoryLink id="01b1-30b5-2278-2f0a" name="Fast Attack" hidden="false" targetId="34e2-d53c-28ab-44cf" primary="false">
+        <categoryLink id="01b1-30b5-2278-2f0a" name="Fast Attack" hidden="false" targetId="11cf-dc94-5c14-2c2a" primary="false">
           <constraints>
             <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d57c-77f7-474f-eee4" type="max"/>
           </constraints>
         </categoryLink>
-        <categoryLink id="4673-a994-a7ba-c03c" name="Heavy Support" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="false">
+        <categoryLink id="4673-a994-a7ba-c03c" name="Heavy Support" hidden="false" targetId="6a52-1951-5b0c-024e" primary="false">
           <constraints>
             <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="305a-b4c7-65dc-6455" type="max"/>
           </constraints>
@@ -44,7 +44,7 @@
         <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6073-481e-c128-b701" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="8fde-ff8e-def3-4ba0" name="New CategoryLink" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="8fde-ff8e-def3-4ba0" name="New CategoryLink" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="4cd3-6d0a-627b-1e73" name="Shaper Council" hidden="false" collective="false" import="true" targetId="e896-b7d7-cee0-a2db" type="selectionEntry">
@@ -52,32 +52,32 @@
         <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5a3e-58af-8a2f-6ae3" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="2f38-bbff-1b95-2fa1" name="New CategoryLink" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="2f38-bbff-1b95-2fa1" name="New CategoryLink" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="82ed-8e2c-b48d-3847" name="Headhunter Kindred" hidden="false" collective="false" import="true" targetId="0875-1550-d4bd-1b45" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="2da9-e38d-9ddb-a051" name="New CategoryLink" hidden="false" targetId="6d25-b346-c314-6911" primary="true"/>
+        <categoryLink id="2da9-e38d-9ddb-a051" name="New CategoryLink" hidden="false" targetId="39ab-2bcd-49d1-cfef" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="4d07-d56e-1e79-256d" name="Stalker Kindred" hidden="false" collective="false" import="true" targetId="7908-d29b-de7e-16a5" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="c1d7-cc48-0155-10eb" name="New CategoryLink" hidden="false" targetId="6d25-b346-c314-6911" primary="true"/>
+        <categoryLink id="c1d7-cc48-0155-10eb" name="New CategoryLink" hidden="false" targetId="39ab-2bcd-49d1-cfef" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="b64f-e1de-940d-ddf8" name="Carnivore Kindred" hidden="false" collective="false" import="true" targetId="8574-d0de-e451-c440" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3771-7ec0-ea09-362a" name="New CategoryLink" hidden="false" targetId="0ef5-5056-d52e-3cfd" primary="true"/>
+        <categoryLink id="3771-7ec0-ea09-362a" name="New CategoryLink" hidden="false" targetId="23e2-2a28-50f4-a3c1" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="a552-72f9-9899-439a" name="Vulture Kindred" hidden="false" collective="false" import="true" targetId="b69b-5587-54ae-d267" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="80ba-df20-361d-05fe" name="New CategoryLink" hidden="false" targetId="34e2-d53c-28ab-44cf" primary="true"/>
+        <categoryLink id="80ba-df20-361d-05fe" name="New CategoryLink" hidden="false" targetId="11cf-dc94-5c14-2c2a" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="79c5-7fd2-1e26-6c20" name="Kroot Hound Pack" hidden="false" collective="false" import="true" targetId="bb3c-0d6a-37e8-2131" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="2419-62ae-1f4e-8c72" name="New CategoryLink" hidden="false" targetId="34e2-d53c-28ab-44cf" primary="true"/>
+        <categoryLink id="2419-62ae-1f4e-8c72" name="New CategoryLink" hidden="false" targetId="11cf-dc94-5c14-2c2a" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="6b75-57a7-6ab4-61b4" name="Hunter Kindred" hidden="false" collective="false" import="true" targetId="ecc3-d7a1-eb3c-4f4f" type="selectionEntry">
@@ -85,34 +85,34 @@
         <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="80a0-c86b-1f10-3636" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="25fa-cffb-de2c-2b3c" name="New CategoryLink" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="25fa-cffb-de2c-2b3c" name="New CategoryLink" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="61b6-d8d4-fb4d-ba67" name="Tracker Kindred" hidden="false" collective="false" import="true" targetId="5bea-5105-6368-8ea1" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="45b1-4d07-846d-a44a" name="New CategoryLink" hidden="false" targetId="34e2-d53c-28ab-44cf" primary="true"/>
+        <categoryLink id="45b1-4d07-846d-a44a" name="New CategoryLink" hidden="false" targetId="11cf-dc94-5c14-2c2a" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="430d-0e80-7b54-d42d" name="Krootox Herd" hidden="false" collective="false" import="true" targetId="18f4-3ef8-85a5-29dd" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="1cf5-3c6f-a368-c185" name="New CategoryLink" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="1cf5-3c6f-a368-c185" name="New CategoryLink" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="3c8c-5819-d8f2-ae44" name="Punji Traps" hidden="false" collective="false" import="true" targetId="4aa4-c09d-22b4-b749" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="61e8-7349-ba7a-c889" name="New CategoryLink" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="61e8-7349-ba7a-c889" name="New CategoryLink" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
       </categoryLinks>
     </entryLink>
   </entryLinks>
   <sharedSelectionEntries>
     <selectionEntry id="ce11-fef2-381f-7939" name="Master Shaper" hidden="false" collective="false" import="true" type="model">
       <modifiers>
-        <modifier type="increment" field="4ed5-2f92-9abc-2870" value="5.0">
+        <modifier type="increment" field="4deb-313d-6685-f48b" value="5.0">
           <conditions>
             <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4dad-1a68-8807-3490" type="greaterThan"/>
           </conditions>
         </modifier>
-        <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2.0">
+        <modifier type="increment" field="4deb-313d-6685-f48b" value="2.0">
           <conditionGroups>
             <conditionGroup type="or">
               <conditions>
@@ -121,7 +121,7 @@
             </conditionGroup>
           </conditionGroups>
         </modifier>
-        <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1.0">
+        <modifier type="increment" field="4deb-313d-6685-f48b" value="1.0">
           <conditionGroups>
             <conditionGroup type="or">
               <conditions>
@@ -161,7 +161,7 @@
             <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c504-0c4a-4a52-7f27" type="max"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="5.0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="d925-b0ac-3e65-d1d4" name="Vulture Adaptation" hidden="false" collective="false" import="true" type="upgrade">
@@ -181,7 +181,7 @@
             <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="06e4-0343-e63e-1946" type="max"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15.0"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -196,7 +196,7 @@
                 <infoLink id="dd20-9efc-d86c-0b17" name="Kroot Hound" hidden="false" targetId="050b-4cdd-f25e-6a9c" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="6.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="6.0"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -206,7 +206,7 @@
         <entryLink id="e594-4b7b-3add-08d1" name="Kroot Mercenary Armoury" hidden="false" collective="false" import="true" targetId="c031-b7db-2556-bc48" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="38.0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="38.0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="ccfe-d669-b1b0-fb8e" name="Signature Evolutionary Adaptations" hidden="false" collective="false" import="true" type="upgrade">
@@ -246,7 +246,7 @@
                 <condition field="selections" scope="parent" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="722f-9514-a15f-a57d" type="greaterThan"/>
               </conditions>
             </modifier>
-            <modifier type="increment" field="4ed5-2f92-9abc-2870" value="4.0">
+            <modifier type="increment" field="4deb-313d-6685-f48b" value="4.0">
               <repeats>
                 <repeat field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4492-a74b-e1b4-4fad" repeats="1" roundUp="false"/>
               </repeats>
@@ -268,7 +268,7 @@
                 </conditionGroup>
               </conditionGroups>
             </modifier>
-            <modifier type="increment" field="4ed5-2f92-9abc-2870" value="10.0">
+            <modifier type="increment" field="4deb-313d-6685-f48b" value="10.0">
               <repeats>
                 <repeat field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4492-a74b-e1b4-4fad" repeats="1" roundUp="false"/>
               </repeats>
@@ -284,12 +284,12 @@
           <selectionEntries>
             <selectionEntry id="4492-a74b-e1b4-4fad" name="Shaper" hidden="false" collective="false" import="true" type="model">
               <modifiers>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="5.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="5.0">
                   <conditions>
                     <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4dad-1a68-8807-3490" type="greaterThan"/>
                   </conditions>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="1.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -301,7 +301,7 @@
                     </conditionGroup>
                   </conditionGroups>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="2.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -319,7 +319,7 @@
                 <infoLink id="5449-09af-cb07-e4d6" name="Kroot Shaper" hidden="false" targetId="5193-3ebd-d3e2-cd04" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="30.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="30.0"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -341,7 +341,7 @@
                 <infoLink id="c0aa-be3f-535e-6d4e" name="Kroot Hound" hidden="false" targetId="050b-4cdd-f25e-6a9c" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="6.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="6.0"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -364,7 +364,7 @@
       <selectionEntries>
         <selectionEntry id="965a-1ea0-5f0e-46e5" name="Frag Grenades" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
-            <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1.0">
+            <modifier type="increment" field="4deb-313d-6685-f48b" value="1.0">
               <repeats>
                 <repeat field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
               </repeats>
@@ -379,7 +379,7 @@
         </selectionEntry>
         <selectionEntry id="30bf-9f97-0521-46a3" name="Hyperactive Nymune Organ Adaptation" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
-            <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2.0">
+            <modifier type="increment" field="4deb-313d-6685-f48b" value="2.0">
               <repeats>
                 <repeat field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
               </repeats>
@@ -395,7 +395,7 @@
           <selectionEntries>
             <selectionEntry id="881c-aa31-4992-245a" name="Kroot" hidden="false" collective="false" import="true" type="model">
               <modifiers>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="2.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -405,7 +405,7 @@
                     </conditionGroup>
                   </conditionGroups>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="1.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -427,12 +427,12 @@
                 <infoLink id="f245-4f90-c43e-5768" name="Kroot Rifle" hidden="false" targetId="a107-96c8-c043-e9d7" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10.0"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="8275-acf0-0891-be6a" name="Shaper" hidden="false" collective="false" import="true" type="model">
               <modifiers>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="1.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -444,12 +444,12 @@
                     </conditionGroup>
                   </conditionGroups>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="5.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="5.0">
                   <conditions>
                     <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4dad-1a68-8807-3490" type="greaterThan"/>
                   </conditions>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="2.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -470,7 +470,7 @@
                 <entryLink id="46e6-2c93-87d4-3818" name="Kroot Mercenary Armoury" hidden="false" collective="false" import="true" targetId="c031-b7db-2556-bc48" type="selectionEntryGroup"/>
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="31.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="31.0"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -493,7 +493,7 @@
       <selectionEntries>
         <selectionEntry id="7e23-0f96-b749-79f3" name="Frag Grenades" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
-            <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1.0">
+            <modifier type="increment" field="4deb-313d-6685-f48b" value="1.0">
               <repeats>
                 <repeat field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
               </repeats>
@@ -512,7 +512,7 @@
           <selectionEntries>
             <selectionEntry id="cbf2-4b68-b96f-55b3" name="Kroot" hidden="false" collective="false" import="true" type="model">
               <modifiers>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="2.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -522,7 +522,7 @@
                     </conditionGroup>
                   </conditionGroups>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="1.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -544,12 +544,12 @@
                 <infoLink id="fc1d-c7da-9e7a-e879" name="Kroot Rifle" hidden="false" targetId="a107-96c8-c043-e9d7" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="11.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="11.0"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="ef90-1367-629f-f403" name="Shaper" hidden="false" collective="false" import="true" type="model">
               <modifiers>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="1.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -561,12 +561,12 @@
                     </conditionGroup>
                   </conditionGroups>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="5.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="5.0">
                   <conditions>
                     <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4dad-1a68-8807-3490" type="greaterThan"/>
                   </conditions>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="2.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -587,7 +587,7 @@
                 <entryLink id="cc06-bc3f-ab6f-9dfc" name="Kroot Mercenary Armoury" hidden="false" collective="false" import="true" targetId="c031-b7db-2556-bc48" type="selectionEntryGroup"/>
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="32.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="32.0"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="dafb-17f6-020b-2b2f" name="Kroot Hound" hidden="false" collective="false" import="true" type="upgrade">
@@ -598,7 +598,7 @@
                 <infoLink id="240b-e8e3-8da8-dd23" name="Kroot Hound" hidden="false" targetId="050b-4cdd-f25e-6a9c" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="6.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="6.0"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -622,7 +622,7 @@
           <selectionEntries>
             <selectionEntry id="9821-1a59-8492-c2c5" name="Kroot" hidden="false" collective="false" import="true" type="model">
               <modifiers>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="2.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -632,7 +632,7 @@
                     </conditionGroup>
                   </conditionGroups>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="1.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -654,12 +654,12 @@
                 <infoLink id="e24b-8cab-8c43-c539" name="Kroot Rifle" hidden="false" targetId="a107-96c8-c043-e9d7" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="8.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="8.0"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="e06c-7842-5662-2e59" name="Shaper" hidden="false" collective="false" import="true" type="model">
               <modifiers>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="1.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -671,12 +671,12 @@
                     </conditionGroup>
                   </conditionGroups>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="5.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="5.0">
                   <conditions>
                     <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4dad-1a68-8807-3490" type="greaterThan"/>
                   </conditions>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="2.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -697,7 +697,7 @@
                 <entryLink id="96a1-faa6-bace-8755" name="Kroot Mercenary Armoury" hidden="false" collective="false" import="true" targetId="c031-b7db-2556-bc48" type="selectionEntryGroup"/>
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="29.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="29.0"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -720,7 +720,7 @@
       <selectionEntries>
         <selectionEntry id="5e57-762b-029c-fe01" name="Frag Grenades" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
-            <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1.0">
+            <modifier type="increment" field="4deb-313d-6685-f48b" value="1.0">
               <repeats>
                 <repeat field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
               </repeats>
@@ -739,7 +739,7 @@
           <selectionEntries>
             <selectionEntry id="587d-38e7-97d0-ad20" name="Kroot" hidden="false" collective="false" import="true" type="model">
               <modifiers>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="2.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -749,7 +749,7 @@
                     </conditionGroup>
                   </conditionGroups>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="1.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -771,12 +771,12 @@
                 <infoLink id="c666-3c68-c798-e749" name="Kroot Rifle" hidden="false" targetId="a107-96c8-c043-e9d7" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="12.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="12.0"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="9408-8055-2443-4b2a" name="Shaper" hidden="false" collective="false" import="true" type="model">
               <modifiers>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="1.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -788,12 +788,12 @@
                     </conditionGroup>
                   </conditionGroups>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="5.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="5.0">
                   <conditions>
                     <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4dad-1a68-8807-3490" type="greaterThan"/>
                   </conditions>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="2.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -814,7 +814,7 @@
                 <entryLink id="0ec3-a0b5-98cc-5f0b" name="Kroot Mercenary Armoury" hidden="false" collective="false" import="true" targetId="c031-b7db-2556-bc48" type="selectionEntryGroup"/>
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="33.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="33.0"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -834,7 +834,7 @@
       <selectionEntries>
         <selectionEntry id="ca8b-b266-8e58-8fd2" name="Frag Grenades" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
-            <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1.0">
+            <modifier type="increment" field="4deb-313d-6685-f48b" value="1.0">
               <repeats>
                 <repeat field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
               </repeats>
@@ -849,7 +849,7 @@
         </selectionEntry>
         <selectionEntry id="feee-b9b6-0a6e-4cb3" name="Hyperactive Nymune Organ Adaptation" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
-            <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2.0">
+            <modifier type="increment" field="4deb-313d-6685-f48b" value="2.0">
               <repeats>
                 <repeat field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
               </repeats>
@@ -865,7 +865,7 @@
           <selectionEntries>
             <selectionEntry id="9833-4306-e3af-bd71" name="Kroot" hidden="false" collective="false" import="true" type="model">
               <modifiers>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="2.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -875,7 +875,7 @@
                     </conditionGroup>
                   </conditionGroups>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="1.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -897,12 +897,12 @@
                 <infoLink id="4f82-e03a-965b-53c8" name="Kroot Rifle" hidden="false" targetId="a107-96c8-c043-e9d7" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="8.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="8.0"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="27d2-86e5-9698-125c" name="Shaper" hidden="false" collective="false" import="true" type="model">
               <modifiers>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="1.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -914,12 +914,12 @@
                     </conditionGroup>
                   </conditionGroups>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="5.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="5.0">
                   <conditions>
                     <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4dad-1a68-8807-3490" type="greaterThan"/>
                   </conditions>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="2.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -940,7 +940,7 @@
                 <entryLink id="ae7f-8f73-3054-c5f5" name="Kroot Mercenary Armoury" hidden="false" collective="false" import="true" targetId="c031-b7db-2556-bc48" type="selectionEntryGroup"/>
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="29.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="29.0"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="a18f-83c7-2b77-1fcf" name="Kroot Hound" hidden="false" collective="false" import="true" type="upgrade">
@@ -952,7 +952,7 @@
                 <infoLink id="b6bc-dfba-54db-899e" name="Kroot Hound" hidden="false" targetId="050b-4cdd-f25e-6a9c" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="6.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="6.0"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -976,7 +976,7 @@
           <selectionEntries>
             <selectionEntry id="4d05-98a4-5eb2-d63b" name="Kroot" hidden="false" collective="false" import="true" type="model">
               <modifiers>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="2.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -986,7 +986,7 @@
                     </conditionGroup>
                   </conditionGroups>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="1.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -1008,12 +1008,12 @@
                 <infoLink id="2215-2130-708e-e9d6" name="Kroot Hunting Rifle" hidden="false" targetId="7783-5cc6-5c1e-4b6d" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="8.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="8.0"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="568e-e545-be97-401d" name="Shaper" hidden="false" collective="false" import="true" type="model">
               <modifiers>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="1.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -1025,12 +1025,12 @@
                     </conditionGroup>
                   </conditionGroups>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="5.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="5.0">
                   <conditions>
                     <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4dad-1a68-8807-3490" type="greaterThan"/>
                   </conditions>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="2.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -1051,7 +1051,7 @@
                 <entryLink id="66e1-ab3a-63aa-0b69" name="Kroot Mercenary Armoury" hidden="false" collective="false" import="true" targetId="c031-b7db-2556-bc48" type="selectionEntryGroup"/>
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="29.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="29.0"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -1079,7 +1079,7 @@
           <selectionEntries>
             <selectionEntry id="eb09-5bc3-c0a1-76cc" name="Kroot" hidden="false" collective="false" import="true" type="model">
               <modifiers>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="2.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -1089,7 +1089,7 @@
                     </conditionGroup>
                   </conditionGroups>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="1.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -1111,12 +1111,12 @@
                 <infoLink id="e1fd-c244-ac8c-b3fb" name="Kroot Hunting Rifle" hidden="false" targetId="7783-5cc6-5c1e-4b6d" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="18.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="18.0"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="bccd-65d9-f8b3-cb4d" name="Shaper" hidden="false" collective="false" import="true" type="model">
               <modifiers>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="1.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -1128,12 +1128,12 @@
                     </conditionGroup>
                   </conditionGroups>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="5.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="5.0">
                   <conditions>
                     <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4dad-1a68-8807-3490" type="greaterThan"/>
                   </conditions>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="2.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -1154,7 +1154,7 @@
                 <entryLink id="07a5-b5f9-1cf9-1a3a" name="Kroot Mercenary Armoury" hidden="false" collective="false" import="true" targetId="c031-b7db-2556-bc48" type="selectionEntryGroup"/>
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="39.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="39.0"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -1176,7 +1176,7 @@
           <selectionEntries>
             <selectionEntry id="b49a-14cd-2017-9443" name="Kroot" hidden="false" collective="false" import="true" type="model">
               <modifiers>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="2.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -1186,7 +1186,7 @@
                     </conditionGroup>
                   </conditionGroups>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="1.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -1208,12 +1208,12 @@
                 <infoLink id="d016-b85a-49ee-f57e" name="Kroot Rifle" hidden="false" targetId="a107-96c8-c043-e9d7" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="8.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="8.0"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="6f2b-2e14-b764-b747" name="Shaper" hidden="false" collective="false" import="true" type="model">
               <modifiers>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="1.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -1225,12 +1225,12 @@
                     </conditionGroup>
                   </conditionGroups>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="5.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="5.0">
                   <conditions>
                     <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4dad-1a68-8807-3490" type="greaterThan"/>
                   </conditions>
                 </modifier>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2.0">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="2.0">
                   <conditionGroups>
                     <conditionGroup type="or">
                       <conditions>
@@ -1251,7 +1251,7 @@
                 <entryLink id="60e5-d2e2-6074-fb28" name="Kroot Mercenary Armoury" hidden="false" collective="false" import="true" targetId="c031-b7db-2556-bc48" type="selectionEntryGroup"/>
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="29.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="29.0"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="c02d-edf8-4e30-2df3" name="Krootox" hidden="false" collective="false" import="true" type="upgrade">
@@ -1264,7 +1264,7 @@
                 <infoLink id="7c53-89c2-7dc3-6831" name="Krootox" hidden="false" targetId="8cc7-4bf0-4daf-4dc8" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="50.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="50.0"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -1290,7 +1290,7 @@
                 <infoLink id="5f97-3916-34a0-424a" name="Punji Pit" hidden="false" targetId="2f80-3c0b-0bf7-a9b4" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15.0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15.0"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -1318,7 +1318,7 @@
       <entryLinks>
         <entryLink id="f2e3-9082-04e7-f2a4" name="Wargear" hidden="false" collective="false" import="true" targetId="8928-ce31-b8f3-80a6" type="selectionEntryGroup">
           <constraints>
-            <constraint field="4ed5-2f92-9abc-2870" scope="parent" value="40.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1bfe-0c0a-4e2e-60c2" type="max"/>
+            <constraint field="4deb-313d-6685-f48b" scope="parent" value="40.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1bfe-0c0a-4e2e-60c2" type="max"/>
           </constraints>
         </entryLink>
       </entryLinks>
@@ -1333,7 +1333,7 @@
             <infoLink id="afd1-8dde-d76b-b50b" name="Close Combat Weapon" hidden="false" targetId="46d5-85f2-d932-f0a2" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="1.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="1.0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="c2ca-1cbb-0eb8-6632" name="Bolt Pistol" hidden="false" collective="false" import="true" type="upgrade">
@@ -1344,7 +1344,7 @@
             <infoLink id="28d7-b829-a4a9-e6b2" name="Bolt Pistol" hidden="false" targetId="e9ac-c779-51bb-3c9a" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="2.0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="be32-b6e9-cfed-511a" name="Slugga" hidden="false" collective="false" import="true" type="upgrade">
@@ -1355,7 +1355,7 @@
             <infoLink id="6942-6b7d-978f-2bfa" name="Slugga" hidden="false" targetId="1aaa-4805-c346-107e" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="1.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="1.0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="8482-c661-1b9c-b830" name="Splinter Pistol" hidden="false" collective="false" import="true" type="upgrade">
@@ -1366,7 +1366,7 @@
             <infoLink id="6fac-a8a4-447f-d133" name="Splinter Pistol" hidden="false" targetId="2970-d6c7-ba60-1ed1" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="1.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="1.0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="cec6-6ce7-00c1-0522" name="Shuriken Pistol" hidden="false" collective="false" import="true" type="upgrade">
@@ -1377,7 +1377,7 @@
             <infoLink id="0fbb-9b78-876c-321a" name="Shuriken Pistol" hidden="false" targetId="1213-0a13-18ca-92f6" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="2.0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="9075-b470-2b89-a3fd" name="Power Weapon" hidden="false" collective="false" import="true" type="upgrade">
@@ -1388,7 +1388,7 @@
             <infoLink id="4c5c-e70e-6c42-fcb6" name="Power Weapon" hidden="false" targetId="5774-7187-2616-dd8a" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15.0"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -1403,7 +1403,7 @@
             <infoLink id="5fea-02b8-f146-44c2" name="Boltgun" hidden="false" targetId="60bf-18fd-f6e6-6eb4" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="2.0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="d34f-e8f1-b462-fc60" name="Splinter Rifle" hidden="false" collective="false" import="true" type="upgrade">
@@ -1414,7 +1414,7 @@
             <infoLink id="7eda-e0eb-d621-84a5" name="Splinter Rifle" hidden="false" targetId="7551-db77-f751-a050" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="2.0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="e81e-a63b-7148-5c15" name="Shuriken Catapult" hidden="false" collective="false" import="true" type="upgrade">
@@ -1425,7 +1425,7 @@
             <infoLink id="e700-0e9c-9616-f4f3" name="Shuriken Catapult" hidden="false" targetId="1e3d-a3bb-ef48-bc12" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="2.0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="de22-b7d0-9690-e824" name="Shoota" hidden="false" collective="false" import="true" type="upgrade">
@@ -1436,7 +1436,7 @@
             <infoLink id="17ef-a0cf-8a80-9f04" name="Shoota" hidden="false" targetId="894f-1760-04e4-77c4" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="2.0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="f922-3248-5ad1-b980" name="Meltagun" hidden="false" collective="false" import="true" type="upgrade">
@@ -1459,7 +1459,7 @@
             <infoLink id="ce75-775e-1263-f5e5" name="Meltagun" hidden="false" targetId="737d-c7ef-4cb5-e6fa" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="13.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="13.0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="b5b0-8757-463b-c438" name="Plasma Gun" hidden="false" collective="false" import="true" type="upgrade">
@@ -1482,7 +1482,7 @@
             <infoLink id="266b-7124-a1de-a606" name="Plasma Gun" hidden="false" targetId="112a-baea-9eeb-b1b5" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15.0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="bdc6-920e-0c90-3c74" name="Flamer" hidden="false" collective="false" import="true" type="upgrade">
@@ -1493,7 +1493,7 @@
             <infoLink id="8427-e5c1-6c9f-797a" name="Flamer" hidden="false" targetId="9177-ce8a-92e3-157e" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="6.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="6.0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="d3a2-50ab-e38b-c940" name="Storm Bolter" hidden="false" collective="false" import="true" type="upgrade">
@@ -1504,7 +1504,7 @@
             <infoLink id="7675-5f1d-6223-c062" name="Storm Bolter" hidden="false" targetId="4c6c-9de1-00a8-8016" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="5.0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="e47b-d072-01f9-dc58" name="Eviserator" hidden="false" collective="false" import="true" type="upgrade">
@@ -1523,7 +1523,7 @@
             </profile>
           </profiles>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="25.0"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -1538,7 +1538,7 @@
             <infoLink id="94b9-ec39-7cd0-98cb" name="Melta Bombs" hidden="false" targetId="87d0-8c40-7bcb-8cbb" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="6.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="6.0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="18a8-95bd-c88d-4724" name="Krak Grenades" hidden="false" collective="false" import="true" type="upgrade">
@@ -1549,7 +1549,7 @@
             <infoLink id="9d65-863d-1618-92d1" name="Krak Grenades" hidden="false" targetId="9c1b-bf93-059b-27f5" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="2.0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="83a6-e369-539b-d35c" name="Frag Grenades" hidden="false" collective="false" import="true" type="upgrade">
@@ -1560,7 +1560,7 @@
             <infoLink id="2ecc-cdef-9124-b52f" name="Frag Grenades" hidden="false" targetId="9dd4-e950-2419-5934" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="1.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="1.0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="979c-d43f-b833-f692" name="Auspex" hidden="false" collective="false" import="true" type="upgrade">
@@ -1573,7 +1573,7 @@
             </rule>
           </rules>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="2.0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="ca39-8ff4-7fc7-c467" name="Blood of the Stalker" hidden="false" collective="false" import="true" type="upgrade">
@@ -1586,7 +1586,7 @@
             </rule>
           </rules>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="20.0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="2f4f-6802-0347-a85f" name="Kroothawk Totem" hidden="false" collective="false" import="true" type="upgrade">
@@ -1617,7 +1617,7 @@
             </rule>
           </rules>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="25.0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="9db4-b9e7-75c1-0e9a" name="Mark of the Favoured Child" hidden="false" collective="false" import="true" type="upgrade">
@@ -1643,7 +1643,7 @@
             </rule>
           </rules>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="25.0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="8215-5f1f-6517-dae1" name="Surefoot Charm" hidden="false" collective="false" import="true" type="upgrade">
@@ -1656,7 +1656,7 @@
             </rule>
           </rules>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10.0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="a0cc-1990-0780-1d58" name="Veneration Charm" hidden="false" collective="false" import="true" type="upgrade">
@@ -1669,7 +1669,7 @@
             </rule>
           </rules>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15.0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15.0"/>
           </costs>
         </selectionEntry>
       </selectionEntries>

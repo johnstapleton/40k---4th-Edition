@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="8ac8-b0a2-9d27-1696" name="Blood Angels Death Company (Chapter Approved 2001)" revision="1" battleScribeVersion="2.03" library="false" gameSystemId="96e2-b781-50d7-3d18" gameSystemRevision="16" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue id="8ac8-b0a2-9d27-1696" name="Blood Angels Death Company (Chapter Approved 2001)" revision="1" battleScribeVersion="2.03" library="false" gameSystemId="sys-b41a-8226-286b-0dea" gameSystemRevision="7" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <entryLinks>
     <entryLink id="3a0f-d222-f3ba-16ed" name="Dreadnought" hidden="false" collective="false" import="true" targetId="3f7e-ad94-b024-1a57" type="selectionEntry">
       <rules>
@@ -14,9 +14,9 @@
         <infoLink id="58d2-5317-039c-f3cc" name="Death Company Special Rules" hidden="false" targetId="71bf-c6ac-56a8-9599" type="infoGroup"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="6f6b-d25d-2441-5c06" name="New CategoryLink" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="6f6b-d25d-2441-5c06" name="New CategoryLink" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
         <categoryLink id="6aea-a9c0-6217-b134" name="Death Company" hidden="false" targetId="4663-cb6b-fa64-6b84" primary="false"/>
-        <categoryLink id="ea1e-0ebe-fb06-65f6" name="Blood Angel" hidden="false" targetId="a527-734f-2081-58cd" primary="false"/>
+        <categoryLink id="ea1e-0ebe-fb06-65f6" name="Blood Angel" hidden="false" targetId="e39c-0852-74f1-402d" primary="false"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="88c5-6561-2c84-46f1" name="Furioso Dreadnought (IA)" hidden="false" collective="false" import="true" targetId="8ae8-dc88-bee4-5350" type="selectionEntry">
@@ -33,7 +33,7 @@
       </infoLinks>
       <categoryLinks>
         <categoryLink id="69f9-774c-2975-b546" name="Death Company" hidden="false" targetId="4663-cb6b-fa64-6b84" primary="false"/>
-        <categoryLink id="ecc0-5ef4-25cc-3a9e" name="Blood Angel" hidden="false" targetId="a527-734f-2081-58cd" primary="false"/>
+        <categoryLink id="ecc0-5ef4-25cc-3a9e" name="Blood Angel" hidden="false" targetId="e39c-0852-74f1-402d" primary="false"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="46ae-e6a2-78d5-e6d3" name="Venerable Dreadnought (IA)" hidden="false" collective="false" import="true" targetId="784e-79ec-558e-26ee" type="selectionEntry">
@@ -53,7 +53,7 @@
       </infoLinks>
       <categoryLinks>
         <categoryLink id="dc1c-e679-ee10-3f6d" name="Death Company" hidden="false" targetId="4663-cb6b-fa64-6b84" primary="false"/>
-        <categoryLink id="cd3b-3c5c-8dbe-2b91" name="Blood Angel" hidden="false" targetId="a527-734f-2081-58cd" primary="false"/>
+        <categoryLink id="cd3b-3c5c-8dbe-2b91" name="Blood Angel" hidden="false" targetId="e39c-0852-74f1-402d" primary="false"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="5e45-3aac-069a-1f0a" name="Assault Squad" hidden="false" collective="false" import="true" targetId="6f82-235d-a765-6ab6" type="selectionEntry">
@@ -61,9 +61,9 @@
         <infoLink id="546a-6953-256a-f81b" name="Death Company Special Rules" hidden="false" targetId="71bf-c6ac-56a8-9599" type="infoGroup"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="8523-63b2-6b0c-8781" name="Blood Angel" hidden="false" targetId="a527-734f-2081-58cd" primary="false"/>
+        <categoryLink id="8523-63b2-6b0c-8781" name="Blood Angel" hidden="false" targetId="e39c-0852-74f1-402d" primary="false"/>
         <categoryLink id="65bd-f71f-f902-b934" name="Death Company" hidden="false" targetId="4663-cb6b-fa64-6b84" primary="false"/>
-        <categoryLink id="30ef-6640-ddeb-f45d" name="New CategoryLink" hidden="false" targetId="34e2-d53c-28ab-44cf" primary="true"/>
+        <categoryLink id="30ef-6640-ddeb-f45d" name="New CategoryLink" hidden="false" targetId="11cf-dc94-5c14-2c2a" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="82c6-75cb-c6b7-b270" name="Attack Bike Squadron" hidden="false" collective="false" import="true" targetId="26b2-8587-e170-87ee" type="selectionEntry">
@@ -71,8 +71,8 @@
         <infoLink id="9821-43c3-daa8-adbc" name="Death Company Special Rules" hidden="false" targetId="71bf-c6ac-56a8-9599" type="infoGroup"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="5bbd-3178-1f13-b408" name="New CategoryLink" hidden="false" targetId="34e2-d53c-28ab-44cf" primary="true"/>
-        <categoryLink id="24c3-8b81-2aea-da45" name="Blood Angel" hidden="false" targetId="a527-734f-2081-58cd" primary="false"/>
+        <categoryLink id="5bbd-3178-1f13-b408" name="New CategoryLink" hidden="false" targetId="11cf-dc94-5c14-2c2a" primary="true"/>
+        <categoryLink id="24c3-8b81-2aea-da45" name="Blood Angel" hidden="false" targetId="e39c-0852-74f1-402d" primary="false"/>
         <categoryLink id="fd48-a454-7129-c838" name="Death Company" hidden="false" targetId="4663-cb6b-fa64-6b84" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -81,8 +81,8 @@
         <infoLink id="1232-28f8-379d-596d" name="Death Company Special Rules" hidden="false" targetId="71bf-c6ac-56a8-9599" type="infoGroup"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="c405-5079-87a4-2c8b" name="New CategoryLink" hidden="false" targetId="34e2-d53c-28ab-44cf" primary="true"/>
-        <categoryLink id="1d5c-ca68-845d-a874" name="Blood Angel" hidden="false" targetId="a527-734f-2081-58cd" primary="false"/>
+        <categoryLink id="c405-5079-87a4-2c8b" name="New CategoryLink" hidden="false" targetId="11cf-dc94-5c14-2c2a" primary="true"/>
+        <categoryLink id="1d5c-ca68-845d-a874" name="Blood Angel" hidden="false" targetId="e39c-0852-74f1-402d" primary="false"/>
         <categoryLink id="2a17-91ef-10a2-821b" name="Death Company" hidden="false" targetId="4663-cb6b-fa64-6b84" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -91,7 +91,7 @@
         <infoLink id="a5d6-31bd-6e87-7195" name="Death Company Special Rules" hidden="false" targetId="71bf-c6ac-56a8-9599" type="infoGroup"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="411a-4174-449c-df96" name="Blood Angel" hidden="false" targetId="a527-734f-2081-58cd" primary="false"/>
+        <categoryLink id="411a-4174-449c-df96" name="Blood Angel" hidden="false" targetId="e39c-0852-74f1-402d" primary="false"/>
         <categoryLink id="f1ea-d7b8-0bd9-8024" name="Death Company" hidden="false" targetId="4663-cb6b-fa64-6b84" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -100,7 +100,7 @@
         <infoLink id="68d2-5f66-7ede-2af3" name="Death Company Special Rules" hidden="false" targetId="71bf-c6ac-56a8-9599" type="infoGroup"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="eaaf-d37e-cbe8-4411" name="Blood Angel" hidden="false" targetId="a527-734f-2081-58cd" primary="false"/>
+        <categoryLink id="eaaf-d37e-cbe8-4411" name="Blood Angel" hidden="false" targetId="e39c-0852-74f1-402d" primary="false"/>
         <categoryLink id="534e-3bce-7185-6444" name="Death Company" hidden="false" targetId="4663-cb6b-fa64-6b84" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -109,7 +109,7 @@
         <infoLink id="2ab9-7024-7b96-679d" name="Death Company Special Rules" hidden="false" targetId="71bf-c6ac-56a8-9599" type="infoGroup"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="0a96-e333-98e3-4a2e" name="Blood Angel" hidden="false" targetId="a527-734f-2081-58cd" primary="false"/>
+        <categoryLink id="0a96-e333-98e3-4a2e" name="Blood Angel" hidden="false" targetId="e39c-0852-74f1-402d" primary="false"/>
         <categoryLink id="625f-ba39-6af1-46a0" name="Death Company" hidden="false" targetId="4663-cb6b-fa64-6b84" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -118,7 +118,7 @@
         <infoLink id="e6e5-171a-ddc8-559d" name="Death Company Special Rules" hidden="false" targetId="71bf-c6ac-56a8-9599" type="infoGroup"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="51e4-0088-3e8d-e908" name="Blood Angel" hidden="false" targetId="a527-734f-2081-58cd" primary="false"/>
+        <categoryLink id="51e4-0088-3e8d-e908" name="Blood Angel" hidden="false" targetId="e39c-0852-74f1-402d" primary="false"/>
         <categoryLink id="288c-b116-95f7-a605" name="Death Company" hidden="false" targetId="4663-cb6b-fa64-6b84" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -127,7 +127,7 @@
         <infoLink id="ee0f-9b57-1ad1-9b29" name="Death Company Special Rules" hidden="false" targetId="71bf-c6ac-56a8-9599" type="infoGroup"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="7b7b-88c9-ffb5-3a61" name="Blood Angel" hidden="false" targetId="a527-734f-2081-58cd" primary="false"/>
+        <categoryLink id="7b7b-88c9-ffb5-3a61" name="Blood Angel" hidden="false" targetId="e39c-0852-74f1-402d" primary="false"/>
         <categoryLink id="6b19-5380-ddd8-f427" name="Death Company" hidden="false" targetId="4663-cb6b-fa64-6b84" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -136,7 +136,7 @@
         <infoLink id="ba83-de02-5e39-7be7" name="Death Company Special Rules" hidden="false" targetId="71bf-c6ac-56a8-9599" type="infoGroup"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="6125-2229-579d-7cf0" name="Blood Angel" hidden="false" targetId="a527-734f-2081-58cd" primary="false"/>
+        <categoryLink id="6125-2229-579d-7cf0" name="Blood Angel" hidden="false" targetId="e39c-0852-74f1-402d" primary="false"/>
         <categoryLink id="e9e0-761e-b610-ee7f" name="Death Company" hidden="false" targetId="4663-cb6b-fa64-6b84" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -145,7 +145,7 @@
         <infoLink id="3908-36c3-93bc-897b" name="Death Company Special Rules" hidden="false" targetId="71bf-c6ac-56a8-9599" type="infoGroup"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="574d-c77e-bc1b-03e3" name="Blood Angel" hidden="false" targetId="a527-734f-2081-58cd" primary="false"/>
+        <categoryLink id="574d-c77e-bc1b-03e3" name="Blood Angel" hidden="false" targetId="e39c-0852-74f1-402d" primary="false"/>
         <categoryLink id="0da1-d5b3-e0d2-2ac8" name="Death Company" hidden="false" targetId="4663-cb6b-fa64-6b84" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -154,7 +154,7 @@
         <infoLink id="5fde-86b7-3f7d-d840" name="Death Company Special Rules" hidden="false" targetId="71bf-c6ac-56a8-9599" type="infoGroup"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="2405-6eb8-5d24-48c6" name="Blood Angel" hidden="false" targetId="a527-734f-2081-58cd" primary="false"/>
+        <categoryLink id="2405-6eb8-5d24-48c6" name="Blood Angel" hidden="false" targetId="e39c-0852-74f1-402d" primary="false"/>
         <categoryLink id="12ed-60b1-163e-082b" name="Death Company" hidden="false" targetId="4663-cb6b-fa64-6b84" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -163,7 +163,7 @@
         <infoLink id="fe9e-4ccc-2148-7606" name="Death Company Special Rules" hidden="false" targetId="71bf-c6ac-56a8-9599" type="infoGroup"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="544a-efd3-e215-55f6" name="Blood Angel" hidden="false" targetId="a527-734f-2081-58cd" primary="false"/>
+        <categoryLink id="544a-efd3-e215-55f6" name="Blood Angel" hidden="false" targetId="e39c-0852-74f1-402d" primary="false"/>
         <categoryLink id="035c-b736-a136-b97b" name="Death Company" hidden="false" targetId="4663-cb6b-fa64-6b84" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -172,7 +172,7 @@
         <infoLink id="e8ee-019f-4754-415a" name="Death Company Special Rules" hidden="false" targetId="71bf-c6ac-56a8-9599" type="infoGroup"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="7425-379c-b1c2-b85e" name="Blood Angel" hidden="false" targetId="a527-734f-2081-58cd" primary="false"/>
+        <categoryLink id="7425-379c-b1c2-b85e" name="Blood Angel" hidden="false" targetId="e39c-0852-74f1-402d" primary="false"/>
         <categoryLink id="73e7-a2f6-1e79-2a73" name="Death Company" hidden="false" targetId="4663-cb6b-fa64-6b84" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -184,7 +184,7 @@
         <infoLink id="41dd-e65f-9d5f-f5e8" name="Death Company Special Rules" hidden="false" targetId="71bf-c6ac-56a8-9599" type="infoGroup"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="1513-4fd1-c470-3007" name="Blood Angel" hidden="false" targetId="a527-734f-2081-58cd" primary="false"/>
+        <categoryLink id="1513-4fd1-c470-3007" name="Blood Angel" hidden="false" targetId="e39c-0852-74f1-402d" primary="false"/>
         <categoryLink id="963a-d536-19c4-7022" name="Death Company" hidden="false" targetId="4663-cb6b-fa64-6b84" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -193,7 +193,7 @@
         <infoLink id="d452-cfb0-d4d5-8912" name="Death Company Special Rules" hidden="false" targetId="71bf-c6ac-56a8-9599" type="infoGroup"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="e019-145d-ebe3-b98c" name="Blood Angel" hidden="false" targetId="a527-734f-2081-58cd" primary="false"/>
+        <categoryLink id="e019-145d-ebe3-b98c" name="Blood Angel" hidden="false" targetId="e39c-0852-74f1-402d" primary="false"/>
         <categoryLink id="4373-b7b6-e5a1-2c5d" name="Death Company" hidden="false" targetId="4663-cb6b-fa64-6b84" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -202,7 +202,7 @@
         <infoLink id="d4b7-1903-412b-380d" name="Death Company Special Rules" hidden="false" targetId="71bf-c6ac-56a8-9599" type="infoGroup"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="2144-3322-99a6-8438" name="Blood Angel" hidden="false" targetId="a527-734f-2081-58cd" primary="false"/>
+        <categoryLink id="2144-3322-99a6-8438" name="Blood Angel" hidden="false" targetId="e39c-0852-74f1-402d" primary="false"/>
         <categoryLink id="c857-2c41-64e6-78b7" name="Death Company" hidden="false" targetId="4663-cb6b-fa64-6b84" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -211,7 +211,7 @@
         <infoLink id="6a20-c779-a169-8e8e" name="Death Company Special Rules" hidden="false" targetId="71bf-c6ac-56a8-9599" type="infoGroup"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="1d78-e723-c642-c8d3" name="Blood Angel" hidden="false" targetId="a527-734f-2081-58cd" primary="false"/>
+        <categoryLink id="1d78-e723-c642-c8d3" name="Blood Angel" hidden="false" targetId="e39c-0852-74f1-402d" primary="false"/>
         <categoryLink id="8d5f-c63d-9627-ab20" name="Death Company" hidden="false" targetId="4663-cb6b-fa64-6b84" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -220,13 +220,13 @@
         <infoLink id="61e0-ac01-e26a-a980" name="Death Company Special Rules" hidden="false" targetId="71bf-c6ac-56a8-9599" type="infoGroup"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="6dd3-eefa-1bcc-f587" name="Blood Angel" hidden="false" targetId="a527-734f-2081-58cd" primary="false"/>
+        <categoryLink id="6dd3-eefa-1bcc-f587" name="Blood Angel" hidden="false" targetId="e39c-0852-74f1-402d" primary="false"/>
         <categoryLink id="14d3-4392-aae6-9d1e" name="Death Company" hidden="false" targetId="4663-cb6b-fa64-6b84" primary="false"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="f061-d644-336c-4652" name="Brother Captain Tycho (Death Company)" hidden="false" collective="false" import="true" targetId="f974-9355-4ddd-ccb5" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="a555-2987-f53c-46eb" name="New CategoryLink" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="a555-2987-f53c-46eb" name="New CategoryLink" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
         <categoryLink id="444a-67b6-52d8-9125" name="Death Company" hidden="false" targetId="4663-cb6b-fa64-6b84" primary="false"/>
       </categoryLinks>
     </entryLink>
@@ -235,7 +235,7 @@
         <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b56b-0871-9008-1e8c" type="max"/>
       </constraints>
       <categoryLinks>
-        <categoryLink id="1741-87de-5992-f397" name="New CategoryLink" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="1741-87de-5992-f397" name="New CategoryLink" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
       </categoryLinks>
     </entryLink>
   </entryLinks>

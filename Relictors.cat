@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="7544-74e5-062d-4668" name="Relictors (White Dwarf 281)" gameSystemId="96e2-b781-50d7-3d18" gameSystemRevision="16" revision="2" battleScribeVersion="2.03" publicationId="267e-a57c-ba7a-1ad1" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="7544-74e5-062d-4668" name="Relictors (White Dwarf 281)" gameSystemId="sys-b41a-8226-286b-0dea" gameSystemRevision="7" revision="2" battleScribeVersion="2.03" publicationId="267e-a57c-ba7a-1ad1" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink type="catalogue" name="Space Marines (1999)" id="a422-bc5e-0d3e-c613" targetId="9d6b-d195-877e-09cb" importRootEntries="false"/>
   </catalogueLinks>
@@ -11,7 +11,7 @@
     </entryLink>
     <entryLink import="true" name="Attack Bike Squadron" hidden="false" id="033f-ffba-7b44-2769" collective="false" targetId="26b2-8587-e170-87ee" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Fast Attack" hidden="false" id="b0c7-adf9-256b-3f54" targetId="34e2-d53c-28ab-44cf" primary="true"/>
+        <categoryLink name="Fast Attack" hidden="false" id="b0c7-adf9-256b-3f54" targetId="11cf-dc94-5c14-2c2a" primary="true"/>
         <categoryLink targetId="71f1-cbf9-c4ed-47ac" id="a0d9-9a2b-3daf-aeed" primary="false" name="Relictor"/>
       </categoryLinks>
     </entryLink>
@@ -22,7 +22,7 @@
     </entryLink>
     <entryLink import="true" name="Bike Squadron" hidden="false" id="c800-d5f8-d380-c56c" collective="false" targetId="b866-0628-5964-334c" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Fast Attack" hidden="false" id="0067-9d0b-4cf0-dd8c" targetId="34e2-d53c-28ab-44cf" primary="true"/>
+        <categoryLink name="Fast Attack" hidden="false" id="0067-9d0b-4cf0-dd8c" targetId="11cf-dc94-5c14-2c2a" primary="true"/>
         <categoryLink targetId="71f1-cbf9-c4ed-47ac" id="6494-533a-bf37-7345" primary="false" name="Relictor"/>
       </categoryLinks>
     </entryLink>
@@ -57,7 +57,7 @@
         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b57c-3225-32ff-df79" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
       </constraints>
       <categoryLinks>
-        <categoryLink name="HQ" hidden="false" id="9f04-058a-645a-92e5" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink name="HQ" hidden="false" id="9f04-058a-645a-92e5" targetId="0d45-9523-cfd8-4efd" primary="true"/>
         <categoryLink targetId="71f1-cbf9-c4ed-47ac" id="6f30-3397-15fb-9003" primary="false" name="Relictor"/>
       </categoryLinks>
     </entryLink>
@@ -73,7 +73,7 @@
     </entryLink>
     <entryLink import="true" name="Dreadnought" hidden="false" id="1676-84b4-9227-26ce" collective="false" targetId="3f7e-ad94-b024-1a57" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Elites" hidden="false" id="12cc-d848-bd8a-129c" targetId="6d25-b346-c314-6911" primary="true"/>
+        <categoryLink name="Elites" hidden="false" id="12cc-d848-bd8a-129c" targetId="39ab-2bcd-49d1-cfef" primary="true"/>
         <categoryLink targetId="71f1-cbf9-c4ed-47ac" id="b3e5-f1cf-6c0c-73d7" primary="false" name="Relictor"/>
       </categoryLinks>
     </entryLink>
@@ -110,7 +110,7 @@
     </entryLink>
     <entryLink import="true" name="Land Raider" hidden="false" id="b198-cb70-ef25-205b" collective="false" targetId="0432-2db6-5eda-20d8" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Heavy Support" hidden="false" id="15ef-1243-da3b-7da5" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink name="Heavy Support" hidden="false" id="15ef-1243-da3b-7da5" targetId="6a52-1951-5b0c-024e" primary="true"/>
         <categoryLink targetId="71f1-cbf9-c4ed-47ac" id="9cdf-9382-fd76-b00a" primary="false" name="Relictor"/>
       </categoryLinks>
     </entryLink>
@@ -234,7 +234,7 @@
         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4e52-cdb2-5967-f90a" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
       </constraints>
       <categoryLinks>
-        <categoryLink name="Heavy Support" hidden="false" id="a45d-fe84-face-5ffb" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink name="Heavy Support" hidden="false" id="a45d-fe84-face-5ffb" targetId="6a52-1951-5b0c-024e" primary="true"/>
         <categoryLink targetId="71f1-cbf9-c4ed-47ac" id="af67-fc96-5f85-efb7" primary="false" name="Relictor"/>
       </categoryLinks>
     </entryLink>
@@ -297,7 +297,7 @@
         <constraint type="max" value="1" field="selections" scope="force" shared="true" id="260d-d997-0a95-24ea" includeChildSelections="true"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
       </costs>
       <rules>
         <rule name="Relictor Daemon Weapon" id="a45e-3bfa-3578-c0e2" hidden="false">

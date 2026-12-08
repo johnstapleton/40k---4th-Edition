@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Dark Eldar (2001)" id="c1aa-7a7a-4831-e6fb" battleScribeVersion="2.03" gameSystemId="96e2-b781-50d7-3d18" gameSystemRevision="16" library="false" revision="12" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Dark Eldar (2001)" id="c1aa-7a7a-4831-e6fb" battleScribeVersion="2.03" gameSystemId="sys-b41a-8226-286b-0dea" gameSystemRevision="7" library="false" revision="12" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <entryLinks>
     <entryLink name="Archon Lord" id="a236-2a94-733b-317a" collective="false" hidden="false" import="true" targetId="7a61-a52d-11c2-0a92" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="HQ" id="3711-8d9b-3754-38fa" hidden="false" primary="true" targetId="a8a7-7a4b-5f7e-2138"/>
+        <categoryLink name="HQ" id="3711-8d9b-3754-38fa" hidden="false" primary="true" targetId="0d45-9523-cfd8-4efd"/>
       </categoryLinks>
     </entryLink>
     <entryLink name="Dracon Lord" id="5e5e-1797-9937-dc9b" collective="false" hidden="false" import="true" targetId="ca59-9bd6-bd62-fd74" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="HQ" id="c055-919d-7585-48cd" hidden="false" primary="true" targetId="a8a7-7a4b-5f7e-2138"/>
+        <categoryLink name="HQ" id="c055-919d-7585-48cd" hidden="false" primary="true" targetId="0d45-9523-cfd8-4efd"/>
       </categoryLinks>
     </entryLink>
     <entryLink name="Wych Dracite" id="fd8c-d5d1-93cd-802c" collective="false" hidden="false" import="true" targetId="1807-7f0f-8101-7ef9" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="HQ" id="2d77-4340-cb0c-4b63" hidden="false" primary="true" targetId="a8a7-7a4b-5f7e-2138"/>
+        <categoryLink name="HQ" id="2d77-4340-cb0c-4b63" hidden="false" primary="true" targetId="0d45-9523-cfd8-4efd"/>
       </categoryLinks>
       <constraints>
         <constraint id="e515-5d7f-de38-2f20" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
@@ -21,24 +21,24 @@
       <modifiers>
         <modifier field="e515-5d7f-de38-2f20" type="set" value="0">
           <conditions>
-            <condition childId="a8a7-7a4b-5f7e-2138" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="lessThan" value="2"/>
+            <condition childId="0d45-9523-cfd8-4efd" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="lessThan" value="2"/>
           </conditions>
         </modifier>
       </modifiers>
     </entryLink>
     <entryLink name="Wyches" id="64f3-d216-9ab3-dc49" collective="false" hidden="false" import="true" targetId="0486-b755-c746-6b1d" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Elites" id="7cab-eb11-065b-ca8b" hidden="false" primary="true" targetId="6d25-b346-c314-6911"/>
+        <categoryLink name="Elites" id="7cab-eb11-065b-ca8b" hidden="false" primary="true" targetId="39ab-2bcd-49d1-cfef"/>
       </categoryLinks>
     </entryLink>
     <entryLink name="Grotesques" id="21b6-bfa9-7f66-f766" collective="false" hidden="false" import="true" targetId="e8cb-12c6-d071-65aa" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Elites" id="24dd-9851-c359-a3a2" hidden="false" primary="true" targetId="6d25-b346-c314-6911"/>
+        <categoryLink name="Elites" id="24dd-9851-c359-a3a2" hidden="false" primary="true" targetId="39ab-2bcd-49d1-cfef"/>
       </categoryLinks>
     </entryLink>
     <entryLink name="Warp Beast Pack" id="6701-99c5-27ae-4eaa" collective="false" hidden="false" import="true" targetId="9d23-3c32-3e72-68bf" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Elites" id="2aaa-23f2-2e2d-b307" hidden="false" primary="true" targetId="6d25-b346-c314-6911"/>
+        <categoryLink name="Elites" id="2aaa-23f2-2e2d-b307" hidden="false" primary="true" targetId="39ab-2bcd-49d1-cfef"/>
       </categoryLinks>
       <constraints>
         <constraint id="2c2b-f4c8-4bbe-d7b1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="1"/>
@@ -46,82 +46,82 @@
     </entryLink>
     <entryLink name="Dark Eldar Scourges" id="d65a-a544-3efd-623d" collective="false" hidden="false" import="true" targetId="3609-d55b-7004-f5b7" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Heavy Support" id="a39c-3b25-2779-9218" hidden="false" primary="true" targetId="aacb-8a81-62c0-3db8"/>
+        <categoryLink name="Heavy Support" id="a39c-3b25-2779-9218" hidden="false" primary="true" targetId="6a52-1951-5b0c-024e"/>
       </categoryLinks>
     </entryLink>
     <entryLink name="Haemonculus" id="b4ba-d72b-c4fe-ea2f" collective="false" hidden="false" import="true" targetId="ee01-17f7-2e54-3f2e" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="HQ" id="7622-b4c8-3938-16b4" hidden="false" primary="true" targetId="a8a7-7a4b-5f7e-2138"/>
+        <categoryLink name="HQ" id="7622-b4c8-3938-16b4" hidden="false" primary="true" targetId="0d45-9523-cfd8-4efd"/>
       </categoryLinks>
     </entryLink>
     <entryLink name="Hellions" id="b6aa-b3e8-dd6f-dfce" collective="false" hidden="false" import="true" targetId="f73e-f2f6-1774-94ca" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Fast Attack" id="c97a-34e0-3271-575a" hidden="false" primary="true" targetId="34e2-d53c-28ab-44cf"/>
+        <categoryLink name="Fast Attack" id="c97a-34e0-3271-575a" hidden="false" primary="true" targetId="11cf-dc94-5c14-2c2a"/>
       </categoryLinks>
     </entryLink>
     <entryLink name="Mandrakes" id="5085-42cd-90df-9255" collective="false" hidden="false" import="true" targetId="2aaa-5105-fcf0-2282" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Elites" id="4424-6465-59a7-5a0a" hidden="false" primary="true" targetId="6d25-b346-c314-6911"/>
+        <categoryLink name="Elites" id="4424-6465-59a7-5a0a" hidden="false" primary="true" targetId="39ab-2bcd-49d1-cfef"/>
       </categoryLinks>
     </entryLink>
     <entryLink name="Raider Squad" id="f5d6-d3d0-4020-cdaf" collective="false" hidden="false" import="true" targetId="db69-fd2e-b675-38ce" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Troops" id="15cc-445d-85e0-3149" hidden="false" primary="true" targetId="0ef5-5056-d52e-3cfd"/>
+        <categoryLink name="Troops" id="15cc-445d-85e0-3149" hidden="false" primary="true" targetId="23e2-2a28-50f4-a3c1"/>
       </categoryLinks>
     </entryLink>
     <entryLink name="Venom Squad" id="venom-squad-entry-001" collective="false" hidden="true" import="true" targetId="venom-squad-001" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Troops" id="venom-squad-troops-001" hidden="false" primary="true" targetId="0ef5-5056-d52e-3cfd"/>
+        <categoryLink name="Troops" id="venom-squad-troops-001" hidden="false" primary="true" targetId="23e2-2a28-50f4-a3c1"/>
       </categoryLinks>
     </entryLink>
     <entryLink name="Ravager" id="e94b-73eb-bdc7-d6f8" collective="false" hidden="false" import="true" targetId="349f-55e3-aa81-cbce" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Heavy Support" id="7e4e-b320-25b9-254a" hidden="false" primary="true" targetId="aacb-8a81-62c0-3db8"/>
+        <categoryLink name="Heavy Support" id="7e4e-b320-25b9-254a" hidden="false" primary="true" targetId="6a52-1951-5b0c-024e"/>
       </categoryLinks>
     </entryLink>
     <entryLink name="Reaver Jetbike Squad" id="f6f7-7b7d-977c-9ee5" collective="false" hidden="false" import="true" targetId="89d0-b76f-819a-ffc8" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Fast Attack" id="18de-58bf-bfeb-3e37" hidden="false" primary="true" targetId="34e2-d53c-28ab-44cf"/>
+        <categoryLink name="Fast Attack" id="18de-58bf-bfeb-3e37" hidden="false" primary="true" targetId="11cf-dc94-5c14-2c2a"/>
       </categoryLinks>
     </entryLink>
     <entryLink name="Talos" id="fa25-c24f-b800-04ea" collective="false" hidden="false" import="true" targetId="2755-50a2-cad5-37ea" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Heavy Support" id="1fc7-80e5-e988-fb24" hidden="false" primary="true" targetId="aacb-8a81-62c0-3db8"/>
+        <categoryLink name="Heavy Support" id="1fc7-80e5-e988-fb24" hidden="false" primary="true" targetId="6a52-1951-5b0c-024e"/>
       </categoryLinks>
     </entryLink>
     <entryLink name="Warrior Squad" id="be8b-4d5c-1e22-e2a9" collective="false" hidden="false" import="true" targetId="90b0-c1c3-0eb5-5751" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Troops" id="e893-a313-449d-50f2" hidden="false" primary="true" targetId="0ef5-5056-d52e-3cfd"/>
+        <categoryLink name="Troops" id="e893-a313-449d-50f2" hidden="false" primary="true" targetId="23e2-2a28-50f4-a3c1"/>
       </categoryLinks>
     </entryLink>
     <entryLink name="Decapitator" id="c943-6e8a-531f-ce72" collective="false" hidden="false" import="true" targetId="1e2f-7759-ebec-f774" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="HQ" id="2d05-cafe-aa93-b26a" hidden="false" primary="true" targetId="a8a7-7a4b-5f7e-2138"/>
+        <categoryLink name="HQ" id="2d05-cafe-aa93-b26a" hidden="false" primary="true" targetId="0d45-9523-cfd8-4efd"/>
       </categoryLinks>
     </entryLink>
     <entryLink name="Urien Rakarth" id="dc8c-cfac-30f7-e22a" collective="false" hidden="false" import="true" targetId="f65f-1eb2-82e4-a947" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="HQ" id="5cfb-9eb7-3968-12be" hidden="false" primary="true" targetId="a8a7-7a4b-5f7e-2138"/>
+        <categoryLink name="HQ" id="5cfb-9eb7-3968-12be" hidden="false" primary="true" targetId="0d45-9523-cfd8-4efd"/>
       </categoryLinks>
     </entryLink>
     <entryLink name="Kruellagh" id="0102-e582-22a1-e581" collective="false" hidden="false" import="true" targetId="28bb-2ff2-0f7f-da5b" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="HQ" id="a31f-49bb-6ad8-8d6e" hidden="false" primary="true" targetId="a8a7-7a4b-5f7e-2138"/>
+        <categoryLink name="HQ" id="a31f-49bb-6ad8-8d6e" hidden="false" primary="true" targetId="0d45-9523-cfd8-4efd"/>
       </categoryLinks>
     </entryLink>
     <entryLink name="Asdrubael Vect" id="32d6-5fd0-c6b1-0d50" collective="false" hidden="false" import="true" targetId="e8e8-6964-113f-e463" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="HQ" id="b2ee-9333-a2f7-5430" hidden="false" primary="true" targetId="a8a7-7a4b-5f7e-2138"/>
+        <categoryLink name="HQ" id="b2ee-9333-a2f7-5430" hidden="false" primary="true" targetId="0d45-9523-cfd8-4efd"/>
       </categoryLinks>
     </entryLink>
     <entryLink name="Razorwing (IA)" id="0665-7ae1-dd05-2467" collective="false" hidden="false" import="true" targetId="de47-545a-8669-8f10" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Heavy Support" id="23e2-185e-0818-6f42" hidden="false" primary="true" targetId="aacb-8a81-62c0-3db8"/>
+        <categoryLink name="Heavy Support" id="23e2-185e-0818-6f42" hidden="false" primary="true" targetId="6a52-1951-5b0c-024e"/>
       </categoryLinks>
     </entryLink>
     <entryLink name="Raven (IA)" id="fc29-36de-1527-594e" collective="false" hidden="false" import="true" targetId="9e22-6546-2603-ccc1" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Heavy Support" id="621e-787b-6036-c20d" hidden="false" primary="true" targetId="aacb-8a81-62c0-3db8"/>
+        <categoryLink name="Heavy Support" id="621e-787b-6036-c20d" hidden="false" primary="true" targetId="6a52-1951-5b0c-024e"/>
       </categoryLinks>
     </entryLink>
   </entryLinks>
@@ -795,7 +795,7 @@ f) +1 Attack</description>
         <constraint id="6547-45ba-ff55-98ab" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="60"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="60"/>
       </costs>
       <entryLinks>
         <entryLink name="Dark Eldar Armory" id="d458-567e-c8ac-2ce1" collective="false" hidden="false" import="true" sortIndex="1" targetId="cc28-fd8b-3aad-f42f" type="selectionEntryGroup"/>
@@ -828,7 +828,7 @@ f) +1 Attack</description>
         <constraint id="6235-6afa-2e1b-2354" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="70"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="70"/>
       </costs>
       <entryLinks>
         <entryLink name="Dark Eldar Armory" id="10f8-408f-c5cd-7157" collective="false" hidden="false" import="true" sortIndex="1" targetId="cc28-fd8b-3aad-f42f" type="selectionEntryGroup"/>
@@ -860,7 +860,7 @@ f) +1 Attack</description>
         <categoryLink name="Infantry" id="1b9a-0c7f-1ebe-6b80" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
       </costs>
       <entryLinks>
         <entryLink name="Dark Eldar Armory" id="d073-578b-2df9-546d" collective="false" hidden="false" import="true" sortIndex="1" targetId="cc28-fd8b-3aad-f42f" type="selectionEntryGroup"/>
@@ -877,7 +877,7 @@ f) +1 Attack</description>
         <categoryLink name="Infantry" id="02d5-6e49-0e47-78a8" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="45"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="45"/>
       </costs>
       <entryLinks>
         <entryLink name="Dark Eldar Armory" id="d094-5d4e-e21f-792c" collective="false" hidden="false" import="true" sortIndex="1" targetId="cc28-fd8b-3aad-f42f" type="selectionEntryGroup"/>
@@ -894,7 +894,7 @@ f) +1 Attack</description>
         <categoryLink name="Infantry" id="befc-afb6-8549-d794" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <entryLinks>
         <entryLink name="Raider" id="d3db-acd0-896c-cb43" collective="false" hidden="false" import="true" sortIndex="5" targetId="719b-61b0-b347-5f41" type="selectionEntry">
@@ -902,7 +902,7 @@ f) +1 Attack</description>
             <constraint id="9dc6-0e1f-9fcb-dffd" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="55"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="55"/>
           </costs>
           <modifiers>
             <modifier field="9dc6-0e1f-9fcb-dffd" type="set" value="0">
@@ -935,7 +935,7 @@ f) +1 Attack</description>
             <constraint id="venom-constraint" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="55"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="55"/>
           </costs>
         </entryLink>
       </entryLinks>
@@ -952,8 +952,8 @@ f) +1 Attack</description>
             </conditionGroup>
           </conditionGroups>
           <modifiers>
-            <modifier field="category" type="remove" value="6d25-b346-c314-6911"/>
-            <modifier field="category" type="set-primary" value="0ef5-5056-d52e-3cfd"/>
+            <modifier field="category" type="remove" value="39ab-2bcd-49d1-cfef"/>
+            <modifier field="category" type="set-primary" value="23e2-2a28-50f4-a3c1"/>
           </modifiers>
         </modifierGroup>
       </modifierGroups>
@@ -963,13 +963,13 @@ f) +1 Attack</description>
             <constraint id="4019-75d7-f02b-eba0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
           <infoLinks>
             <infoLink name="Plasma Grenades" id="fc5d-b7df-97d5-7150" hidden="false" targetId="a1a0-7026-df47-1b84" type="profile"/>
           </infoLinks>
           <modifiers>
-            <modifier field="4ed5-2f92-9abc-2870" type="increment" value="1">
+            <modifier field="4deb-313d-6685-f48b" type="increment" value="1">
               <repeats>
                 <repeat childId="6e5a-782b-dac7-e0a4" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
               </repeats>
@@ -986,13 +986,13 @@ f) +1 Attack</description>
             <constraint id="1f65-0630-1f4e-bc3e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
           <infoLinks>
             <infoLink name="Wych Weapons" id="3336-5a25-0f25-96f4" hidden="false" targetId="3aeb-238c-16c3-8ffe" type="rule"/>
           </infoLinks>
           <modifiers>
-            <modifier field="4ed5-2f92-9abc-2870" type="increment" value="1">
+            <modifier field="4deb-313d-6685-f48b" type="increment" value="1">
               <repeats>
                 <repeat childId="6e5a-782b-dac7-e0a4" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
               </repeats>
@@ -1004,13 +1004,13 @@ f) +1 Attack</description>
             <constraint id="a7ed-38e3-c1a7-bde3" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
           <infoLinks>
             <infoLink name="Haywire Grenades" id="e483-3f32-499e-10fe" hidden="false" targetId="b01a-6da1-2166-d3e6" type="profile"/>
           </infoLinks>
           <modifiers>
-            <modifier field="4ed5-2f92-9abc-2870" type="increment" value="4">
+            <modifier field="4deb-313d-6685-f48b" type="increment" value="4">
               <repeats>
                 <repeat childId="6e5a-782b-dac7-e0a4" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
               </repeats>
@@ -1036,7 +1036,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
           <selectionEntries>
             <selectionEntry name="Wyche" id="fbf6-bba2-c1fc-8ce0" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="12"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="12"/>
               </costs>
               <infoLinks>
                 <infoLink name="Wych" id="c294-28c7-71cd-65f3" hidden="false" targetId="687e-c201-eb6b-acb4" type="profile"/>
@@ -1050,7 +1050,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <constraint id="ceff-3fa9-fbb0-9bb2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
               <entryLinks>
                 <entryLink name="Dark Eldar Armory" id="a5d5-26a2-52ab-f61c" collective="false" hidden="false" import="true" targetId="cc28-fd8b-3aad-f42f" type="selectionEntryGroup"/>
@@ -1071,7 +1071,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
           <selectionEntries>
             <selectionEntry name="Shredder" id="5a04-81bd-db96-1947" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <infoLinks>
                 <infoLink name="Shredder" id="e19c-7727-4f45-62a6" hidden="false" targetId="f097-1dd4-942c-3206" type="profile"/>
@@ -1079,7 +1079,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             </selectionEntry>
             <selectionEntry name="Blaster" id="b316-bb96-c166-24e6" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
               <infoLinks>
                 <infoLink name="Blaster" id="ca78-07df-89ef-0236" hidden="false" targetId="c161-89b0-1ad0-f8d3" type="profile"/>
@@ -1094,7 +1094,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         <categoryLink name="Dedicated Transport" id="46eb-2139-dcda-ad82" hidden="false" primary="true" targetId="a090-a855-c7de-f5c3"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <infoLinks>
         <infoLink name="Raider" id="247b-26fb-fa67-0bd3" hidden="false" targetId="8b67-37e2-fb78-8cd4" type="profile"/>
@@ -1111,7 +1111,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
           <selectionEntries>
             <selectionEntry name="Dark Lance" id="cb7b-8fa1-89a5-7ba4" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
               </costs>
               <infoLinks>
                 <infoLink name="Dark Lance" id="3833-1489-3d48-4385" hidden="false" targetId="8fc4-ffbc-ce70-c5bf" type="profile"/>
@@ -1124,7 +1124,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             </selectionEntry>
             <selectionEntry name="Disintegrator" id="4aa5-8ea9-9558-9117" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
               <infoLinks>
                 <infoLink name="Disintegrator (Max)" id="06be-c171-f60e-a32d" hidden="false" targetId="8f79-d821-9c93-4ed3" type="profile"/>
@@ -1140,7 +1140,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <constraint id="c736-ba9e-dcd9-f0a2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
               <infoLinks>
                 <infoLink name="Horrorfex" id="09a1-7550-6371-1dfc" hidden="false" targetId="ea96-e125-5656-1812" type="rule"/>
@@ -1152,7 +1152,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <constraint id="7acd-da43-0099-2f9b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
               <infoLinks>
                 <infoLink name="Night Shield" id="d5ca-27d2-79c2-967d" hidden="false" targetId="68af-27a8-ee25-f9c7" type="rule"/>
@@ -1163,7 +1163,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <constraint id="363c-4052-26ce-6bcb" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
               <infoLinks>
                 <infoLink name="Scaling Nets" id="fcb8-18ca-4925-e5c6" hidden="false" targetId="43d3-5452-4de8-08b0" type="rule"/>
@@ -1186,7 +1186,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <constraint id="31c4-d576-cb36-df19" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
               <infoLinks>
                 <infoLink name="Screaming Jets" id="824a-9628-1da2-36cb" hidden="false" targetId="ec39-aa1f-18b4-5e7a" type="rule"/>
@@ -1198,7 +1198,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <constraint id="b16c-4451-ce5a-e18c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <infoLinks>
                 <infoLink name="Scythes" id="84fd-d184-8898-3207" hidden="false" targetId="bd24-a5b8-76ff-8e1a" type="rule"/>
@@ -1209,7 +1209,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <constraint id="7095-9ebc-23c2-39a1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
               <infoLinks>
                 <infoLink name="Slave Snares" id="604c-0094-aef3-6b3c" hidden="false" targetId="8d54-90f8-6fd1-c844" type="rule"/>
@@ -1220,7 +1220,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <constraint id="6836-d319-1034-3bf5" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <infoLinks>
                 <infoLink name="Torture Amp" id="6c38-543c-d626-17c2" hidden="false" targetId="1049-d869-68ff-2876" type="rule"/>
@@ -1231,7 +1231,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <constraint id="f270-10a8-7036-cc3b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <infoLinks>
                 <infoLink name="Trophy Racks" id="1f87-085a-c6b9-9163" hidden="false" targetId="50cc-9180-be3d-2d8f" type="rule"/>
@@ -1247,7 +1247,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         <categoryLink name="Infantry" id="8418-e4d6-afe9-5190" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <selectionEntries>
         <selectionEntry name="Haemonculus" id="3e5c-1be1-d304-a112" collapsible="true" collective="false" hidden="false" import="true" type="unit">
@@ -1256,7 +1256,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="c73f-433d-e86e-7485" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
           </costs>
           <entryLinks>
             <entryLink name="Dark Eldar Armory" id="eb6c-8760-5434-7450" collective="false" hidden="false" import="true" targetId="cc28-fd8b-3aad-f42f" type="selectionEntryGroup"/>
@@ -1273,7 +1273,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         <categoryLink name="Infantry" id="3869-3adf-dbe7-c3d2" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <entryLinks>
         <entryLink name="Raider" id="912b-7dbf-efaf-8d6b" collective="false" hidden="false" import="true" sortIndex="2" targetId="719b-61b0-b347-5f41" type="selectionEntry">
@@ -1281,7 +1281,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="984b-2539-afbf-df35" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="55"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="55"/>
           </costs>
           <modifiers>
             <modifier field="984b-2539-afbf-df35" type="set" value="0">
@@ -1299,7 +1299,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="2ac9-b723-79d4-eb3f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="10"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
           </costs>
           <infoLinks>
             <infoLink name="Grotesques" id="c4b7-360f-301d-bd64" hidden="false" targetId="761c-34de-9081-5991" type="profile"/>
@@ -1318,7 +1318,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         <constraint id="a4e9-dcfd-1271-3537" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="min" value="-1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <modifiers>
         <modifier field="a4e9-dcfd-1271-3537" type="set" value="1">
@@ -1334,7 +1334,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="0a4f-4e14-d8dd-a2ac" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="5"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
           </costs>
           <infoLinks>
             <infoLink name="Shadow-skinned" id="da91-5c75-23c2-56c8" hidden="false" targetId="382d-cc2a-0ce2-9041" type="rule"/>
@@ -1351,7 +1351,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         <categoryLink name="Infantry" id="73b7-a2a6-2520-dde5" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <selectionEntries>
         <selectionEntry name="Beastmaster" id="1d91-8354-0536-f3ff" collective="false" hidden="false" import="true" sortIndex="2" type="model">
@@ -1360,7 +1360,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="d4ed-d712-f319-ae87" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
           </costs>
           <infoLinks>
             <infoLink name="Beastmaster" id="b14e-ffd9-50ea-f49c" hidden="false" targetId="9ec6-4fb7-c333-9a7b" type="profile"/>
@@ -1375,7 +1375,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="230d-a1ab-ea95-45f2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="3"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="12"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="12"/>
           </costs>
           <infoLinks>
             <infoLink name="Warp Beast" id="b13e-103b-3acd-aa1e" hidden="false" targetId="a013-15cd-e634-bc0d" type="profile"/>
@@ -1389,7 +1389,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         <categoryLink name="Infantry" id="ef69-1848-cc44-7c2b" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <modifierGroups>
         <modifierGroup>
@@ -1401,8 +1401,8 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             </conditionGroup>
           </conditionGroups>
           <modifiers>
-            <modifier field="category" type="remove" value="0ef5-5056-d52e-3cfd"/>
-            <modifier field="category" type="set-primary" value="6d25-b346-c314-6911"/>
+            <modifier field="category" type="remove" value="23e2-2a28-50f4-a3c1"/>
+            <modifier field="category" type="set-primary" value="39ab-2bcd-49d1-cfef"/>
           </modifiers>
         </modifierGroup>
       </modifierGroups>
@@ -1415,7 +1415,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
           <selectionEntries>
             <selectionEntry name="Warrior" id="0d70-07c8-7771-827f" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="8"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="8"/>
               </costs>
               <infoLinks>
                 <infoLink name="Warrior" id="36ce-8c8a-2a28-0f48" hidden="false" targetId="cd5e-2c2b-9efa-5231" type="profile"/>
@@ -1427,7 +1427,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <constraint id="bedf-b4c7-f619-f59a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="14"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="14"/>
               </costs>
               <entryLinks>
                 <entryLink name="Dark Eldar Armory" id="b0db-5615-b40f-5d1f" collective="false" hidden="false" import="true" targetId="cc28-fd8b-3aad-f42f" type="selectionEntryGroup"/>
@@ -1443,7 +1443,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                   <selectionEntries>
                     <selectionEntry name="Splinter Rifle" id="7e64-8817-9ab9-69ed" collective="false" hidden="false" import="true" type="upgrade">
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
                       </costs>
                       <infoLinks>
                         <infoLink name="Splinter Rifle" id="652d-9faa-1e23-5d1f" hidden="false" targetId="7551-db77-f751-a050" type="profile"/>
@@ -1451,7 +1451,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                     </selectionEntry>
                     <selectionEntry name="Splinter Pistol and Close Combat Weapon" id="489c-741a-d9c0-661a" collective="false" hidden="false" import="true" type="upgrade">
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
                       </costs>
                       <infoLinks>
                         <infoLink name="Splinter Pistol" id="b13c-072c-4293-696d" hidden="false" targetId="2970-d6c7-ba60-1ed1" type="profile"/>
@@ -1471,7 +1471,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
           <selectionEntries>
             <selectionEntry name="Shredder" id="2424-23f0-f265-df76" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <infoLinks>
                 <infoLink name="Shredder" id="399a-1cc6-7462-cce5" hidden="false" targetId="f097-1dd4-942c-3206" type="profile"/>
@@ -1479,7 +1479,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             </selectionEntry>
             <selectionEntry name="Blaster" id="1ed3-1ab5-2b3b-48fd" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
               <infoLinks>
                 <infoLink name="Blaster" id="fdec-8b81-f802-b5f9" hidden="false" targetId="c161-89b0-1ad0-f8d3" type="profile"/>
@@ -1494,7 +1494,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
           <selectionEntries>
             <selectionEntry name="Dark Lance" id="75a7-9b9e-1598-b075" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <infoLinks>
                 <infoLink name="Dark Lance" id="e889-6ac1-2131-de1f" hidden="false" targetId="8fc4-ffbc-ce70-c5bf" type="profile"/>
@@ -1507,7 +1507,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             </selectionEntry>
             <selectionEntry name="Splinter Cannon" id="c2bb-59ab-8320-0a4c" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <infoLinks>
                 <infoLink name="Splinter Cannon" id="6b10-f6e1-db6d-2371" hidden="false" targetId="dc54-e209-b701-3881" type="profile"/>
@@ -1522,7 +1522,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         <categoryLink name="Infantry" id="eabc-5560-7b95-c814" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <entryLinks>
         <entryLink name="Raider" id="cac3-df86-ae88-3310" collective="false" hidden="false" import="true" sortIndex="3" targetId="719b-61b0-b347-5f41" type="selectionEntry">
@@ -1531,7 +1531,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="37d9-908f-0981-a4dc" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="55"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="55"/>
           </costs>
         </entryLink>
       </entryLinks>
@@ -1544,7 +1544,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
           <selectionEntries>
             <selectionEntry name="Warrior" id="3b83-136e-1445-c7e0" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="8"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="8"/>
               </costs>
               <infoLinks>
                 <infoLink name="Warrior" id="a3c6-94bf-f01e-ac1b" hidden="false" targetId="cd5e-2c2b-9efa-5231" type="profile"/>
@@ -1557,7 +1557,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <constraint id="f19a-aebf-2f12-7e18" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="14"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="14"/>
               </costs>
               <entryLinks>
                 <entryLink name="Dark Eldar Armory" id="8659-cb71-894c-5d8e" collective="false" hidden="false" import="true" targetId="cc28-fd8b-3aad-f42f" type="selectionEntryGroup"/>
@@ -1573,7 +1573,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                   <selectionEntries>
                     <selectionEntry name="Splinter Rifle" id="886f-571b-60c4-5534" collective="false" hidden="false" import="true" type="upgrade">
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
                       </costs>
                       <infoLinks>
                         <infoLink name="Splinter Rifle" id="62ec-6357-e16d-0944" hidden="false" targetId="7551-db77-f751-a050" type="profile"/>
@@ -1581,7 +1581,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                     </selectionEntry>
                     <selectionEntry name="Splinter Pistol and Close Combat Weapon" id="31b1-82e1-7244-6e9b" collective="false" hidden="false" import="true" type="upgrade">
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
                       </costs>
                       <infoLinks>
                         <infoLink name="Splinter Pistol" id="a5ea-1865-9348-883b" hidden="false" targetId="2970-d6c7-ba60-1ed1" type="profile"/>
@@ -1601,7 +1601,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
           <selectionEntries>
             <selectionEntry name="Shredder" id="b95c-ac66-394e-e263" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <infoLinks>
                 <infoLink name="Shredder" id="c125-e7b5-06ae-66c5" hidden="false" targetId="f097-1dd4-942c-3206" type="profile"/>
@@ -1609,7 +1609,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             </selectionEntry>
             <selectionEntry name="Blaster" id="7042-57db-0e73-3d06" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
               <infoLinks>
                 <infoLink name="Blaster" id="4c23-d1d6-0ce2-14c2" hidden="false" targetId="c161-89b0-1ad0-f8d3" type="profile"/>
@@ -1624,7 +1624,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
           <selectionEntries>
             <selectionEntry name="Dark Lance" id="c7f0-3679-7559-23b0" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <infoLinks>
                 <infoLink name="Dark Lance" id="a5d9-4688-e683-19bb" hidden="false" targetId="8fc4-ffbc-ce70-c5bf" type="profile"/>
@@ -1637,7 +1637,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             </selectionEntry>
             <selectionEntry name="Splinter Cannon" id="ce36-694f-8113-1a61" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <infoLinks>
                 <infoLink name="Splinter Cannon" id="957d-565b-5159-e28d" hidden="false" targetId="dc54-e209-b701-3881" type="profile"/>
@@ -1649,10 +1649,10 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
     </selectionEntry>
     <selectionEntry name="Venom Squad" id="venom-squad-001" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Troops" id="venom-squad-troops-002" hidden="false" primary="true" targetId="0ef5-5056-d52e-3cfd"/>
+        <categoryLink name="Troops" id="venom-squad-troops-002" hidden="false" primary="true" targetId="23e2-2a28-50f4-a3c1"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <entryLinks>
         <entryLink name="Venom" id="venom-squad-venom-001" collapsible="true" collective="false" hidden="true" import="true" sortIndex="1" targetId="552b-611b-8737-5317" type="selectionEntry">
@@ -1660,7 +1660,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="venom-squad-venom-constraint" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="55"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="55"/>
           </costs>
           <modifiers>
             <modifier field="venom-squad-venom-constraint" type="set" value="0">
@@ -1685,7 +1685,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
           <selectionEntries>
             <selectionEntry name="Warrior" id="venom-warrior-001" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="8"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="8"/>
               </costs>
               <infoLinks>
                 <infoLink name="Warrior" id="venom-warrior-profile-001" hidden="false" targetId="cd5e-2c2b-9efa-5231" type="profile"/>
@@ -1697,7 +1697,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <constraint id="venom-sybarite-max-001" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="14"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="14"/>
               </costs>
               <entryLinks>
                 <entryLink name="Dark Eldar Armory" id="venom-armory-001" collective="false" hidden="false" import="true" targetId="cc28-fd8b-3aad-f42f" type="selectionEntryGroup"/>
@@ -1713,7 +1713,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                   <selectionEntries>
                     <selectionEntry name="Splinter Rifle" id="venom-sybarite-rifle-001" collective="false" hidden="false" import="true" type="upgrade">
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
                       </costs>
                       <infoLinks>
                         <infoLink name="Splinter Rifle" id="venom-sybarite-rifle-link-001" hidden="false" targetId="7551-db77-f751-a050" type="profile"/>
@@ -1721,7 +1721,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                     </selectionEntry>
                     <selectionEntry name="Shredder" id="venom-sybarite-shredder-001" collective="false" hidden="false" import="true" type="upgrade">
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
                       </costs>
                       <infoLinks>
                         <infoLink name="Shredder" id="venom-sybarite-shredder-link-001" hidden="false" targetId="f097-1dd4-942c-3206" type="profile"/>
@@ -1729,7 +1729,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                     </selectionEntry>
                     <selectionEntry name="Blaster" id="venom-sybarite-blaster-001" collective="false" hidden="false" import="true" type="upgrade">
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
                       </costs>
                       <infoLinks>
                         <infoLink name="Blaster" id="venom-sybarite-blaster-link-001" hidden="false" targetId="c161-89b0-1ad0-f8d3" type="profile"/>
@@ -1748,7 +1748,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
           <selectionEntries>
             <selectionEntry name="Dark Lance" id="venom-dark-lance-001" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <infoLinks>
                 <infoLink name="Dark Lance" id="venom-dark-lance-link-001" hidden="false" targetId="8fc4-ffbc-ce70-c5bf" type="profile"/>
@@ -1761,7 +1761,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             </selectionEntry>
             <selectionEntry name="Splinter Cannon" id="venom-splinter-cannon-001" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <infoLinks>
                 <infoLink name="Splinter Cannon" id="venom-splinter-cannon-link-001" hidden="false" targetId="dc54-e209-b701-3881" type="profile"/>
@@ -1773,7 +1773,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
     </selectionEntry>
     <selectionEntry name="Reaver Jetbike Squad" id="89d0-b76f-819a-ffc8" collective="false" hidden="false" import="true" type="unit">
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <infoLinks>
         <infoLink name="Combat Drugs" id="7147-6ea8-b9aa-adfd" hidden="false" targetId="e622-df34-cea1-5528" type="rule"/>
@@ -1787,7 +1787,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
           <selectionEntries>
             <selectionEntry name="Reaver" id="f96a-ebeb-af85-541f" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <infoLinks>
                 <infoLink name="Reaver" id="3a74-c656-7102-34e6" hidden="false" targetId="66d4-3b43-0a18-6ac8" type="profile"/>
@@ -1802,7 +1802,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <constraint id="d599-04fc-11d7-947e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="41"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="41"/>
               </costs>
               <entryLinks>
                 <entryLink name="Dark Eldar Armory" id="8de3-3d4a-b39f-648f" collective="false" hidden="false" import="true" targetId="cc28-fd8b-3aad-f42f" type="selectionEntryGroup"/>
@@ -1824,7 +1824,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
           <selectionEntries>
             <selectionEntry name="Shredder" id="7bf2-4d3a-c128-881e" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
               <infoLinks>
                 <infoLink name="Shredder" id="8bea-066a-7d75-9308" hidden="false" targetId="f097-1dd4-942c-3206" type="profile"/>
@@ -1832,7 +1832,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             </selectionEntry>
             <selectionEntry name="Blaster" id="d538-fa2d-6a49-2460" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <infoLinks>
                 <infoLink name="Blaster" id="a2bc-20bb-0b94-3c52" hidden="false" targetId="c161-89b0-1ad0-f8d3" type="profile"/>
@@ -1844,7 +1844,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
     </selectionEntry>
     <selectionEntry name="Hellions" id="f73e-f2f6-1774-94ca" collective="false" hidden="false" import="true" type="unit">
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <infoLinks>
         <infoLink name="Hellion Skyboard" id="b342-3755-ff3b-7671" hidden="false" targetId="ba1d-89bb-15ba-84f6" type="rule"/>
@@ -1862,7 +1862,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
           <selectionEntries>
             <selectionEntry name="Hellion" id="aabb-0568-80b4-4b62" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="18"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="18"/>
               </costs>
               <infoLinks>
                 <infoLink name="Hellion" id="9b0f-29e6-c7c7-635d" hidden="false" targetId="8861-ab13-96eb-00fd" type="profile"/>
@@ -1874,7 +1874,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <constraint id="5796-51c0-54c0-4857" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="34"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="34"/>
               </costs>
               <entryLinks>
                 <entryLink name="Dark Eldar Armory" id="1a37-1279-c9c7-99ec" collective="false" hidden="false" import="true" targetId="cc28-fd8b-3aad-f42f" type="selectionEntryGroup"/>
@@ -1893,7 +1893,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
           <selectionEntries>
             <selectionEntry name="Shredder" id="26b6-04fc-4f51-4721" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
               <infoLinks>
                 <infoLink name="Shredder" id="a8d7-cfaa-54e2-4a85" hidden="false" targetId="f097-1dd4-942c-3206" type="profile"/>
@@ -1901,7 +1901,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             </selectionEntry>
             <selectionEntry name="Blaster" id="e621-713f-b896-fc12" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <infoLinks>
                 <infoLink name="Blaster" id="eac3-bdd5-eee0-1a68" hidden="false" targetId="c161-89b0-1ad0-f8d3" type="profile"/>
@@ -1913,7 +1913,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
     </selectionEntry>
     <selectionEntry name="Dark Eldar Scourges" id="3609-d55b-7004-f5b7" collective="false" hidden="false" import="true" type="unit">
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
       <infoLinks>
         <infoLink name="Deep Strike" id="f794-24b3-0561-12b0" hidden="false" targetId="5715-6219-5059-9bcf" type="rule"/>
@@ -1927,7 +1927,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
           <selectionEntries>
             <selectionEntry name="Scourge" id="09b1-7f07-c923-592d" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="16"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="16"/>
               </costs>
               <infoLinks>
                 <infoLink name="Scourge" id="eeb0-efda-8fe2-9a96" hidden="false" targetId="c87c-7b77-ebce-ac8d" type="profile"/>
@@ -1940,7 +1940,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <constraint id="9695-0e03-2696-966a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="22"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="22"/>
               </costs>
               <entryLinks>
                 <entryLink name="Dark Eldar Armory" id="5382-b88f-73ca-1cc7" collective="false" hidden="false" import="true" targetId="cc28-fd8b-3aad-f42f" type="selectionEntryGroup"/>
@@ -1956,7 +1956,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                   <selectionEntries>
                     <selectionEntry name="Splinter Rifle" id="aa68-f407-a553-b545" collective="false" hidden="false" import="true" type="upgrade">
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
                       </costs>
                       <infoLinks>
                         <infoLink name="Splinter Rifle" id="5b4c-a817-bb36-126e" hidden="false" targetId="7551-db77-f751-a050" type="profile"/>
@@ -1964,7 +1964,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                     </selectionEntry>
                     <selectionEntry name="Splinter Pistol and Close Combat Weapon" id="e3ad-66ef-52ab-4747" collective="false" hidden="false" import="true" type="upgrade">
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
                       </costs>
                       <infoLinks>
                         <infoLink name="Splinter Pistol" id="e07b-18e3-a790-cd5d" hidden="false" targetId="2970-d6c7-ba60-1ed1" type="profile"/>
@@ -1984,7 +1984,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
           <selectionEntries>
             <selectionEntry name="Splinter Cannon" id="8afb-1515-457e-c6f4" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
               <infoLinks>
                 <infoLink name="Splinter Cannon" id="51c1-a887-4da6-6296" hidden="false" targetId="dc54-e209-b701-3881" type="profile"/>
@@ -1992,7 +1992,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             </selectionEntry>
             <selectionEntry name="Dark Lance" id="f5b3-5b99-20ff-e641" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <infoLinks>
                 <infoLink name="Dark Lance" id="a943-82c3-2bb0-6b01" hidden="false" targetId="8fc4-ffbc-ce70-c5bf" type="profile"/>
@@ -2009,7 +2009,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
     </selectionEntry>
     <selectionEntry name="Ravager" id="349f-55e3-aa81-cbce" collective="false" hidden="false" import="true" type="unit">
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="105"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="105"/>
       </costs>
       <infoLinks>
         <infoLink name="Ravager" id="7a28-0382-4d0d-ec3e" hidden="false" targetId="c2f5-c5ce-e2b3-091a" type="profile"/>
@@ -2026,7 +2026,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
           <selectionEntries>
             <selectionEntry name="Dark Lance" id="c379-22cc-e2ba-4a7a" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
               </costs>
               <infoLinks>
                 <infoLink name="Dark Lance" id="b677-cc40-a55e-be38" hidden="false" targetId="8fc4-ffbc-ce70-c5bf" type="profile"/>
@@ -2039,7 +2039,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             </selectionEntry>
             <selectionEntry name="Disintegrator" id="cddf-40f3-77d1-55ef" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
               <infoLinks>
                 <infoLink name="Disintegrator (Max)" id="8c77-3afd-1dc4-de14" hidden="false" targetId="8f79-d821-9c93-4ed3" type="profile"/>
@@ -2055,7 +2055,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <constraint id="e862-a08d-2f41-4255" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
               <infoLinks>
                 <infoLink name="Horrorfex" id="b29c-8bf3-aea8-fbda" hidden="false" targetId="ea96-e125-5656-1812" type="rule"/>
@@ -2067,7 +2067,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <constraint id="6f25-6e82-71c4-0c34" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
               <infoLinks>
                 <infoLink name="Night Shield" id="b8a9-8f90-546c-ab15" hidden="false" targetId="68af-27a8-ee25-f9c7" type="rule"/>
@@ -2078,7 +2078,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <constraint id="af93-8bb4-e58e-04ee" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <infoLinks>
                 <infoLink name="Screaming Jets" id="dd6b-a81f-80ed-e76c" hidden="false" targetId="ec39-aa1f-18b4-5e7a" type="rule"/>
@@ -2090,7 +2090,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <constraint id="dfc4-4f97-43ec-d6c6" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <infoLinks>
                 <infoLink name="Scythes" id="1f6e-f3bd-7750-e77c" hidden="false" targetId="bd24-a5b8-76ff-8e1a" type="rule"/>
@@ -2102,7 +2102,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
     </selectionEntry>
     <selectionEntry name="Talos" id="2755-50a2-cad5-37ea" collective="false" hidden="false" import="true" type="unit">
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="100"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="100"/>
       </costs>
       <infoLinks>
         <infoLink name="Talos" id="e529-d70b-c3d8-eea5" hidden="false" targetId="6cb9-8315-55bb-eb30" type="profile"/>
@@ -2125,7 +2125,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         <constraint id="6d07-74cb-3876-7799" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="277"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="277"/>
       </costs>
       <infoLinks>
         <infoLink name="Asdrubael Vect" id="38d5-aa4a-4a26-43a9" hidden="false" targetId="f583-5096-3773-c353" type="profile"/>
@@ -2140,7 +2140,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
       <modifiers>
         <modifier field="error" type="add" value="2000+ points required for Vect">
           <conditions>
-            <condition childId="any" field="limit::4ed5-2f92-9abc-2870" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="lessThan" value="2000"/>
+            <condition childId="any" field="limit::4deb-313d-6685-f48b" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="lessThan" value="2000"/>
           </conditions>
         </modifier>
         <modifier field="error" type="add" value="Vect cannot be in the same force as Kruellagh">
@@ -2177,7 +2177,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         <constraint id="b363-b833-f588-9041" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="125"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="125"/>
       </costs>
       <entryLinks>
         <entryLink name="Retinue" id="abf0-3c24-90de-28b7" collective="false" hidden="false" import="true" targetId="8b7d-371a-db60-f06f" type="selectionEntryGroup"/>
@@ -2189,7 +2189,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
       <modifiers>
         <modifier field="error" type="add" value="1500+ points required for Kruellagh">
           <conditions>
-            <condition childId="any" field="limit::4ed5-2f92-9abc-2870" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="lessThan" value="1500"/>
+            <condition childId="any" field="limit::4deb-313d-6685-f48b" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="lessThan" value="1500"/>
           </conditions>
         </modifier>
         <modifier field="error" type="add" value="Kruellagh cannot be in the same force as Vect">
@@ -2232,7 +2232,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         <constraint id="cb66-1c6c-aa2c-2f79" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="90"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="90"/>
       </costs>
       <infoLinks>
         <infoLink name="Lelith Hesperax" id="1d4b-8fef-7184-4d3b" hidden="false" targetId="1e78-9eef-0503-ef12" type="profile"/>
@@ -2244,7 +2244,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
       <modifiers>
         <modifier field="error" type="add" value="1500+ points required for Lelith">
           <conditions>
-            <condition childId="any" field="limit::4ed5-2f92-9abc-2870" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="lessThan" value="1500"/>
+            <condition childId="any" field="limit::4deb-313d-6685-f48b" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="lessThan" value="1500"/>
           </conditions>
         </modifier>
         <modifier field="error" type="add" value="Lelith cannot be in the same force as Vect">
@@ -2270,7 +2270,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="f970-89a7-ee84-17b3" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -2284,7 +2284,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         <constraint id="0425-b888-7046-f4d5" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="100"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="100"/>
       </costs>
       <infoLinks>
         <infoLink name="Urien Rakarth" id="d3a8-1354-0e4b-c1f4" hidden="false" targetId="307d-d44c-9a4d-551c" type="profile"/>
@@ -2322,7 +2322,7 @@ If the test if ailed the psyker is removed from play with no saves of any kind a
             <constraint id="065f-b3a3-34db-c407" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="0"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
           </costs>
           <infoLinks>
             <infoLink name="Uber Grotesque" id="8815-089d-0e7c-f9ae" hidden="false" targetId="da72-b1ae-3c7e-2ff3" type="profile"/>
@@ -2349,7 +2349,7 @@ If the test if ailed the psyker is removed from play with no saves of any kind a
         <constraint id="db9f-174e-f516-db05" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="112"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="112"/>
       </costs>
       <infoLinks>
         <infoLink name="Decapitator" id="d694-9642-f9ed-596a" hidden="false" targetId="203c-c6b0-242a-6678" type="profile"/>
@@ -2379,7 +2379,7 @@ If the test if ailed the psyker is removed from play with no saves of any kind a
     <selectionEntry name="Raven (IA)" id="9e22-6546-2603-ccc1" collective="false" hidden="false" import="true" type="unit">
       <comment>Imperial Armour 2 page 22</comment>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="162"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="162"/>
       </costs>
       <infoLinks>
         <infoLink name="Flyers" id="e06a-9985-75ff-43ac" hidden="false" targetId="3f21-57bb-fb07-54c5" type="rule"/>
@@ -2399,7 +2399,7 @@ If the test if ailed the psyker is removed from play with no saves of any kind a
     <selectionEntry name="Razorwing (IA)" id="de47-545a-8669-8f10" collective="false" hidden="false" import="true" type="unit">
       <comment>Imperial Armour 2 page 22</comment>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="187"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="187"/>
       </costs>
       <infoLinks>
         <infoLink name="Flyers" id="9e1d-b909-095c-820c" hidden="false" targetId="3f21-57bb-fb07-54c5" type="rule"/>
@@ -2423,7 +2423,7 @@ If the test if ailed the psyker is removed from play with no saves of any kind a
         <categoryLink name="Dedicated Transport" id="8c2a-4f1b-9e3d-7a5c" hidden="false" primary="true" targetId="a090-a855-c7de-f5c3"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="55"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="55"/>
       </costs>
       <infoLinks>
         <infoLink name="Venom" id="81a4-5fc9-2544-aa5e" hidden="false" targetId="8e3c-4a1f-2b7d-9f05" type="profile"/>
@@ -2448,7 +2448,7 @@ If the test if ailed the psyker is removed from play with no saves of any kind a
           <selectionEntries>
             <selectionEntry name="Twin-linked Splinter Rifle" id="tlsr-default-001" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
               </costs>
               <infoLinks>
                 <infoLink name="Twin-linked Splinter Rifle" id="tlsr-link-001" hidden="false" targetId="b4da-e7a8-9c6f-c5d3" type="profile"/>
@@ -2456,7 +2456,7 @@ If the test if ailed the psyker is removed from play with no saves of any kind a
             </selectionEntry>
             <selectionEntry name="Splinter Cannon" id="sc-001" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <infoLinks>
                 <infoLink name="Splinter Cannon" id="sc-link-001" hidden="false" targetId="dc54-e209-b701-3881" type="profile"/>
@@ -2471,7 +2471,7 @@ If the test if ailed the psyker is removed from play with no saves of any kind a
                 <constraint id="fl-constraint-001" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
               <infoLinks>
                 <infoLink name="Flickerfield" id="fl-link-001" hidden="false" targetId="c5eb-f8b9-ad7g-d6e4" type="profile"/>
@@ -2482,7 +2482,7 @@ If the test if ailed the psyker is removed from play with no saves of any kind a
                 <constraint id="9557-f89f-b970-46be" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
               <rules>
                 <rule name="Experimental Microwarp Drive" id="3e82-085c-09d8-795c" hidden="false">
@@ -2505,7 +2505,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       <entryLinks>
         <entryLink name="Wargear" id="d8a8-4b0a-af44-4c1f" collective="false" hidden="false" import="true" sortIndex="2" targetId="8e92-2231-0e1e-d634" type="selectionEntryGroup">
           <constraints>
-            <constraint id="a38d-e363-896d-a592" field="4ed5-2f92-9abc-2870" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="100"/>
+            <constraint id="a38d-e363-896d-a592" field="4deb-313d-6685-f48b" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="100"/>
           </constraints>
         </entryLink>
       </entryLinks>
@@ -2551,7 +2551,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="8e05-fdf7-3f20-89a0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="-1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
           </costs>
           <infoLinks>
             <infoLink name="Agoniser" id="b315-7c6a-51e3-351e" hidden="false" targetId="1dce-9521-0810-0df1" type="profile"/>
@@ -2569,7 +2569,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="20e5-7682-6437-5320" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="-1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="1"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="1"/>
           </costs>
           <infoLinks>
             <infoLink name="Close Combat Weapon" id="94e4-cbea-2b2d-218a" hidden="false" targetId="46d5-85f2-d932-f0a2" type="profile"/>
@@ -2587,7 +2587,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="e5aa-2a4f-eaa7-9641" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
           </costs>
           <infoLinks>
             <infoLink name="Destructor" id="06e6-fdf2-876d-ebd7" hidden="false" targetId="471b-0158-fba8-ed84" type="profile"/>
@@ -2605,7 +2605,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="0c49-8b94-844f-70ea" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="-1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
           </costs>
           <infoLinks>
             <infoLink name="Poisoned Blade" id="b0aa-7546-ec68-7b8b" hidden="false" targetId="c04e-5394-eec7-116c" type="profile"/>
@@ -2623,7 +2623,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="6d7b-9745-8a07-c814" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="-1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
           </costs>
           <infoLinks>
             <infoLink name="Power Weapon" id="1da5-16f0-0a20-e1c2" hidden="false" targetId="5774-7187-2616-dd8a" type="profile"/>
@@ -2641,7 +2641,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="e83e-9d46-c97d-408d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
           </costs>
           <infoLinks>
             <infoLink name="Scissorhands" id="f419-60f5-b435-e460" hidden="false" targetId="6b4d-c602-8f66-3478" type="profile"/>
@@ -2659,7 +2659,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="f3d1-c915-7f41-dd13" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="-1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="1"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="1"/>
           </costs>
           <infoLinks>
             <infoLink name="Splinter Pistol" id="f2f2-721c-f45e-5767" hidden="false" targetId="2970-d6c7-ba60-1ed1" type="profile"/>
@@ -2677,7 +2677,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="e172-9f8e-9f23-6a62" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="0"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
           </costs>
           <infoLinks>
             <infoLink name="Stinger" id="f495-8470-cb15-c14d" hidden="false" targetId="cbf4-a511-e9f6-e8e5" type="profile"/>
@@ -2709,7 +2709,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="f951-a56d-4e36-e82e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
           </costs>
           <infoLinks>
             <infoLink name="Hellglaive" id="2822-6c11-abaf-3998" hidden="false" targetId="8307-de36-e7d3-16c0" type="profile"/>
@@ -2727,13 +2727,13 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="d7cc-9920-db0d-913c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
           </costs>
           <infoLinks>
             <infoLink name="Punisher" id="407b-34c0-fed0-6a3f" hidden="false" targetId="f63e-81a8-5be7-636e" type="profile"/>
           </infoLinks>
           <modifiers>
-            <modifier field="4ed5-2f92-9abc-2870" type="set" value="0">
+            <modifier field="4deb-313d-6685-f48b" type="set" value="0">
               <conditions>
                 <condition childId="4c9c-756d-9c3c-030e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="ancestor" shared="true" type="instanceOf" value="1"/>
               </conditions>
@@ -2750,7 +2750,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="014e-fcdc-c861-fdf7" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="2"/>
           </costs>
           <infoLinks>
             <infoLink name="Splinter Rifle" id="7fb0-1463-a13f-afcc" hidden="false" targetId="7551-db77-f751-a050" type="profile"/>
@@ -2773,7 +2773,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="de67-f3cd-83c7-fe51" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
           </costs>
           <modifiers>
             <modifier field="f274-824a-8f8b-70d3" type="set" value="0">
@@ -2795,7 +2795,7 @@ If the test if ailed the psyker is removed from play with no saves of any kind a
             <constraint id="7ce8-052c-b9b7-84d8" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
           </costs>
           <infoLinks>
             <infoLink name="Combat Drugs" id="198e-8868-6746-a80c" hidden="false" targetId="e622-df34-cea1-5528" type="rule"/>
@@ -2806,7 +2806,7 @@ If the test if ailed the psyker is removed from play with no saves of any kind a
             <constraint id="a91a-195b-2a8a-5325" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="2"/>
           </costs>
           <rules>
             <rule name="Gruesome Talisman" id="09f7-b707-c793-4e31" hidden="false">
@@ -2819,7 +2819,7 @@ If the test if ailed the psyker is removed from play with no saves of any kind a
             <constraint id="2663-e628-0dd2-83ed" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="4"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="4"/>
           </costs>
           <rules>
             <rule name="Haywire Grenades" id="4afe-0a0a-e29e-be4b" hidden="false">
@@ -2836,7 +2836,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="87c9-3034-6083-0551" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
           </costs>
           <modifiers>
             <modifier field="87c9-3034-6083-0551" type="set" value="0">
@@ -2862,7 +2862,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="a897-e740-53f0-a1e1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="-1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
           </costs>
           <infoLinks>
             <infoLink name="Hellion Skyboard" id="d3eb-8ad5-2017-b39e" hidden="false" targetId="ba1d-89bb-15ba-84f6" type="rule"/>
@@ -2883,7 +2883,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="a953-746b-9dfa-c3a7" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
           </costs>
           <infoLinks>
             <infoLink name="Reaver Jetbike" id="25e6-7355-d550-7af9" hidden="false" targetId="b2f3-6c38-4d90-ecd9" type="rule"/>
@@ -2894,7 +2894,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="2fb7-66fd-7c6a-1884" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="2"/>
           </costs>
           <rules>
             <rule name="Plasma Grenades" id="4e27-04b2-6aba-6697" hidden="false">
@@ -2908,7 +2908,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="de9d-8023-834d-427f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
           </costs>
           <infoLinks>
             <infoLink name="Invulnerable Saving Throw" id="2c47-48e4-b65b-b5b2" hidden="false" targetId="97b3-810d-a09e-872b" type="rule"/>
@@ -2924,7 +2924,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="5d5e-7756-db00-a6e0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
           </costs>
           <modifiers>
             <modifier field="5d5e-7756-db00-a6e0" type="set" value="0">
@@ -2951,7 +2951,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="14e5-d7db-6a8a-db9f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
           </costs>
           <infoLinks>
             <infoLink name="Terrofex" id="1c6a-fc8e-3c57-186d" hidden="false" targetId="21df-8acc-050f-0e90" type="profile"/>
@@ -2962,13 +2962,13 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="9131-129b-3ee3-61d8" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
           </costs>
           <infoLinks>
             <infoLink name="Tormentor Helm" id="3552-a2ae-ad73-8f5f" hidden="false" targetId="c9f2-b82c-69fe-a365" type="rule"/>
           </infoLinks>
           <modifiers>
-            <modifier field="4ed5-2f92-9abc-2870" type="set" value="0">
+            <modifier field="4deb-313d-6685-f48b" type="set" value="0">
               <conditions>
                 <condition childId="4c9c-756d-9c3c-030e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="ancestor" shared="true" type="instanceOf" value="1"/>
               </conditions>
@@ -2980,7 +2980,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="1145-b623-1441-e91f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
           </costs>
           <rules>
             <rule name="Trophy Rack" id="6efb-5dca-8e82-e2aa" hidden="false">
@@ -2993,7 +2993,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="8809-cc2a-a071-4bff" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="50"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="50"/>
           </costs>
           <modifiers>
             <modifier field="8809-cc2a-a071-4bff" type="set" value="0">
@@ -3019,7 +3019,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="2a5e-3af6-612e-f572" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
           </costs>
           <rules>
             <rule name="Animus Vitae" id="610f-124c-2e9a-6485" hidden="false">
@@ -3033,7 +3033,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="ce59-5798-f6e9-15a0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
           </costs>
           <rules>
             <rule name="Archangel of Pain" id="3e03-f2d3-b951-9043" hidden="false">
@@ -3047,7 +3047,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="0807-26a7-b58f-bcb8" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
           </costs>
           <modifiers>
             <modifier field="0807-26a7-b58f-bcb8" type="set" value="0">
@@ -3074,7 +3074,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="5623-9b63-a9a4-6409" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
           </costs>
           <modifiers>
             <modifier field="5623-9b63-a9a4-6409" type="set" value="0">
@@ -3100,7 +3100,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="7ff8-f43f-f545-d2a9" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
           </costs>
           <rules>
             <rule name="Nightmare Doll" id="897f-25f9-7e5c-61f4" hidden="false">
@@ -3114,7 +3114,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="37e4-f930-b991-b4ca" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
           </costs>
           <modifiers>
             <modifier field="37e4-f930-b991-b4ca" type="set" value="0">
@@ -3140,7 +3140,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="8189-6eb4-903b-a984" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
           </costs>
           <infoLinks>
             <infoLink name="Xenospasm" id="62a6-7ab8-7e9c-314f" hidden="false" targetId="9a29-5f62-d37c-c042" type="profile"/>
@@ -3158,7 +3158,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="9a50-0ac7-2aaf-280c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="55"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="55"/>
           </costs>
           <modifiers>
             <modifier field="9a50-0ac7-2aaf-280c" type="set" value="0">
@@ -3178,7 +3178,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="9a50-0ac7-2aaf-280d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="55"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="55"/>
           </costs>
           <modifiers>
             <modifier field="9a50-0ac7-2aaf-280d" type="set" value="0">
@@ -3209,13 +3209,13 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="7ed1-9f9b-154f-51d7" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
           <infoLinks>
             <infoLink name="Plasma Grenades" id="3111-3f77-0aa8-032b" hidden="false" targetId="a1a0-7026-df47-1b84" type="profile"/>
           </infoLinks>
           <modifiers>
-            <modifier field="4ed5-2f92-9abc-2870" type="increment" value="2">
+            <modifier field="4deb-313d-6685-f48b" type="increment" value="2">
               <repeats>
                 <repeat childId="e380-6bdd-2f13-2f1d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
               </repeats>
@@ -3248,7 +3248,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
           <selectionEntries>
             <selectionEntry name="Blaster" id="1089-d9bc-a79e-fa82" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="6"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="6"/>
               </costs>
               <infoLinks>
                 <infoLink name="Blaster" id="7b84-a341-a193-7f00" hidden="false" targetId="c161-89b0-1ad0-f8d3" type="profile"/>
@@ -3256,7 +3256,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             </selectionEntry>
             <selectionEntry name="Shredder" id="ff4f-b20c-1305-b142" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <infoLinks>
                 <infoLink name="Shredder" id="c74b-78d3-db85-0788" hidden="false" targetId="f097-1dd4-942c-3206" type="profile"/>
@@ -3283,7 +3283,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
           <selectionEntries>
             <selectionEntry name="Splinter Cannon" id="6b53-e357-21fd-8290" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <infoLinks>
                 <infoLink name="Splinter Cannon" id="2c6e-5efd-ec4e-c4c7" hidden="false" targetId="dc54-e209-b701-3881" type="profile"/>
@@ -3291,7 +3291,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             </selectionEntry>
             <selectionEntry name="Dark Lance" id="ab7f-9d84-3648-e072" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
               <infoLinks>
                 <infoLink name="Dark Lance" id="46f1-f7cc-3bd2-0c4a" hidden="false" targetId="8fc4-ffbc-ce70-c5bf" type="profile"/>
@@ -3314,7 +3314,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
           <selectionEntries>
             <selectionEntry name="Incubi" id="22c6-dcd7-b819-94e4" collective="false" hidden="false" import="true" sortIndex="3" type="model">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <infoLinks>
                 <infoLink name="Incubi" id="6b83-677a-174f-4873" hidden="false" targetId="44b4-4b39-b02c-5613" type="profile"/>
@@ -3326,7 +3326,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <constraint id="65bc-0f47-a9f3-78b6" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="43"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="43"/>
               </costs>
               <entryLinks>
                 <entryLink name="Dark Eldar Armory" id="797e-5b5f-5991-a875" collective="false" hidden="false" import="true" targetId="cc28-fd8b-3aad-f42f" type="selectionEntryGroup"/>
@@ -3345,7 +3345,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             </selectionEntry>
             <selectionEntry name="Warrior" id="8658-874a-fa91-cd63" collective="false" hidden="false" import="true" sortIndex="2" type="model">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="8"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="8"/>
               </costs>
               <infoLinks>
                 <infoLink name="Warrior" id="7b81-a558-b293-67cd" hidden="false" targetId="cd5e-2c2b-9efa-5231" type="profile"/>
@@ -3357,7 +3357,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <constraint id="de4b-982a-87ae-9eac" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="90"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="90"/>
               </costs>
               <infoLinks>
                 <infoLink name="Drazhar" id="30bd-f0d0-a749-bca3" hidden="false" targetId="5d18-e858-927b-76a0" type="profile"/>
@@ -3385,7 +3385,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="ad43-3a56-b1b7-608a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="55"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="55"/>
           </costs>
           <modifiers>
             <modifier field="ad43-3a56-b1b7-608a" type="set" value="0">
@@ -3423,7 +3423,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="ad43-3a56-b1b7-608b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="55"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="55"/>
           </costs>
           <modifiers>
             <modifier field="ad43-3a56-b1b7-608b" type="set" value="0">
@@ -3466,13 +3466,13 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="3997-b11d-1a43-02ae" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
           <infoLinks>
             <infoLink name="Haywire Grenades" id="7a42-3349-84f6-fa1a" hidden="false" targetId="b01a-6da1-2166-d3e6" type="profile"/>
           </infoLinks>
           <modifiers>
-            <modifier field="4ed5-2f92-9abc-2870" type="increment" value="4">
+            <modifier field="4deb-313d-6685-f48b" type="increment" value="4">
               <repeats>
                 <repeat childId="01c3-c218-0977-858d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
               </repeats>
@@ -3489,13 +3489,13 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="11b3-6381-4c33-c1ca" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
           <infoLinks>
             <infoLink name="Plasma Grenades" id="3518-44ac-e1f8-c30d" hidden="false" targetId="a1a0-7026-df47-1b84" type="profile"/>
           </infoLinks>
           <modifiers>
-            <modifier field="4ed5-2f92-9abc-2870" type="increment" value="1">
+            <modifier field="4deb-313d-6685-f48b" type="increment" value="1">
               <repeats>
                 <repeat childId="01c3-c218-0977-858d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
               </repeats>
@@ -3512,13 +3512,13 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="937e-686d-9360-b32f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
           <infoLinks>
             <infoLink name="Wych Weapons" id="1b9c-93a3-b26f-856a" hidden="false" targetId="3aeb-238c-16c3-8ffe" type="rule"/>
           </infoLinks>
           <modifiers>
-            <modifier field="4ed5-2f92-9abc-2870" type="increment" value="1">
+            <modifier field="4deb-313d-6685-f48b" type="increment" value="1">
               <repeats>
                 <repeat childId="01c3-c218-0977-858d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" repeats="1" roundUp="false" scope="parent" shared="true" value="1"/>
               </repeats>
@@ -3546,7 +3546,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
           <selectionEntries>
             <selectionEntry name="Shredder" id="9965-e6d6-563f-3700" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
               <infoLinks>
                 <infoLink name="Shredder" id="d5e4-ca57-be52-fd5e" hidden="false" targetId="f097-1dd4-942c-3206" type="profile"/>
@@ -3554,7 +3554,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             </selectionEntry>
             <selectionEntry name="Blaster" id="e245-af4b-1734-de75" collective="false" hidden="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
               <infoLinks>
                 <infoLink name="Blaster" id="f88a-c450-723d-e269" hidden="false" targetId="c161-89b0-1ad0-f8d3" type="profile"/>
@@ -3577,7 +3577,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
           <selectionEntries>
             <selectionEntry name="Wych" id="0cc0-0a2a-ab5c-7e2e" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="12"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="12"/>
               </costs>
               <infoLinks>
                 <infoLink name="Wych" id="9c13-cccc-3ddb-2f4b" hidden="false" targetId="687e-c201-eb6b-acb4" type="profile"/>
@@ -3591,7 +3591,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <constraint id="f4d4-2569-5145-bec8" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
               <entryLinks>
                 <entryLink name="Dark Eldar Armory" id="5602-3272-4013-8213" collective="false" hidden="false" import="true" targetId="cc28-fd8b-3aad-f42f" type="selectionEntryGroup"/>

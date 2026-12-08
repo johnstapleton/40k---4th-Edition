@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="8a58-3e5b-8a5f-a038" name="Harlequins (2000)" revision="5" battleScribeVersion="2.03" library="false" gameSystemId="96e2-b781-50d7-3d18" gameSystemRevision="16" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="8a58-3e5b-8a5f-a038" name="Harlequins (2000)" revision="5" battleScribeVersion="2.03" library="false" gameSystemId="sys-b41a-8226-286b-0dea" gameSystemRevision="7" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <forceEntries>
     <forceEntry id="4398-47b1-39b5-c4c5" name="Harlequin Allies" hidden="false">
       <categoryLinks>
-        <categoryLink id="eb67-8a08-dd5b-aef5" name="Elites" hidden="false" targetId="6d25-b346-c314-6911" primary="false"/>
+        <categoryLink id="eb67-8a08-dd5b-aef5" name="Elites" hidden="false" targetId="39ab-2bcd-49d1-cfef" primary="false"/>
       </categoryLinks>
     </forceEntry>
   </forceEntries>
   <entryLinks>
     <entryLink id="c899-3550-5274-fc35" name="Great Harlequin" hidden="false" collective="false" import="true" targetId="4e40-cac9-11af-d23e" type="selectionEntry">
       <modifiers>
-        <modifier type="set-primary" field="category" value="a8a7-7a4b-5f7e-2138">
+        <modifier type="set-primary" field="category" value="0d45-9523-cfd8-4efd">
           <conditions>
             <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="4398-47b1-39b5-c4c5" type="notInstanceOf"/>
           </conditions>
         </modifier>
-        <modifier type="set-primary" field="category" value="6d25-b346-c314-6911">
+        <modifier type="set-primary" field="category" value="39ab-2bcd-49d1-cfef">
           <conditions>
             <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="4398-47b1-39b5-c4c5" type="instanceOf"/>
           </conditions>
@@ -27,12 +27,12 @@
     </entryLink>
     <entryLink id="8806-acac-0eef-06d6" name="Shadowseer" hidden="false" collective="false" import="true" targetId="d40b-c05a-e5d2-4f8c" type="selectionEntry">
       <modifiers>
-        <modifier type="set-primary" field="category" value="a8a7-7a4b-5f7e-2138">
+        <modifier type="set-primary" field="category" value="0d45-9523-cfd8-4efd">
           <conditions>
             <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="4398-47b1-39b5-c4c5" type="notInstanceOf"/>
           </conditions>
         </modifier>
-        <modifier type="set-primary" field="category" value="6d25-b346-c314-6911">
+        <modifier type="set-primary" field="category" value="39ab-2bcd-49d1-cfef">
           <conditions>
             <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="4398-47b1-39b5-c4c5" type="instanceOf"/>
           </conditions>
@@ -44,12 +44,12 @@
     </entryLink>
     <entryLink id="10db-266d-3b81-5a65" name="Solitaire" hidden="false" collective="false" import="true" targetId="ed1e-4c1e-b38c-7e1f" type="selectionEntry">
       <modifiers>
-        <modifier type="set-primary" field="category" value="6d25-b346-c314-6911">
+        <modifier type="set-primary" field="category" value="39ab-2bcd-49d1-cfef">
           <conditions>
             <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="4398-47b1-39b5-c4c5" type="notInstanceOf"/>
           </conditions>
         </modifier>
-        <modifier type="set-primary" field="category" value="6d25-b346-c314-6911">
+        <modifier type="set-primary" field="category" value="39ab-2bcd-49d1-cfef">
           <conditions>
             <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="4398-47b1-39b5-c4c5" type="instanceOf"/>
           </conditions>
@@ -61,12 +61,12 @@
     </entryLink>
     <entryLink id="7800-b858-a23b-7395" name="Death Jesters" hidden="false" collective="false" import="true" targetId="0b61-1e50-aa52-89e8" type="selectionEntry">
       <modifiers>
-        <modifier type="set-primary" field="category" value="6d25-b346-c314-6911">
+        <modifier type="set-primary" field="category" value="39ab-2bcd-49d1-cfef">
           <conditions>
             <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="4398-47b1-39b5-c4c5" type="notInstanceOf"/>
           </conditions>
         </modifier>
-        <modifier type="set-primary" field="category" value="6d25-b346-c314-6911">
+        <modifier type="set-primary" field="category" value="39ab-2bcd-49d1-cfef">
           <conditions>
             <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="4398-47b1-39b5-c4c5" type="instanceOf"/>
           </conditions>
@@ -75,12 +75,12 @@
     </entryLink>
     <entryLink id="ee35-1091-5614-ec54" name="Harlequin Troupe" hidden="false" collective="false" import="true" targetId="45a4-9f9a-4faa-5117" type="selectionEntry">
       <modifiers>
-        <modifier type="set-primary" field="category" value="0ef5-5056-d52e-3cfd">
+        <modifier type="set-primary" field="category" value="23e2-2a28-50f4-a3c1">
           <conditions>
             <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="4398-47b1-39b5-c4c5" type="notInstanceOf"/>
           </conditions>
         </modifier>
-        <modifier type="set-primary" field="category" value="6d25-b346-c314-6911">
+        <modifier type="set-primary" field="category" value="39ab-2bcd-49d1-cfef">
           <conditions>
             <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="4398-47b1-39b5-c4c5" type="instanceOf"/>
           </conditions>
@@ -89,12 +89,12 @@
     </entryLink>
     <entryLink id="24aa-ac83-f1b6-834b" name="Harlequin Jetbike Troupe" hidden="false" collective="false" import="true" targetId="6d7f-032e-0d77-09c3" type="selectionEntry">
       <modifiers>
-        <modifier type="set-primary" field="category" value="34e2-d53c-28ab-44cf">
+        <modifier type="set-primary" field="category" value="11cf-dc94-5c14-2c2a">
           <conditions>
             <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="4398-47b1-39b5-c4c5" type="notInstanceOf"/>
           </conditions>
         </modifier>
-        <modifier type="set-primary" field="category" value="6d25-b346-c314-6911">
+        <modifier type="set-primary" field="category" value="39ab-2bcd-49d1-cfef">
           <conditions>
             <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="4398-47b1-39b5-c4c5" type="instanceOf"/>
           </conditions>
@@ -103,12 +103,12 @@
     </entryLink>
     <entryLink id="76c9-8457-783b-41c2" name="Venom" hidden="false" collective="false" import="true" targetId="94dd-db05-ee64-3011" type="selectionEntry">
       <modifiers>
-        <modifier type="set-primary" field="category" value="aacb-8a81-62c0-3db8">
+        <modifier type="set-primary" field="category" value="6a52-1951-5b0c-024e">
           <conditions>
             <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="4398-47b1-39b5-c4c5" type="notInstanceOf"/>
           </conditions>
         </modifier>
-        <modifier type="set-primary" field="category" value="6d25-b346-c314-6911">
+        <modifier type="set-primary" field="category" value="39ab-2bcd-49d1-cfef">
           <conditions>
             <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="4398-47b1-39b5-c4c5" type="instanceOf"/>
           </conditions>
@@ -132,7 +132,7 @@
         <entryLink id="814b-01f6-01d1-8ddb" name="Harlequin Armoury" hidden="false" collective="false" import="true" targetId="b62a-85f8-d976-d172" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="60"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="60"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="d40b-c05a-e5d2-4f8c" name="Shadowseer" hidden="false" collective="false" import="true" type="unit">
@@ -150,7 +150,7 @@
         <entryLink id="e50c-490f-5126-3708" name="Harlequin Armoury" hidden="false" collective="false" import="true" targetId="b62a-85f8-d976-d172" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="90"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="90"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="ed1e-4c1e-b38c-7e1f" name="Solitaire" hidden="false" collective="false" import="true" type="unit">
@@ -173,7 +173,7 @@
         <entryLink id="2add-e8e0-661b-8e53" name="Harlequin Armoury" hidden="false" collective="false" import="true" targetId="b62a-85f8-d976-d172" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="90"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="90"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="0b61-1e50-aa52-89e8" name="Death Jesters" hidden="false" collective="false" import="true" type="unit">
@@ -214,7 +214,7 @@
                         <infoLink id="d90f-38fc-6ddd-4b0c" name="Shuriken Cannon" hidden="false" targetId="925b-d150-8e56-0832" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
                       </costs>
                     </selectionEntry>
                     <selectionEntry id="b33f-3d74-4309-8720" name="Missile Launcher" hidden="false" collective="false" import="true" type="upgrade">
@@ -223,7 +223,7 @@
                         <infoLink id="c901-e04f-a87d-b738" name="Missile Launcher (krak)" hidden="false" targetId="4e6c-7b62-ba6d-05cf" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
                       </costs>
                     </selectionEntry>
                     <selectionEntry id="ce4b-048a-3073-6e66" name="Bright Lance" hidden="false" collective="false" import="true" type="upgrade">
@@ -231,7 +231,7 @@
                         <infoLink id="dd3b-85f0-d242-8cc4" name="Bright Lance" hidden="false" targetId="6f4e-bc15-c01c-501a" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
                       </costs>
                     </selectionEntry>
                     <selectionEntry type="upgrade" import="true" name="Firepike" hidden="false" id="dfb5-be17-cb03-a81c" collective="false" publicationId="67e9-d643-5499-a9c5" page="37">
@@ -239,7 +239,7 @@
                         <infoLink name="Firepike" id="0291-ea59-f31d-09bd" hidden="false" targetId="8815-ec91-4a67-c21b" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="18"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="18"/>
                       </costs>
                     </selectionEntry>
                     <selectionEntry type="upgrade" import="true" name="Hawks Talon" hidden="false" id="8b6b-80fe-0e01-ef41" collective="false" publicationId="67e9-d643-5499-a9c5" page="37">
@@ -247,7 +247,7 @@
                         <infoLink name="Hawks Talon" id="078a-ac50-8fb7-34d9" hidden="false" targetId="2ff6-99b8-87b0-2f2c" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
                       </costs>
                     </selectionEntry>
                   </selectionEntries>
@@ -257,7 +257,7 @@
                 <entryLink id="5e70-4ff0-0144-3e56" name="Wargear" hidden="false" collective="false" import="true" targetId="0a73-caf2-87ec-ed98" type="selectionEntryGroup"/>
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="47"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="47"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -277,7 +277,7 @@
             <entryLink id="9c77-5e0f-1835-a187" name="Harlequin Armoury" hidden="false" collective="false" import="true" targetId="b62a-85f8-d976-d172" type="selectionEntryGroup"/>
           </entryLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="12"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="12"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -296,7 +296,7 @@
                 <infoLink id="29d7-042d-20e9-d59c" name="Harlequin Special Rules" hidden="false" targetId="47a3-9120-0e0d-5c04" type="infoGroup"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -311,7 +311,7 @@
                 <infoLink id="2539-7975-2e52-0c6b" name="Harlequin&apos;s Kiss" hidden="false" targetId="1c54-aeb0-8f94-199a" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="241e-22ea-e725-6845" name="Power Weapon" hidden="false" collective="false" import="true" type="upgrade">
@@ -319,7 +319,7 @@
                 <infoLink id="434f-4cb6-c3ad-ab34" name="Power Weapon" hidden="false" targetId="5774-7187-2616-dd8a" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="6"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="6"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -334,7 +334,7 @@
                 <infoLink id="1dc8-7cb3-cb70-e831" name="Plasma Pistol" hidden="false" targetId="7b91-b670-d042-7c88" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="99ab-ab8e-98a3-2067" name="Fusion Pistol" hidden="false" collective="false" import="true" type="upgrade">
@@ -342,7 +342,7 @@
                 <infoLink id="e9ab-d78e-8bdc-52bf" name="Fusion Pistol" hidden="false" targetId="cd0a-afe0-1f47-d1be" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="8"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="8"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -351,7 +351,7 @@
           <selectionEntries>
             <selectionEntry id="5cbb-7045-5fc2-a84c" name="Plasma Grenades" hidden="false" collective="false" import="true" type="upgrade">
               <modifiers>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="2">
                   <repeats>
                     <repeat field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
                   </repeats>
@@ -363,7 +363,7 @@
             </selectionEntry>
             <selectionEntry id="1f87-9680-848b-d58c" name="Tanglefoot Grenades" hidden="false" collective="false" import="true" type="upgrade">
               <modifiers>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="4">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="4">
                   <repeats>
                     <repeat field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
                   </repeats>
@@ -375,7 +375,7 @@
             </selectionEntry>
             <selectionEntry id="3ad7-fa2b-bf3e-6391" name="Haywire Grenades" hidden="false" collective="false" import="true" type="upgrade">
               <modifiers>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="3">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="3">
                   <repeats>
                     <repeat field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
                   </repeats>
@@ -387,7 +387,7 @@
             </selectionEntry>
             <selectionEntry id="3152-329b-f51d-6b3c" name="Hallucinogen Grenades" hidden="false" collective="false" import="true" type="upgrade">
               <modifiers>
-                <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2">
+                <modifier type="increment" field="4deb-313d-6685-f48b" value="2">
                   <repeats>
                     <repeat field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
                   </repeats>
@@ -414,7 +414,7 @@
             <entryLink id="4408-f39e-3620-6428" name="Harlequin Armoury" hidden="false" collective="false" import="true" targetId="b62a-85f8-d976-d172" type="selectionEntryGroup"/>
           </entryLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -439,7 +439,7 @@
                 <infoLink id="53d0-0534-b373-5f68" name="Jetbikes" hidden="false" targetId="4556-3c66-6ed4-87a0" type="rule"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="45"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="45"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -454,7 +454,7 @@
                 <infoLink id="91fc-10de-f31b-539f" name="Harlequin&apos;s Kiss" hidden="false" targetId="1c54-aeb0-8f94-199a" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="74e3-103b-11ad-ada1" name="Power Weapon" hidden="false" collective="false" import="true" type="upgrade">
@@ -462,7 +462,7 @@
                 <infoLink id="3d38-617f-90ed-636c" name="Power Weapon" hidden="false" targetId="5774-7187-2616-dd8a" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="12"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="12"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -484,7 +484,7 @@
                 <infoLink id="cf9f-92ed-a727-39b0" name="Shuriken Cannon" hidden="false" targetId="925b-d150-8e56-0832" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="c31b-34c6-16c0-16ea" name="Fusion Gun" hidden="false" collective="false" import="true" type="upgrade">
@@ -492,7 +492,7 @@
                 <infoLink id="725d-ea90-a804-20e1" name="Fusion Gun" hidden="false" targetId="f79d-d9c2-c8b4-aa03" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -514,7 +514,7 @@
                 <infoLink id="bc6c-44bc-d303-f701" name="Shuriken Pistol" hidden="false" targetId="1213-0a13-18ca-92f6" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="2"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -540,7 +540,7 @@
             </rule>
           </rules>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -555,7 +555,7 @@
                 <infoLink id="47b6-4759-5187-31df" name="Shuriken Cannon" hidden="false" targetId="925b-d150-8e56-0832" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="6d90-c0f1-ba50-f7dd" name="Fusion Gun" hidden="false" collective="false" import="true" type="upgrade">
@@ -563,7 +563,7 @@
                 <infoLink id="ef62-24e8-33a3-6bd6" name="Fusion Gun" hidden="false" targetId="f79d-d9c2-c8b4-aa03" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="c369-464a-08a5-a99f" name="Twin-Linked Shuriken Catapult" hidden="false" collective="false" import="true" type="upgrade">
@@ -579,19 +579,19 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="45"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="45"/>
       </costs>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Mimes" hidden="false" id="d0b8-5496-3a45-ac2e" publicationId="67e9-d643-5499-a9c5" page="37">
       <categoryLinks>
-        <categoryLink targetId="0ef5-5056-d52e-3cfd" id="75ad-050b-ea9e-a8b6" primary="true" name="Troops"/>
+        <categoryLink targetId="23e2-2a28-50f4-a3c1" id="75ad-050b-ea9e-a8b6" primary="true" name="Troops"/>
       </categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup name="Mimes" id="fe29-cddf-b22d-fb54" hidden="false" defaultSelectionEntryId="1a52-d1fb-d0ea-a760" sortIndex="1">
           <selectionEntries>
             <selectionEntry type="model" import="true" name="Mime" hidden="false" id="1a52-d1fb-d0ea-a760">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
               <infoLinks>
                 <infoLink name="Close Combat Weapon" id="a071-14f8-ae9a-2163" hidden="false" type="profile" targetId="46d5-85f2-d932-f0a2"/>
@@ -614,7 +614,7 @@
                 <entryLink import="true" name="Harlequin Armoury" hidden="false" id="ee31-e19c-efad-0ebe" collective="false" targetId="b62a-85f8-d976-d172" type="selectionEntryGroup"/>
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="37"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="37"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -627,7 +627,7 @@
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Plasma Grenades" hidden="false" id="8660-5e15-d5f5-e255" collective="false">
               <modifiers>
-                <modifier type="increment" value="2" field="4ed5-2f92-9abc-2870">
+                <modifier type="increment" value="2" field="4deb-313d-6685-f48b">
                   <repeats>
                     <repeat value="1" repeats="1" field="selections" scope="parent" childId="model" shared="true" roundUp="false" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
                   </repeats>
@@ -639,7 +639,7 @@
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Tanglefoot Grenades" hidden="false" id="1d8d-59e8-8337-fd63" collective="false">
               <modifiers>
-                <modifier type="increment" value="4" field="4ed5-2f92-9abc-2870">
+                <modifier type="increment" value="4" field="4deb-313d-6685-f48b">
                   <repeats>
                     <repeat value="1" repeats="1" field="selections" scope="parent" childId="model" shared="true" roundUp="false" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
                   </repeats>
@@ -651,7 +651,7 @@
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Haywire Grenades" hidden="false" id="228f-3054-bbb2-65be" collective="false">
               <modifiers>
-                <modifier type="increment" value="3" field="4ed5-2f92-9abc-2870">
+                <modifier type="increment" value="3" field="4deb-313d-6685-f48b">
                   <repeats>
                     <repeat value="1" repeats="1" field="selections" scope="parent" childId="model" shared="true" roundUp="false" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
                   </repeats>
@@ -663,7 +663,7 @@
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Hallucinogen Grenades" hidden="false" id="e3ff-d0fb-68d3-94dd" collective="false">
               <modifiers>
-                <modifier type="increment" value="2" field="4ed5-2f92-9abc-2870">
+                <modifier type="increment" value="2" field="4deb-313d-6685-f48b">
                   <repeats>
                     <repeat value="1" repeats="1" field="selections" scope="parent" childId="model" shared="true" roundUp="false" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
                   </repeats>
@@ -685,7 +685,7 @@
                 <infoLink name="Harlequin&apos;s Kiss" id="8865-8bca-86c0-e12d" hidden="false" targetId="1c54-aeb0-8f94-199a" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Power Weapon" hidden="false" id="aaf9-95f8-fbf6-0abe" collective="false">
@@ -693,7 +693,7 @@
                 <infoLink name="Power Weapon" id="bf99-36d2-0e74-6240" hidden="false" targetId="5774-7187-2616-dd8a" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="6"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="6"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -708,7 +708,7 @@
                 <infoLink name="Neuro-disruptor" id="a247-9482-4b37-4e05" hidden="false" targetId="9e24-cc5f-b333-bb53" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -735,7 +735,7 @@ You may always deploy Mimes at the start of a battle, even if they would normall
         <infoLink name="Fearless" id="b729-a7d7-1a43-86a3" hidden="false" type="rule" targetId="b137-13a1-eb97-c5e5"/>
       </infoLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="95"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="95"/>
       </costs>
       <selectionEntryGroups>
         <selectionEntryGroup name="Weapon Options" id="2e57-c95d-87f6-caaa" hidden="false">
@@ -765,7 +765,7 @@ You may always deploy Mimes at the start of a battle, even if they would normall
               <selectionEntries>
                 <selectionEntry type="upgrade" import="true" name="Shuriken Cannon" hidden="false" id="f37c-c919-9181-8a10">
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
                   </costs>
                   <infoLinks>
                     <infoLink name="Shuriken Cannon" id="c648-54a1-9fb3-81b9" hidden="false" type="profile" targetId="925b-d150-8e56-0832"/>
@@ -773,7 +773,7 @@ You may always deploy Mimes at the start of a battle, even if they would normall
                 </selectionEntry>
                 <selectionEntry type="upgrade" import="true" name="Scatterlaser" hidden="false" id="7194-c3ee-1615-0b7a">
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="30"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="30"/>
                   </costs>
                   <infoLinks>
                     <infoLink name="Scatter Laser" id="7911-5953-6f22-0435" hidden="false" type="profile" targetId="0ea6-3b92-6129-8731"/>
@@ -781,7 +781,7 @@ You may always deploy Mimes at the start of a battle, even if they would normall
                 </selectionEntry>
                 <selectionEntry type="upgrade" import="true" name="D-cannon" hidden="false" id="c39d-9b41-4cb4-6010">
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="30"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="30"/>
                   </costs>
                   <infoLinks>
                     <infoLink name="D-cannon" id="c1ab-316c-9f36-c805" hidden="false" type="profile" targetId="03d5-3df8-63cd-9769"/>
@@ -789,7 +789,7 @@ You may always deploy Mimes at the start of a battle, even if they would normall
                 </selectionEntry>
                 <selectionEntry type="upgrade" import="true" name="Missile Launcher" hidden="false" id="d954-7352-e3a1-8505">
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="50"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="50"/>
                   </costs>
                   <infoLinks>
                     <infoLink name="Missile Launcher (frag)" id="40be-32e8-f7b4-f6df" hidden="false" type="profile" targetId="aa04-2d5e-da7e-2d25"/>
@@ -798,7 +798,7 @@ You may always deploy Mimes at the start of a battle, even if they would normall
                 </selectionEntry>
                 <selectionEntry type="upgrade" import="true" name="Bright Lance" hidden="false" id="3c91-4132-7e5b-92bd">
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="45"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="45"/>
                   </costs>
                   <infoLinks>
                     <infoLink name="Bright Lance" id="378f-238a-c8ff-ab0e" hidden="false" type="profile" targetId="6f4e-bc15-c01c-501a"/>
@@ -806,7 +806,7 @@ You may always deploy Mimes at the start of a battle, even if they would normall
                 </selectionEntry>
                 <selectionEntry type="upgrade" import="true" name="Starcannon" hidden="false" id="3dad-eb2b-1227-f198">
                   <costs>
-                    <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="45"/>
+                    <cost name="Points" typeId="4deb-313d-6685-f48b" value="45"/>
                   </costs>
                   <infoLinks>
                     <infoLink name="Starcannon" id="a3be-5e32-52f2-4a5a" hidden="false" type="profile" targetId="841e-28f9-4e25-68ca"/>
@@ -823,7 +823,7 @@ You may always deploy Mimes at the start of a battle, even if they would normall
         </rule>
       </rules>
       <categoryLinks>
-        <categoryLink targetId="aacb-8a81-62c0-3db8" id="c625-fc8f-8bca-1397" primary="true" name="Heavy Support"/>
+        <categoryLink targetId="6a52-1951-5b0c-024e" id="c625-fc8f-8bca-1397" primary="true" name="Heavy Support"/>
       </categoryLinks>
     </selectionEntry>
   </sharedSelectionEntries>
@@ -838,7 +838,7 @@ You may always deploy Mimes at the start of a battle, even if they would normall
             <infoLink id="7b9b-a5d1-ca2d-9a2e" name="Harlequin&apos;s Kiss" hidden="false" targetId="1c54-aeb0-8f94-199a" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="1455-cb14-db1f-3e5b" name="Neuro-disruptor" hidden="false" collective="false" import="true" type="upgrade">
@@ -849,7 +849,7 @@ You may always deploy Mimes at the start of a battle, even if they would normall
             <infoLink id="d598-e618-d376-3ab4" name="Neuro-disruptor" hidden="false" targetId="9e24-cc5f-b333-bb53" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="c7cf-3dd5-e8b5-fbb8" name="Plasma Pistol" hidden="false" collective="false" import="true" type="upgrade">
@@ -860,7 +860,7 @@ You may always deploy Mimes at the start of a battle, even if they would normall
             <infoLink id="3357-9368-ad27-3bb2" name="Plasma Pistol" hidden="false" targetId="7b91-b670-d042-7c88" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="e31a-a3ab-15c8-ecd6" name="Power Weapon" hidden="false" collective="false" import="true" type="upgrade">
@@ -871,7 +871,7 @@ You may always deploy Mimes at the start of a battle, even if they would normall
             <infoLink id="f2bf-927d-4829-8b07" name="Power Weapon" hidden="false" targetId="5774-7187-2616-dd8a" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="9962-3495-e2b3-1cbd" name="Riveblades" hidden="false" collective="false" import="true" type="upgrade">
@@ -889,7 +889,7 @@ You may always deploy Mimes at the start of a battle, even if they would normall
             <infoLink id="06c6-2266-149d-b33d" name="Riverblades" hidden="false" targetId="8e62-97f1-b1ac-d8ab" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="caa7-c987-ce5a-fa3e" name="Shuriken Pistol" hidden="false" collective="false" import="true" type="upgrade">
@@ -900,7 +900,7 @@ You may always deploy Mimes at the start of a battle, even if they would normall
             <infoLink id="f586-2876-5871-1ce6" name="Shuriken Pistol" hidden="false" targetId="1213-0a13-18ca-92f6" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="1"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="1"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="c751-3380-c9c1-a522" name="Fusion Pistol" hidden="false" collective="false" import="true" type="upgrade">
@@ -911,14 +911,14 @@ You may always deploy Mimes at the start of a battle, even if they would normall
             <infoLink id="ecbd-9596-a38b-89f2" name="Fusion Pistol" hidden="false" targetId="cd0a-afe0-1f47-d1be" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="18"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="18"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>
     <selectionEntryGroup id="0a73-caf2-87ec-ed98" name="Wargear" hidden="false" collective="false" import="true" collapsible="true">
       <constraints>
-        <constraint field="4ed5-2f92-9abc-2870" scope="parent" value="125" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9d5f-760c-a221-df89" type="max"/>
+        <constraint field="4deb-313d-6685-f48b" scope="parent" value="125" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9d5f-760c-a221-df89" type="max"/>
       </constraints>
       <selectionEntries>
         <selectionEntry id="3887-87f6-d69d-e796" name="Bio-explosive Ammunition" hidden="false" collective="false" import="true" type="upgrade">
@@ -936,7 +936,7 @@ You may always deploy Mimes at the start of a battle, even if they would normall
             <infoLink id="1dbd-d7af-302f-e195" name="Bio-explosive Ammunition" hidden="false" targetId="97ee-93d9-671e-5234" type="rule"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="31f2-45a0-20b8-d772" name="D-field" hidden="false" collective="false" import="true" type="upgrade">
@@ -947,7 +947,7 @@ You may always deploy Mimes at the start of a battle, even if they would normall
             <infoLink id="3441-dcb1-47f4-bbda" name="D-field" hidden="false" targetId="0231-7309-f9dc-d351" type="rule"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="1370-f86e-c4bc-86db" name="Dreadmask" hidden="false" collective="false" import="true" type="upgrade">
@@ -958,7 +958,7 @@ You may always deploy Mimes at the start of a battle, even if they would normall
             <infoLink id="5734-a1c6-b74a-3b2f" name="Dreadmask" hidden="false" targetId="3ef6-c0ff-5341-16a7" type="rule"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="30"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="30"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="342d-1eeb-87c2-8f05" name="Jetbike" hidden="false" collective="false" import="true" type="upgrade">
@@ -981,7 +981,7 @@ You may always deploy Mimes at the start of a battle, even if they would normall
             <infoLink id="fa73-604f-6b2e-0279" name="Jetbikes" hidden="false" targetId="4556-3c66-6ed4-87a0" type="rule"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="0b1a-4bd8-1edb-29af" name="Hallucinogen Grenades" hidden="false" collective="false" import="true" type="upgrade">
@@ -992,7 +992,7 @@ You may always deploy Mimes at the start of a battle, even if they would normall
             <infoLink id="4bed-dca1-c0cb-8371" name="Hallucinogen Grenades" hidden="false" targetId="4e4d-4996-5a6f-afbc" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="2"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="3a6e-41df-9d98-37fa" name="Haywire Grenades" hidden="false" collective="false" import="true" type="upgrade">
@@ -1003,7 +1003,7 @@ You may always deploy Mimes at the start of a battle, even if they would normall
             <infoLink id="d37d-6e31-364d-1fef" name="Haywire Grenades" hidden="false" targetId="b01a-6da1-2166-d3e6" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="3"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="3"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="0658-25c9-2c93-3ed0" name="Plasma Grenades" hidden="false" collective="false" import="true" type="upgrade">
@@ -1014,7 +1014,7 @@ You may always deploy Mimes at the start of a battle, even if they would normall
             <infoLink id="e584-fc92-f678-382e" name="Plasma Grenades" hidden="false" targetId="a1a0-7026-df47-1b84" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="2"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="53f6-4ab0-1a2f-0b30" name="Phase Field" hidden="false" collective="false" import="true" type="upgrade">
@@ -1032,7 +1032,7 @@ You may always deploy Mimes at the start of a battle, even if they would normall
             <infoLink id="d8ab-091e-fb4a-286e" name="Phase Field" hidden="false" targetId="1576-6f03-d631-dfe4" type="rule"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="7b80-8414-29bf-ed84" name="Powerblades" hidden="false" collective="false" import="true" type="upgrade">
@@ -1050,7 +1050,7 @@ You may always deploy Mimes at the start of a battle, even if they would normall
             <infoLink id="c861-4036-5c2e-cbb0" name="Powerblades" hidden="false" targetId="aaea-3abd-5f52-ca11" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="b6b5-c9b4-1def-f14e" name="Rictus Mask" hidden="false" collective="false" import="true" type="upgrade">
@@ -1061,7 +1061,7 @@ You may always deploy Mimes at the start of a battle, even if they would normall
             <infoLink id="20c2-245e-3d10-d48c" name="Rictus Mask" hidden="false" targetId="e553-eaa2-1761-f250" type="rule"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="20ed-f16e-030a-c996" name="Tanglefoot Grenades" hidden="false" collective="false" import="true" type="upgrade">
@@ -1072,7 +1072,7 @@ You may always deploy Mimes at the start of a battle, even if they would normall
             <infoLink id="2098-1247-b482-015f" name="Tanglefoot Grenades" hidden="false" targetId="d753-c022-6f20-41a9" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="4"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="4"/>
           </costs>
         </selectionEntry>
       </selectionEntries>

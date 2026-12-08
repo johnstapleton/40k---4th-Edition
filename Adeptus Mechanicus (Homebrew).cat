@@ -1,52 +1,52 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="6f1b-a880-af7d-2195" name="Adeptus Mechanicus (Homebrew)" revision="8" battleScribeVersion="2.03" library="false" gameSystemId="96e2-b781-50d7-3d18" gameSystemRevision="16" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="6f1b-a880-af7d-2195" name="Adeptus Mechanicus (Homebrew)" revision="8" battleScribeVersion="2.03" library="false" gameSystemId="sys-b41a-8226-286b-0dea" gameSystemRevision="7" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <readme>Rather than attempt to point everything based on arbitrary decisions, the Ad Mech list is based on using the 2003 Imperial Guard Codex with the regimental doctrines of Cyber-Enhancement, Carapace Armour, Sharpshooters, and Chem-Inhaler baked in, without limited access to certain specialized units.
 
 Vehicles all use the vehicle design rule if a comparable unit from the 2003 Imperial Guard Codex does not exist.</readme>
   <entryLinks>
     <entryLink id="4d13-cffa-e0ea-4ce6" name="Skitarii" hidden="false" collective="false" import="true" targetId="4a1e-aa8d-557f-d504" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="6c09-4a15-9e09-7fbc" name="Troops" hidden="false" targetId="0ef5-5056-d52e-3cfd" primary="true"/>
+        <categoryLink id="6c09-4a15-9e09-7fbc" name="Troops" hidden="false" targetId="23e2-2a28-50f4-a3c1" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="7a35-e448-55c6-be08" name="Onager Dunecrawler" hidden="false" collective="false" import="true" targetId="679a-3179-fe2e-e085" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="db30-6da6-4e38-056c" name="Heavy Support" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="db30-6da6-4e38-056c" name="Heavy Support" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="96a9-2c11-4246-e5f6" name="Ironstrider Squadron" hidden="false" collective="false" import="true" targetId="75fc-ec3d-66a5-0f2a" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="ae04-dc53-22c2-d263" name="Fast Attack" hidden="false" targetId="34e2-d53c-28ab-44cf" primary="true"/>
+        <categoryLink id="ae04-dc53-22c2-d263" name="Fast Attack" hidden="false" targetId="11cf-dc94-5c14-2c2a" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="62fa-27ab-6fb9-4f70" name="Sicarian" hidden="false" collective="false" import="true" targetId="8bb6-55e6-ccc6-6a56" type="selectionEntry">
       <categoryLinks>
-        <categoryLink targetId="0ef5-5056-d52e-3cfd" id="bcfe-eca1-e313-c31c" primary="true" name="Troops"/>
+        <categoryLink targetId="23e2-2a28-50f4-a3c1" id="bcfe-eca1-e313-c31c" primary="true" name="Troops"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="6618-419d-4c9d-2daf" name="Tech-Priest Dominus" hidden="false" collective="false" import="true" targetId="7f36-c7e5-4d91-59bc" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="b368-27de-2a68-8d9b" name="HQ" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="b368-27de-2a68-8d9b" name="HQ" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="5b09-c687-a8b9-ec90" name="Tech-Priest Enginseer" hidden="false" collective="false" import="true" targetId="7b74-9543-24ce-a3c5" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="2cd1-d0a6-f5b8-e041" name="HQ" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="2cd1-d0a6-f5b8-e041" name="HQ" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="a5d3-9053-ffea-5caf" name="Kataphron Platoon" hidden="false" collective="false" import="true" targetId="4dd5-f2de-af98-9cd2" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="c67e-1a2f-858c-0352" name="Heavy Support" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="c67e-1a2f-858c-0352" name="Heavy Support" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="b974-f9d8-69f1-5d19" name="Electro-Priests" hidden="false" collective="false" import="true" targetId="69c7-890b-a76c-c9f3" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="56c1-bf9e-074e-07e6" name="Elites" hidden="false" targetId="6d25-b346-c314-6911" primary="true"/>
+        <categoryLink id="56c1-bf9e-074e-07e6" name="Elites" hidden="false" targetId="39ab-2bcd-49d1-cfef" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="6893-f19c-8756-5cb5" name="Kastelan Maniple" hidden="false" collective="false" import="true" targetId="e6e9-c049-2c76-dc74" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="0db6-8d5b-2cd3-5a18" name="Elites" hidden="false" targetId="6d25-b346-c314-6911" primary="true"/>
+        <categoryLink id="0db6-8d5b-2cd3-5a18" name="Elites" hidden="false" targetId="39ab-2bcd-49d1-cfef" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="e2b2-e49a-178e-8289" name="Archaeopter" hidden="false" collective="false" import="true" targetId="7bfb-8ddd-7355-64ac" type="selectionEntry"/>
@@ -58,12 +58,12 @@ Vehicles all use the vehicle design rule if a comparable unit from the 2003 Impe
     <selectionEntry id="4a1e-aa8d-557f-d504" name="Skitarii" hidden="false" collective="false" import="true" type="unit">
       <comment>Skitarii Rangers and Skitarii Vanguard combined into a single entry</comment>
       <categoryLinks>
-        <categoryLink id="60f5-05df-4119-3799" name="Troops" hidden="false" targetId="0ef5-5056-d52e-3cfd" primary="true"/>
+        <categoryLink id="60f5-05df-4119-3799" name="Troops" hidden="false" targetId="23e2-2a28-50f4-a3c1" primary="true"/>
       </categoryLinks>
       <selectionEntries>
         <selectionEntry id="0a7e-514d-fb58-a6cc" name="Frag Grenades" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
-            <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1">
+            <modifier type="increment" field="4deb-313d-6685-f48b" value="1">
               <repeats>
                 <repeat field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
               </repeats>
@@ -99,7 +99,7 @@ Total = 12 Each</comment>
                 <infoLink id="5c1f-d20a-f4a3-e786" name="Carapace Armor" hidden="false" targetId="bd6b-cb61-1e31-6813" type="rule"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="12"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="12"/>
               </costs>
             </selectionEntry>
             <selectionEntry type="model" import="true" name="Skitarii Alpha" hidden="false" id="9fb9-aef6-fb8b-ae90" collective="false">
@@ -115,7 +115,7 @@ Total = 12 Each</comment>
                 <entryLink import="true" name="Adeptus Mechanicus Armoury" hidden="false" id="01ea-3f5e-a2a4-0e1d" collective="false" targetId="0cb7-d01d-3ebd-7816" type="selectionEntryGroup"/>
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="18"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="18"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -137,7 +137,7 @@ Total = 12 Each</comment>
                 <infoLink id="85b1-6073-d0c7-f8d4" name="Meltagun" hidden="false" targetId="737d-c7ef-4cb5-e6fa" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="022d-a4ed-b101-7b63" name="Plasma Gun" hidden="false" collective="false" import="true" type="upgrade">
@@ -145,7 +145,7 @@ Total = 12 Each</comment>
                 <infoLink id="3daa-93df-f0a2-2f2c" name="Plasma Gun" hidden="false" targetId="112a-baea-9eeb-b1b5" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="92e1-3049-3bb3-2cae" name="Sniper Rifle (Arquebus)" hidden="false" collective="false" import="true" type="upgrade">
@@ -153,7 +153,7 @@ Total = 12 Each</comment>
                 <infoLink id="46dd-6861-f617-8a02" name="Sniper Rifle" hidden="false" targetId="3825-4a6b-6aaa-8c99" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -192,7 +192,7 @@ Total = 12 Each</comment>
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="7f36-c7e5-4d91-59bc" name="Tech-Priest Dominus" hidden="false" collective="false" import="true" type="unit">
@@ -209,7 +209,7 @@ Total = 12 Each</comment>
         <infoLink id="8634-5fcb-ff25-368a" name="Techpriest Dominus" hidden="false" targetId="24d0-bb90-6725-84ca" type="profile"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="794c-23f4-1060-ceff" name="HQ" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="794c-23f4-1060-ceff" name="HQ" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
         <categoryLink targetId="3c96-248b-affd-e504" id="4e37-cbbc-6e2a-16ec" primary="false" name="Independent Character"/>
       </categoryLinks>
       <selectionEntryGroups>
@@ -224,7 +224,7 @@ Total = 12 Each</comment>
                 <infoLink id="135d-3c05-9c7a-9d0d" name="Multi-melta" hidden="false" targetId="7077-4e34-5c92-5320" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="9034-264d-eb0e-5c51" name="Combat Servitor" hidden="false" collective="false" import="true" type="upgrade">
@@ -232,7 +232,7 @@ Total = 12 Each</comment>
                 <infoLink id="8947-9940-dfbd-efa6" name="Combat Servitor" hidden="false" targetId="665f-ebf3-75fd-cee0" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="4479-b704-35f6-8f57" name="Heavy Bolter Gun Servitor" hidden="false" collective="false" import="true" type="upgrade">
@@ -241,7 +241,7 @@ Total = 12 Each</comment>
                 <infoLink id="9038-5fca-5aa7-3cdf" name="Heavy Bolter" hidden="false" targetId="b9aa-366b-bd62-4692" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="ad72-ff0b-303e-8755" name="Plasma Cannon Gun Servitor" hidden="false" collective="false" import="true" type="upgrade">
@@ -250,7 +250,7 @@ Total = 12 Each</comment>
                 <infoLink id="7bf2-f4cd-39cf-85b6" name="Plasma Cannon" hidden="false" targetId="9a19-ea1c-3d75-94aa" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="45"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="45"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="768d-773c-fdac-b7d9" name="Technical Servitor" hidden="false" collective="false" import="true" type="upgrade">
@@ -258,7 +258,7 @@ Total = 12 Each</comment>
                 <infoLink id="5d09-6831-70d8-bddb" name="Technical Servitor" hidden="false" targetId="8f1b-685c-d352-e948" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -268,7 +268,7 @@ Total = 12 Each</comment>
         <entryLink id="b33f-7d6c-af1b-0f08" name="Adeptus Mechanicus Armoury" hidden="false" collective="false" import="true" targetId="0cb7-d01d-3ebd-7816" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="60"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="60"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="2357-c4a2-d575-d071" name="Belisarius Cawl" hidden="false" collective="false" import="true" type="unit">
@@ -281,7 +281,7 @@ Total = 12 Each</comment>
         </rule>
       </rules>
       <categoryLinks>
-        <categoryLink id="defd-3197-e1d4-2e69" name="HQ" hidden="false" targetId="a8a7-7a4b-5f7e-2138" primary="true"/>
+        <categoryLink id="defd-3197-e1d4-2e69" name="HQ" hidden="false" targetId="0d45-9523-cfd8-4efd" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup id="98a8-134a-20c3-ce1f" name="Servitors" hidden="false" collective="false" import="true" collapsible="true">
@@ -295,7 +295,7 @@ Total = 12 Each</comment>
                 <infoLink id="b0d5-7551-de14-8d46" name="Multi-melta" hidden="false" targetId="7077-4e34-5c92-5320" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="af68-97a8-15a0-01a6" name="Combat Servitor" hidden="false" collective="false" import="true" type="upgrade">
@@ -303,7 +303,7 @@ Total = 12 Each</comment>
                 <infoLink id="b9d4-dca2-882e-7cfb" name="Combat Servitor" hidden="false" targetId="665f-ebf3-75fd-cee0" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="018e-91af-aba5-eec9" name="Heavy Bolter Gun Servitor" hidden="false" collective="false" import="true" type="upgrade">
@@ -312,7 +312,7 @@ Total = 12 Each</comment>
                 <infoLink id="76e6-ff3d-31e6-4f13" name="Heavy Bolter" hidden="false" targetId="b9aa-366b-bd62-4692" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="f087-cbf9-0ba2-0f51" name="Plasma Cannon Gun Servitor" hidden="false" collective="false" import="true" type="upgrade">
@@ -321,7 +321,7 @@ Total = 12 Each</comment>
                 <infoLink id="3b0c-303e-8cb7-e630" name="Plasma Cannon" hidden="false" targetId="9a19-ea1c-3d75-94aa" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="45"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="45"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="94a6-93c4-d46b-1213" name="Technical Servitor" hidden="false" collective="false" import="true" type="upgrade">
@@ -329,14 +329,14 @@ Total = 12 Each</comment>
                 <infoLink id="e769-7600-4f7b-b411" name="Technical Servitor" hidden="false" targetId="8f1b-685c-d352-e948" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="5bba-16f9-727e-483f" name="Kataphron Squad" hidden="false" collective="false" import="true" type="unit">
@@ -365,7 +365,7 @@ The extra arm for these guys do nothing (they heavy stubber is just for looks)</
                 <infoLink id="892f-79eb-0f59-1510" name="Kataphron" hidden="false" targetId="3fe2-351a-eb9a-3271" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="45"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="45"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -378,36 +378,36 @@ The extra arm for these guys do nothing (they heavy stubber is just for looks)</
           <selectionEntries>
             <selectionEntry id="fb37-c030-6438-81f8" name="Lascannon (Torsion Cannon)" hidden="false" collective="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="aa8f-af6b-bdd4-e1f1" name="Heavy Bolter (Heavy Grav-Cannon)" hidden="false" collective="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="3d5b-a121-65bf-d88e" name="Plasma Cannon (Plasma Culverin)" hidden="false" collective="false" import="true" type="upgrade">
               <comment>While not normally a choice for the IG, this feels right.</comment>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="e8ee-d608-a16f-43ec" name="Autocannon (Heavy Arc Rifle)" hidden="false" collective="false" import="true" type="upgrade">
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="69c7-890b-a76c-c9f3" name="Electro-Priests" hidden="false" collective="false" import="true" type="unit">
       <comment>Ogryns maybe</comment>
       <categoryLinks>
-        <categoryLink id="3869-c4ca-e300-9fac" name="Elites" hidden="false" targetId="6d25-b346-c314-6911" primary="true"/>
+        <categoryLink id="3869-c4ca-e300-9fac" name="Elites" hidden="false" targetId="39ab-2bcd-49d1-cfef" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup id="2af9-c3ad-4b64-8b2a" name="Electro-Priests" hidden="false" collective="false" import="true" defaultSelectionEntryId="9114-13fd-2100-5982">
@@ -424,7 +424,7 @@ The extra arm for these guys do nothing (they heavy stubber is just for looks)</
                 <infoLink name="Carapace Armor" id="bb72-92f0-d507-7574" hidden="false" type="rule" targetId="bd6b-cb61-1e31-6813"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="29"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="29"/>
               </costs>
               <comment>25 + 1 Chem-Inhalers, +2 Cyber-Enhancement, +2 Carapace Armour</comment>
             </selectionEntry>
@@ -432,13 +432,13 @@ The extra arm for these guys do nothing (they heavy stubber is just for looks)</
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="e6e9-c049-2c76-dc74" name="Kastelan Maniple" hidden="false" collective="false" import="true" type="unit">
       <comment>These will just be smaller versions of dreadnoughts. Sorta of like KillaKans</comment>
       <categoryLinks>
-        <categoryLink id="ffc3-1913-94d2-6e79" name="Elites" hidden="false" targetId="6d25-b346-c314-6911" primary="true"/>
+        <categoryLink id="ffc3-1913-94d2-6e79" name="Elites" hidden="false" targetId="39ab-2bcd-49d1-cfef" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup id="4269-1bbc-b5df-d684" name="Kastelan Robots" hidden="false" collective="false" import="true" defaultSelectionEntryId="89b2-fa17-2281-e398">
@@ -487,7 +487,7 @@ Fully Armoured = 10
                         <infoLink id="4c19-b1c3-5506-9075" name="Dreadnought Close Combat Weapons" hidden="false" targetId="c7f7-e5ab-17a7-1cf9" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="45"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="45"/>
                       </costs>
                     </selectionEntry>
                     <selectionEntry id="546e-4e14-4e4d-9ef9" name="Power Fist &amp; Heavy Flamer" hidden="false" collective="false" import="true" type="upgrade">
@@ -496,7 +496,7 @@ Fully Armoured = 10
                         <infoLink id="4fd7-48b7-6965-39e6" name="Heavy Flamer" hidden="false" targetId="6d36-2c09-dfc3-f257" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="45"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="45"/>
                       </costs>
                     </selectionEntry>
                     <selectionEntry id="68ba-8bf4-14ce-695d" name="2x Heavy Flamers" hidden="false" collective="false" import="true" type="upgrade">
@@ -508,7 +508,7 @@ Fully Armoured = 10
                         </infoLink>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="30"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="30"/>
                       </costs>
                     </selectionEntry>
                   </selectionEntries>
@@ -524,7 +524,7 @@ Fully Armoured = 10
                         <infoLink id="b346-7845-fb3a-81cd" name="Multi-melta" hidden="false" targetId="7077-4e34-5c92-5320" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="30"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="30"/>
                       </costs>
                     </selectionEntry>
                     <selectionEntry id="92c1-6d2c-390e-54ac" name="Inferno Cannon" hidden="false" collective="false" import="true" type="upgrade">
@@ -532,21 +532,21 @@ Fully Armoured = 10
                         <infoLink id="c5cc-1623-1912-4ed8" name="Inferno Cannon" hidden="false" targetId="6a00-06f9-5972-4b79" type="profile"/>
                       </infoLinks>
                       <costs>
-                        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="30"/>
+                        <cost name="Points" typeId="4deb-313d-6685-f48b" value="30"/>
                       </costs>
                     </selectionEntry>
                   </selectionEntries>
                 </selectionEntryGroup>
               </selectionEntryGroups>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="65"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="65"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="8bb6-55e6-ccc6-6a56" name="Sicarian" hidden="false" collective="false" import="true" type="unit">
@@ -557,7 +557,7 @@ Fully Armoured = 10
       <selectionEntries>
         <selectionEntry id="efa1-8117-7f46-6521" name="Krak Grenades" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
-            <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2">
+            <modifier type="increment" field="4deb-313d-6685-f48b" value="2">
               <repeats>
                 <repeat field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
               </repeats>
@@ -570,12 +570,12 @@ Fully Armoured = 10
             <infoLink id="7cc3-e440-4426-a729" name="Krak Grenades" hidden="false" targetId="9c1b-bf93-059b-27f5" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="38ad-c9fe-9bbf-a5e1" name="Frag Grenades" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
-            <modifier type="increment" field="4ed5-2f92-9abc-2870" value="1">
+            <modifier type="increment" field="4deb-313d-6685-f48b" value="1">
               <repeats>
                 <repeat field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
               </repeats>
@@ -588,7 +588,7 @@ Fully Armoured = 10
             <infoLink id="11a3-c0ff-dd19-add2" name="Frag Grenades" hidden="false" targetId="9dd4-e950-2419-5934" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -616,7 +616,7 @@ Total: 15</comment>
                 <infoLink id="8783-6207-8c4d-7dc1" name="Cyber-Enhancement" hidden="false" targetId="9786-4169-1cd4-91c9" type="rule"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="16"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="16"/>
               </costs>
               <rules>
                 <rule name="Chameleon" id="a664-6c86-b4a9-48ce" hidden="false">
@@ -637,14 +637,14 @@ Total: 15</comment>
                 <entryLink import="true" name="Adeptus Mechanicus Armoury" hidden="false" id="ece2-2474-9cae-79c6" collective="false" targetId="0cb7-d01d-3ebd-7816" type="selectionEntryGroup"/>
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="21"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="21"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="734d-98bd-a75e-2a73" name="Ironstrider" hidden="false" collective="false" import="true" type="unit">
@@ -690,7 +690,7 @@ Close Combat Weapon = 1x3x1 = 3</comment>
                 </infoLink>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="1ddf-5a53-e46d-854c" name="Twin-Linked Lascannon" hidden="false" collective="false" import="true" type="upgrade">
@@ -703,7 +703,7 @@ Close Combat Weapon = 1x3x1 = 3</comment>
                 </infoLink>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="14cc-62df-8542-cb62" name="Power Lance" hidden="false" collective="false" import="true" type="upgrade">
@@ -715,7 +715,7 @@ Close Combat Weapon = 1x3x1 = 3</comment>
                 </infoLink>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="24"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="24"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="784e-bc8d-0152-b777" name="Sniper Rifle" hidden="false" collective="false" import="true" type="upgrade">
@@ -723,14 +723,14 @@ Close Combat Weapon = 1x3x1 = 3</comment>
                 <infoLink id="18f1-db17-ea42-0ade" name="Sniper Rifle" hidden="false" targetId="3825-4a6b-6aaa-8c99" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="48"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="48"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="679a-3179-fe2e-e085" name="Onager Dunecrawler" hidden="false" collective="false" import="true" type="unit">
@@ -743,7 +743,7 @@ Speed: Normal = 10</comment>
         <infoLink id="f100-c70d-7106-849a" name="Onager Dunecrawler" hidden="false" targetId="444f-64de-ba57-895e" type="profile"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="43cb-3449-0537-a595" name="Heavy Support" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="43cb-3449-0537-a595" name="Heavy Support" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup id="90cb-17a3-6e6f-2634" name="Weapon Option" hidden="false" collective="false" import="true">
@@ -757,7 +757,7 @@ Speed: Normal = 10</comment>
                 <infoLink id="d9b1-ab13-7032-a006" name="Battle Cannon" hidden="false" targetId="3a2e-94e4-b9a3-bb11" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="50"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="50"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="883b-c703-96e7-1534" name="Earthshaker (Daedalus Missile Launcher)" hidden="false" collective="false" import="true" type="upgrade">
@@ -765,7 +765,7 @@ Speed: Normal = 10</comment>
                 <infoLink id="aff1-9ee2-867e-4ff5" name="Earthshaker" hidden="false" targetId="0d02-965c-b2d8-eab5" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="60"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="60"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="e473-a70d-d12b-9c1e" name="Rocket Launcher &amp; Twin-Linked Autocannon" hidden="false" collective="false" import="true" type="upgrade">
@@ -786,7 +786,7 @@ Speed: Normal = 10</comment>
                 <infoLink id="d09c-1b40-52c2-656a" name="Missile Launcher (frag)" hidden="false" targetId="aa04-2d5e-da7e-2d25" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="75"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="75"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="ae21-b377-704d-75f2" name="Demolisher (Neutron Laser) &amp; Heavy Stubber" hidden="false" collective="false" import="true" type="upgrade">
@@ -796,7 +796,7 @@ Speed: Normal = 10</comment>
                 <infoLink id="a2fd-b128-0b59-0815" name="Demolisher" hidden="false" targetId="720f-5c52-b5ff-ee75" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="62"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="62"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="a8d4-9a30-4dae-93c7" name="Inferno Cannon (Phosphor Blaster)" hidden="false" collective="false" import="true" type="upgrade">
@@ -804,14 +804,14 @@ Speed: Normal = 10</comment>
                 <infoLink id="3321-46d0-df6f-b0c9" name="Inferno Cannon" hidden="false" targetId="6a00-06f9-5972-4b79" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="45"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="45"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="83"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="83"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="0a89-0b21-2264-033c" name="Skorpius Dunerider" hidden="false" collective="false" import="true" type="unit">
@@ -837,7 +837,7 @@ Open-Topped = -5 points</comment>
         <categoryLink id="f4af-92d8-a40d-fd1e" name="Dedicated Transport" hidden="false" targetId="a090-a855-c7de-f5c3" primary="true"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="105"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="105"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="986e-26c9-4cf1-ee2a" name="Pteraxii" hidden="false" collective="false" import="true" type="upgrade">
@@ -846,12 +846,12 @@ Open-Topped = -5 points</comment>
         <infoLink id="a00f-c2f8-ebfb-69a4" name="Deep Strike" hidden="false" targetId="5715-6219-5059-9bcf" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink targetId="6d25-b346-c314-6911" id="3c8a-7af7-9f95-daa2" primary="true" name="Elites"/>
+        <categoryLink targetId="39ab-2bcd-49d1-cfef" id="3c8a-7af7-9f95-daa2" primary="true" name="Elites"/>
       </categoryLinks>
       <selectionEntries>
         <selectionEntry id="81c1-d262-e87e-b25f" name="Meltabombs" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
-            <modifier type="increment" field="4ed5-2f92-9abc-2870" value="4">
+            <modifier type="increment" field="4deb-313d-6685-f48b" value="4">
               <repeats>
                 <repeat field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
               </repeats>
@@ -864,7 +864,7 @@ Open-Topped = -5 points</comment>
             <infoLink id="6119-91eb-ab91-99d0" name="Melta Bombs" hidden="false" targetId="87d0-8c40-7bcb-8cbb" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -890,7 +890,7 @@ Cyber Enhancement 2</comment>
                 <infoLink id="85c8-245f-1ac4-6d21" name="Cyber-Enhancement" hidden="false" targetId="9786-4169-1cd4-91c9" type="rule"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="14"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="14"/>
               </costs>
             </selectionEntry>
             <selectionEntry type="model" import="true" name="Pteraxii Alpha" hidden="false" id="fe71-63bc-11c3-66ab" collective="false" collapsible="true">
@@ -908,7 +908,7 @@ Cyber Enhancement 2</comment>
                 <entryLink import="true" name="Adeptus Mechanicus Armoury" hidden="false" id="4010-b1d8-1bf7-0091" collective="false" targetId="0cb7-d01d-3ebd-7816" type="selectionEntryGroup"/>
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -940,12 +940,12 @@ Cyber Enhancement 2</comment>
         <infoLink id="cef8-bc88-59a2-4721" name="Cavalry" hidden="false" targetId="0e80-1d1e-f91a-11fe" type="rule"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="65b6-4eab-5749-072c" name="Fast Attack" hidden="false" targetId="34e2-d53c-28ab-44cf" primary="true"/>
+        <categoryLink id="65b6-4eab-5749-072c" name="Fast Attack" hidden="false" targetId="11cf-dc94-5c14-2c2a" primary="true"/>
       </categoryLinks>
       <selectionEntries>
         <selectionEntry id="4a60-b183-0f5d-5083" name="Krak Grenades" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
-            <modifier type="increment" field="4ed5-2f92-9abc-2870" value="2">
+            <modifier type="increment" field="4deb-313d-6685-f48b" value="2">
               <repeats>
                 <repeat field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
               </repeats>
@@ -958,12 +958,12 @@ Cyber Enhancement 2</comment>
             <infoLink id="610c-3593-c038-1538" name="Krak Grenades" hidden="false" targetId="9c1b-bf93-059b-27f5" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="93f1-ddfc-94c1-02b3" name="Meltabombs" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
-            <modifier type="increment" field="4ed5-2f92-9abc-2870" value="4">
+            <modifier type="increment" field="4deb-313d-6685-f48b" value="4">
               <repeats>
                 <repeat field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
               </repeats>
@@ -976,7 +976,7 @@ Cyber Enhancement 2</comment>
             <infoLink id="3c58-54de-7957-ddf4" name="Melta Bombs" hidden="false" targetId="87d0-8c40-7bcb-8cbb" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="0"/>
           </costs>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Plasma Guns" hidden="false" id="122e-bb25-821c-b6ac" collective="false">
@@ -987,7 +987,7 @@ Cyber Enhancement 2</comment>
             <infoLink name="Plasma Gun" id="e163-6da7-c55d-d2d2" hidden="false" targetId="112a-baea-9eeb-b1b5" type="profile"/>
           </infoLinks>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -1014,7 +1014,7 @@ Total 13</comment>
                 <infoLink id="556d-ff80-7184-d8f4" name="Lasgun" hidden="false" targetId="ce92-3ccf-ee54-f6b1" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="13"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="13"/>
               </costs>
             </selectionEntry>
             <selectionEntry type="model" import="true" name="Skitarii Alpha" hidden="false" id="381e-3751-a2e7-f500" collective="false">
@@ -1030,7 +1030,7 @@ Total 13</comment>
                 <entryLink import="true" name="Adeptus Mechanicus Armoury" hidden="false" id="7f7d-6f51-a319-e8ca" collective="false" targetId="0cb7-d01d-3ebd-7816" type="selectionEntryGroup"/>
               </entryLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="19"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="19"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -1060,7 +1060,7 @@ At the end of its own turn, the vehicle may disengage VTOL. It now reverts to be
         <infoLink name="Archaeopter" id="41b7-7e19-a36c-5f36" hidden="false" type="profile" targetId="e978-25e1-2142-e10f"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="4717-b269-ba45-4e3e" name="Heavy Support" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="4717-b269-ba45-4e3e" name="Heavy Support" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup id="deb3-3ae3-a0aa-6e03" name="Variant" hidden="false" collective="false" import="true">
@@ -1085,7 +1085,7 @@ At the end of its own turn, the vehicle may disengage VTOL. It now reverts to be
                 </infoLink>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="78"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="78"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="68ca-15ac-fb6e-d03d" name="Stratoraptor" hidden="false" collective="false" import="true" type="upgrade">
@@ -1107,7 +1107,7 @@ At the end of its own turn, the vehicle may disengage VTOL. It now reverts to be
                 </infoLink>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="92"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="92"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="e00c-a9c9-90b6-388e" name="Transvector" hidden="false" collective="false" import="true" type="upgrade">
@@ -1132,14 +1132,14 @@ At the end of its own turn, the vehicle may disengage VTOL. It now reverts to be
                 </infoLink>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="54"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="54"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="145"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="145"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="4260-94c2-4540-3313" name="Skorpius Disintegrator" hidden="false" collective="false" import="true" type="upgrade">
@@ -1163,7 +1163,7 @@ Armour 12-10-10 = Total = 42</comment>
         <infoLink id="f487-6c62-edc2-b439" name="Missile Launcher (krak)" hidden="false" targetId="4e6c-7b62-ba6d-05cf" type="profile"/>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="283a-2026-11b2-7c12" name="Heavy Support" hidden="false" targetId="aacb-8a81-62c0-3db8" primary="true"/>
+        <categoryLink id="283a-2026-11b2-7c12" name="Heavy Support" hidden="false" targetId="6a52-1951-5b0c-024e" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup id="7049-4e12-706d-7d55" name="Turret Weapon" hidden="false" collective="false" import="true" defaultSelectionEntryId="5484-8c98-f1c9-28b2">
@@ -1177,7 +1177,7 @@ Armour 12-10-10 = Total = 42</comment>
                 <infoLink id="380d-64b8-8d15-d3fa" name="Battle Cannon" hidden="false" targetId="3a2e-94e4-b9a3-bb11" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="50"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="50"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="5484-8c98-f1c9-28b2" name="Griffon Mortar (Energy Cannon)" hidden="false" collective="false" import="true" type="upgrade">
@@ -1185,14 +1185,14 @@ Armour 12-10-10 = Total = 42</comment>
                 <infoLink id="a7a7-bea7-ffa7-cfa7" name="Griffon Mortar" hidden="false" targetId="ebcc-b45a-6232-fc77" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="40"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="40"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="136"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="136"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="4dd5-f2de-af98-9cd2" name="Kataphron Platoon" hidden="false" collective="false" import="true" type="unit">
@@ -1207,7 +1207,7 @@ Armour 12-10-10 = Total = 42</comment>
     </selectionEntry>
     <selectionEntry id="75fc-ec3d-66a5-0f2a" name="Ironstrider Squadron" hidden="false" collective="false" import="true" type="upgrade">
       <categoryLinks>
-        <categoryLink id="e51e-3bfa-7ffc-11a2" name="Fast Attack" hidden="false" targetId="34e2-d53c-28ab-44cf" primary="true"/>
+        <categoryLink id="e51e-3bfa-7ffc-11a2" name="Fast Attack" hidden="false" targetId="11cf-dc94-5c14-2c2a" primary="true"/>
       </categoryLinks>
       <entryLinks>
         <entryLink id="cafe-03b8-ed72-7a04" name="Ironstrider" hidden="false" collective="false" import="true" targetId="734d-98bd-a75e-2a73" type="selectionEntry" collapsible="true">
@@ -1243,7 +1243,7 @@ Armour 12-10-10 = Total = 42</comment>
                 <infoLink id="5d60-2ce6-10d8-5ad9" name="Multi-melta" hidden="false" targetId="7077-4e34-5c92-5320" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="35"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="35"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="5242-97b5-e9ed-204d" name="Combat Servitor" hidden="false" collective="false" import="true" type="upgrade">
@@ -1251,7 +1251,7 @@ Armour 12-10-10 = Total = 42</comment>
                 <infoLink id="8a9c-091d-9bed-b694" name="Combat Servitor" hidden="false" targetId="665f-ebf3-75fd-cee0" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="7977-6857-d407-97f9" name="Heavy Bolter Gun Servitor" hidden="false" collective="false" import="true" type="upgrade">
@@ -1260,7 +1260,7 @@ Armour 12-10-10 = Total = 42</comment>
                 <infoLink id="0404-64b3-6cb2-f25f" name="Heavy Bolter" hidden="false" targetId="b9aa-366b-bd62-4692" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="25"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="25"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="e96d-bfc8-f186-f8d7" name="Plasma Cannon Gun Servitor" hidden="false" collective="false" import="true" type="upgrade">
@@ -1269,7 +1269,7 @@ Armour 12-10-10 = Total = 42</comment>
                 <infoLink id="3ec4-f36b-c593-574d" name="Plasma Cannon" hidden="false" targetId="9a19-ea1c-3d75-94aa" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="45"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="45"/>
               </costs>
             </selectionEntry>
             <selectionEntry id="30f6-f652-1fe2-bac1" name="Technical Servitor" hidden="false" collective="false" import="true" type="upgrade">
@@ -1277,7 +1277,7 @@ Armour 12-10-10 = Total = 42</comment>
                 <infoLink id="4337-acf9-9e64-4f0d" name="Technical Servitor" hidden="false" targetId="8f1b-685c-d352-e948" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+                <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -1287,7 +1287,7 @@ Armour 12-10-10 = Total = 42</comment>
         <entryLink id="eced-2226-3a9e-b18c" name="Adeptus Mechanicus Armoury" hidden="false" collective="false" import="true" targetId="0cb7-d01d-3ebd-7816" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="45"/>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="45"/>
       </costs>
       <categoryLinks>
         <categoryLink targetId="3c96-248b-affd-e504" id="c998-bc54-1c20-4c56" primary="false" name="Independent Character"/>
@@ -1302,7 +1302,7 @@ Armour 12-10-10 = Total = 42</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f59b-3a16-7e77-e2f4"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
           </costs>
           <rules>
             <rule name="Artificer Armor" id="877d-e14c-1f8a-2d7f" hidden="false">
@@ -1315,7 +1315,7 @@ Armour 12-10-10 = Total = 42</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="59a1-f378-9848-a5a4"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="2"/>
           </costs>
           <rules>
             <rule name="Auspex" id="45c0-7455-5a5c-2a41" hidden="false">
@@ -1328,7 +1328,7 @@ Armour 12-10-10 = Total = 42</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="edd4-6c28-cfc0-ba0a"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
           </costs>
           <rules>
             <rule name="Bionics" id="9406-17bc-7c3d-350e" hidden="false">
@@ -1341,7 +1341,7 @@ Armour 12-10-10 = Total = 42</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f7bd-4e87-b76a-9c9b"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
           </costs>
           <rules>
             <rule name="Digital Weapons" id="10f5-b5b4-f0bb-dc05" hidden="false">
@@ -1354,7 +1354,7 @@ Armour 12-10-10 = Total = 42</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="81f7-71be-3b83-012c"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="1"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="1"/>
           </costs>
           <infoLinks>
             <infoLink name="Frag Grenades" id="2941-3b4f-5a1b-0da3" hidden="false" type="profile" targetId="9dd4-e950-2419-5934"/>
@@ -1365,7 +1365,7 @@ Armour 12-10-10 = Total = 42</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0cb1-2f55-86d9-8fa3"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="30"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="30"/>
           </costs>
           <rules>
             <rule name="Holy Relic" id="a8ff-44af-73dd-e24a" hidden="false">
@@ -1378,7 +1378,7 @@ Armour 12-10-10 = Total = 42</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6a34-1684-a23d-254c"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="2"/>
           </costs>
           <infoLinks>
             <infoLink name="Krak Grenades" id="e0bc-efe8-4c00-d989" hidden="false" type="profile" targetId="9c1b-bf93-059b-27f5"/>
@@ -1389,7 +1389,7 @@ Armour 12-10-10 = Total = 42</comment>
             <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="1032-f513-5027-22f8"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
           </costs>
           <rules>
             <rule name="Master-crafted Weapons" id="7ee2-4444-777b-648b" hidden="false">
@@ -1402,7 +1402,7 @@ Armour 12-10-10 = Total = 42</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a7f3-f023-fb3c-b058"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
           </costs>
           <infoLinks>
             <infoLink name="Melta Bombs" id="d32c-afed-9a15-d901" hidden="false" type="profile" targetId="87d0-8c40-7bcb-8cbb"/>
@@ -1413,7 +1413,7 @@ Armour 12-10-10 = Total = 42</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0e3f-db6c-f112-fe60"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
           </costs>
           <rules>
             <rule name="Omnissiah&apos;s Grace" id="7431-bd66-58f2-77ea" hidden="false">
@@ -1426,7 +1426,7 @@ Armour 12-10-10 = Total = 42</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7701-3141-d804-01a3"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
           </costs>
           <rules>
             <rule name="Refractor Field" id="3909-5209-f672-ae19" hidden="false">
@@ -1439,7 +1439,7 @@ Armour 12-10-10 = Total = 42</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4e5b-cfc9-878b-54a0"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
           </costs>
           <rules>
             <rule name="Scryerskull" id="61a2-308b-af2f-28ee" hidden="false">
@@ -1464,7 +1464,7 @@ Armour 12-10-10 = Total = 42</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4805-5ea2-5427-8c22"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="15"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="15"/>
           </costs>
           <rules>
             <rule name="Signum" id="4a00-9f68-cf50-132e" hidden="false">
@@ -1477,7 +1477,7 @@ Armour 12-10-10 = Total = 42</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4b08-3d60-1e0f-f89f"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="2"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="2"/>
           </costs>
           <rules>
             <rule name="Surveyor" id="6a01-61db-c4ca-428b" hidden="false">
@@ -1490,7 +1490,7 @@ Armour 12-10-10 = Total = 42</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4d7f-6a73-5b67-724b"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
           </costs>
           <rules>
             <rule name="Trademark Item" id="fc1e-89b5-2136-2136" hidden="false">
@@ -1527,7 +1527,7 @@ Armour 12-10-10 = Total = 42</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f43c-9ec2-7206-ab16"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="1"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="1"/>
           </costs>
           <infoLinks>
             <infoLink name="Close Combat Weapon" id="6f25-7631-1442-b62f" hidden="false" type="profile" targetId="46d5-85f2-d932-f0a2"/>
@@ -1538,7 +1538,7 @@ Armour 12-10-10 = Total = 42</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="73c1-398b-6ff2-f56e"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="1"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="1"/>
           </costs>
           <infoLinks>
             <infoLink name="Laspistol" id="9b32-a517-7e79-ff6f" hidden="false" type="profile" targetId="95a9-d270-d218-1772"/>
@@ -1549,7 +1549,7 @@ Armour 12-10-10 = Total = 42</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7cae-f8e1-c15f-27a5"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
           </costs>
           <infoLinks>
             <infoLink name="Plasma Pistol" id="ac29-10b1-6a37-7657" hidden="false" type="profile" targetId="7b91-b670-d042-7c88"/>
@@ -1560,7 +1560,7 @@ Armour 12-10-10 = Total = 42</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="753e-3884-0bfd-40d2"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="20"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="20"/>
           </costs>
           <infoLinks>
             <infoLink name="Power Fist" id="92b9-fcff-3901-2c69" hidden="false" type="profile" targetId="a161-ed4b-bcb7-0a01"/>
@@ -1571,7 +1571,7 @@ Armour 12-10-10 = Total = 42</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="656e-d3a1-c60d-a35a"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
           </costs>
           <infoLinks>
             <infoLink name="Power Weapon" id="0dfc-2f0a-f8dc-c4b1" hidden="false" type="profile" targetId="5774-7187-2616-dd8a"/>
@@ -1586,7 +1586,7 @@ Armour 12-10-10 = Total = 42</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7a60-77cc-716a-1ba8"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="1"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="1"/>
           </costs>
           <infoLinks>
             <infoLink name="Lasgun" id="0cda-b0ba-1596-4f5a" hidden="false" type="profile" targetId="ce92-3ccf-ee54-f6b1"/>
@@ -1597,7 +1597,7 @@ Armour 12-10-10 = Total = 42</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5586-68a1-d22e-a764"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
           </costs>
           <infoLinks>
             <infoLink name="Meltagun" id="f558-d80a-fd4c-003d" hidden="false" type="profile" targetId="737d-c7ef-4cb5-e6fa"/>
@@ -1608,7 +1608,7 @@ Armour 12-10-10 = Total = 42</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3c92-0c9f-73a6-ee18"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="10"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="10"/>
           </costs>
           <infoLinks>
             <infoLink name="Plasma Gun" id="7219-03b0-60e7-879c" hidden="false" type="profile" targetId="112a-baea-9eeb-b1b5"/>
@@ -1619,7 +1619,7 @@ Armour 12-10-10 = Total = 42</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4b93-2216-caae-944a"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="1"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="1"/>
           </costs>
           <infoLinks>
             <infoLink name="Shotgun" id="4dee-4efb-5188-e270" hidden="false" type="profile" targetId="9882-0cca-b1d2-8e0b"/>
@@ -1630,7 +1630,7 @@ Armour 12-10-10 = Total = 42</comment>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="09a8-97f0-2f6a-2de4"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="5"/>
+            <cost name="Points" typeId="4deb-313d-6685-f48b" value="5"/>
           </costs>
           <infoLinks>
             <infoLink name="Sniper Rifle" id="e2e3-2955-2f6f-7c08" hidden="false" type="profile" targetId="3825-4a6b-6aaa-8c99"/>
